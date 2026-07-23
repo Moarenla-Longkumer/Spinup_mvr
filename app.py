@@ -2,16 +2,29 @@ import streamlit as st
 import pandas as pd
 from pathlib import Path
 
-SUMMARY_XLSX = Path("multi_site_qa_qc_summary_full.xlsx")
+APP_DIR = Path(__file__).resolve().parent
+SUMMARY_XLSX = APP_DIR / "multi_site_qa_qc_summary_20260723_030930.xlsx"
 
 st.set_page_config(layout="wide")
 st.title("DayCent Spinup QA/QC Dashboard")
+
 
 @st.cache_data
 def load_summary_xlsx(path_str: str):
     return pd.read_excel(path_str)
 
-inv_path = Path("qaqc_spinup_inventory.csv")
+
+def resolve_path(path_str) -> Path:
+    """Resolve inventory paths relative to this app folder when needed."""
+    p = Path(str(path_str or "").strip())
+    if not str(p):
+        return p
+    if p.is_absolute():
+        return p
+    return (APP_DIR / p).resolve()
+
+
+inv_path = APP_DIR / "qaqc_spinup_inventory.csv"
 if not inv_path.exists():
     st.error("Missing qaqc_spinup_inventory.csv. Run inventory step first.")
     st.stop()
@@ -34,8 +47,9 @@ st.write({
     "N2O summary plots": int(row["n2o_summary_plot_count"]) if str(row["n2o_summary_plot_count"]).isdigit() else row["n2o_summary_plot_count"],
 })
 
+
 def show_img(path_str, label):
-    p = Path(path_str)
+    p = resolve_path(path_str)
     if p.exists():
         st.image(str(p), caption=label, use_container_width=True)
     else:
@@ -46,6 +60,23 @@ def parse_path_list(value) -> list[str]:
     if value is None or (isinstance(value, float) and pd.isna(value)):
         return []
     return [p.strip() for p in str(value).split(";") if p.strip()]
+
+
+def lis_plot_paths_for_site(site_name: str, row_data) -> list[Path]:
+    """Prefer inventory lis_pngs; fall back to assets/<site>/lis_plots/*.png."""
+    paths = []
+    for raw in parse_path_list(row_data.get("lis_pngs", "")):
+        p = resolve_path(raw)
+        if p.is_file():
+            paths.append(p)
+    if paths:
+        return paths
+
+    folder = APP_DIR / "assets" / site_name / "lis_plots"
+    if folder.is_dir():
+        return sorted(folder.glob("*.png"))
+    return []
+
 
 tab_summary, tab1, tab2, tab3, tab_lis = st.tabs(
     ["QA/QC Summary", "SOMSC", "Biomass", "N2O", "LIS plots"]
@@ -104,8 +135,9 @@ with tab1:
     show_img(row["somsc_spinup_png"], "somsc_timeseries_spinup.png")
     show_img(row["somsc_exp_png"], "somsc_timeseries_exp.png")
     show_img(row["somsc_scatter_png"], "observed_vs_modeled_somsc.png")
-    if Path(row["somsc_summary"]).exists():
-        st.text(Path(row["somsc_summary"]).read_text(encoding="utf-8", errors="replace"))
+    somsc_summary = resolve_path(row["somsc_summary"])
+    if somsc_summary.exists():
+        st.text(somsc_summary.read_text(encoding="utf-8", errors="replace"))
 
 with tab2:
     show_img(row["biomass_scatter_png"], "observed_vs_modeled_biomass.png")
@@ -116,21 +148,21 @@ with tab2:
             show_img(livec_path, Path(livec_path).name)
     elif int(row.get("biomass_livec_plot_count") or 0) > 0:
         st.info("Livec plot paths missing from inventory; re-run the dashboard notebook.")
-    if Path(row["biomass_summary"]).exists():
-        st.text(Path(row["biomass_summary"]).read_text(encoding="utf-8", errors="replace"))
+    biomass_summary = resolve_path(row["biomass_summary"])
+    if biomass_summary.exists():
+        st.text(biomass_summary.read_text(encoding="utf-8", errors="replace"))
 
 with tab3:
     show_img(row["n2o_scatter_png"], "observed_vs_modeled_n2o.png")
-    if Path(row["n2o_summary"]).exists():
-        st.text(Path(row["n2o_summary"]).read_text(encoding="utf-8", errors="replace"))
+    n2o_summary = resolve_path(row["n2o_summary"])
+    if n2o_summary.exists():
+        st.text(n2o_summary.read_text(encoding="utf-8", errors="replace"))
 
 with tab_lis:
-    lis_paths = parse_path_list(row.get("lis_pngs", ""))
+    lis_paths = lis_plot_paths_for_site(site, row)
     if lis_paths:
-        st.markdown("**DayCent `.lis` time series (`lis_plots`)**")
+        st.markdown(f"**DayCent `.lis` time series (`lis_plots`) — {len(lis_paths)} figure(s)**")
         for lis_path in lis_paths:
-            show_img(lis_path, Path(lis_path).name)
-    elif int(row.get("lis_plot_count") or 0) > 0:
-        st.info("LIS plot paths missing from inventory; re-run update_dashboard.py.")
+            show_img(lis_path, lis_path.name)
     else:
-        st.info("No LIS plots found for this site.")
+        st.info("No LIS plots found for this site. Run update_dashboard.py after generating `lis_plots/`.")
