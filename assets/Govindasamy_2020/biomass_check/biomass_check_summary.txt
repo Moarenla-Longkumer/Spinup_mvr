@@ -1,7 +1,54 @@
 Biomass Check Summary for Site: Govindasamy_2020
 
-RESULT: CANNOT ASSESS - 'averaged_biomass_comparison.csv' was not found.
-Fix observations / re-run extract_biomass.py.
+RESULT: NEEDS INVESTIGATION - Model below observation and/or invalid comparison rows (see Point-wise delta).
+
+--- Point-wise delta (obs vs sim) ---
+Rule: FAIL if simulated < observed (percent_diff < 0); PASS if simulated >= observed. Any positive gap passes (no upper limit).
+Rows in comparison file (n): 26
+Rows passing delta rule (sim >= obs): 9
+Rows with shortfall (sim < obs): 17
+Rows with zero simulated: 0
+Rows with missing simulated: 0
+Rows with invalid/missing observed (cannot compute %): 0
+
+                            Observation  Observed  Simulated          Difference
+govindasamy_2020_nt_cgrain_sorghum_1984    225.00   198.3858 -11.83% [SHORTFALL]
+govindasamy_2020_nt_cgrain_sorghum_1985    270.00   207.1816 -23.27% [SHORTFALL]
+govindasamy_2020_nt_cgrain_sorghum_1986    202.50   178.5675 -11.82% [SHORTFALL]
+govindasamy_2020_nt_cgrain_sorghum_1987    225.00   195.0513 -13.31% [SHORTFALL]
+govindasamy_2020_nt_cgrain_sorghum_1988    236.25   212.1652 -10.19% [SHORTFALL]
+govindasamy_2020_nt_cgrain_sorghum_1989    270.00   195.9038 -27.44% [SHORTFALL]
+govindasamy_2020_nt_cgrain_sorghum_1990    135.00   193.4399             +43.29%
+govindasamy_2020_nt_cgrain_sorghum_1991    191.25   196.3981              +2.69%
+govindasamy_2020_nt_cgrain_sorghum_1992    180.00   199.6814             +10.93%
+govindasamy_2020_nt_cgrain_sorghum_1993    101.25   169.0838             +67.00%
+govindasamy_2020_nt_cgrain_sorghum_2004    157.50   201.3482             +27.84%
+govindasamy_2020_nt_cgrain_sorghum_2016     94.05   190.8726            +102.95%
+govindasamy_2020_nt_cgrain_sorghum_2017    177.75   183.9648              +3.50%
+govindasamy_2020_ct_cgrain_sorghum_1984    225.00   198.3935 -11.83% [SHORTFALL]
+govindasamy_2020_ct_cgrain_sorghum_1985    265.50   207.2580 -21.94% [SHORTFALL]
+govindasamy_2020_ct_cgrain_sorghum_1986    225.00   180.2152 -19.90% [SHORTFALL]
+govindasamy_2020_ct_cgrain_sorghum_1987    281.25   195.1678 -30.61% [SHORTFALL]
+govindasamy_2020_ct_cgrain_sorghum_1988    220.50   212.4257  -3.66% [SHORTFALL]
+govindasamy_2020_ct_cgrain_sorghum_1989    225.00   196.6745 -12.59% [SHORTFALL]
+govindasamy_2020_ct_cgrain_sorghum_1990    126.00   193.5312             +53.60%
+govindasamy_2020_ct_cgrain_sorghum_1991    216.00   196.2742  -9.13% [SHORTFALL]
+govindasamy_2020_ct_cgrain_sorghum_1992    216.00   199.6488  -7.57% [SHORTFALL]
+govindasamy_2020_ct_cgrain_sorghum_1993    180.00   169.2789  -5.96% [SHORTFALL]
+govindasamy_2020_ct_cgrain_sorghum_2004    175.95   201.5454             +14.55%
+govindasamy_2020_ct_cgrain_sorghum_2016    324.45   191.1473 -41.09% [SHORTFALL]
+govindasamy_2020_ct_cgrain_sorghum_2017    185.85   183.9909  -1.00% [SHORTFALL]
+
+Status: FLAG - At least one row failed the delta rule.
+Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_crop`, and `target_variable` in `observations/Govindasamy_2020_obs.csv`.
+
+--- Treatment fit (obs vs sim) ---
+R² cutoff (minimum for PASS): 0.50
+Paired points (n): 26
+R²: 0.1436
+RMSE: 51.93 g C / m²
+Status: FLAG - R² < 0.50 (poor obs–sim agreement).
+Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_crop`, and `target_variable` in `observations/Govindasamy_2020_obs.csv`.
 
 
 --- Biomass Extraction Script ---
@@ -15,160 +62,161 @@ Status: Successful Run
     [DEBUG] Checking Treatment Sch: NT
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Govindasamy_2020/Govindasamy_2020_out/Govindasamy_2020_NT_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1984
--! WARNING: Calculation failed for 'govindasamy_2020_nt_cgrain_sorghum_1984'. No data found.
+    [DEBUG] Found 1 data points in NT
+Successfully processed: 'govindasamy_2020_nt_cgrain_sorghum_1984'
     [WARN] Non-numeric target_crop_num 'SORGHUM' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: NT
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Govindasamy_2020/Govindasamy_2020_out/Govindasamy_2020_NT_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1985
--! WARNING: Calculation failed for 'govindasamy_2020_nt_cgrain_sorghum_1985'. No data found.
+    [DEBUG] Found 1 data points in NT
+Successfully processed: 'govindasamy_2020_nt_cgrain_sorghum_1985'
     [WARN] Non-numeric target_crop_num 'SORGHUM' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: NT
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Govindasamy_2020/Govindasamy_2020_out/Govindasamy_2020_NT_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1986
--! WARNING: Calculation failed for 'govindasamy_2020_nt_cgrain_sorghum_1986'. No data found.
+    [DEBUG] Found 1 data points in NT
+Successfully processed: 'govindasamy_2020_nt_cgrain_sorghum_1986'
     [WARN] Non-numeric target_crop_num 'SORGHUM' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: NT
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Govindasamy_2020/Govindasamy_2020_out/Govindasamy_2020_NT_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1987
--! WARNING: Calculation failed for 'govindasamy_2020_nt_cgrain_sorghum_1987'. No data found.
+    [DEBUG] Found 1 data points in NT
+Successfully processed: 'govindasamy_2020_nt_cgrain_sorghum_1987'
     [WARN] Non-numeric target_crop_num 'SORGHUM' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: NT
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Govindasamy_2020/Govindasamy_2020_out/Govindasamy_2020_NT_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1988
--! WARNING: Calculation failed for 'govindasamy_2020_nt_cgrain_sorghum_1988'. No data found.
+    [DEBUG] Found 1 data points in NT
+Successfully processed: 'govindasamy_2020_nt_cgrain_sorghum_1988'
     [WARN] Non-numeric target_crop_num 'SORGHUM' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: NT
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Govindasamy_2020/Govindasamy_2020_out/Govindasamy_2020_NT_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1989
--! WARNING: Calculation failed for 'govindasamy_2020_nt_cgrain_sorghum_1989'. No data found.
+    [DEBUG] Found 1 data points in NT
+Successfully processed: 'govindasamy_2020_nt_cgrain_sorghum_1989'
     [WARN] Non-numeric target_crop_num 'SORGHUM' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: NT
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Govindasamy_2020/Govindasamy_2020_out/Govindasamy_2020_NT_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1990
--! WARNING: Calculation failed for 'govindasamy_2020_nt_cgrain_sorghum_1990'. No data found.
+    [DEBUG] Found 1 data points in NT
+Successfully processed: 'govindasamy_2020_nt_cgrain_sorghum_1990'
     [WARN] Non-numeric target_crop_num 'SORGHUM' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: NT
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Govindasamy_2020/Govindasamy_2020_out/Govindasamy_2020_NT_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1991
--! WARNING: Calculation failed for 'govindasamy_2020_nt_cgrain_sorghum_1991'. No data found.
+    [DEBUG] Found 1 data points in NT
+Successfully processed: 'govindasamy_2020_nt_cgrain_sorghum_1991'
     [WARN] Non-numeric target_crop_num 'SORGHUM' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: NT
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Govindasamy_2020/Govindasamy_2020_out/Govindasamy_2020_NT_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1992
--! WARNING: Calculation failed for 'govindasamy_2020_nt_cgrain_sorghum_1992'. No data found.
+    [DEBUG] Found 1 data points in NT
+Successfully processed: 'govindasamy_2020_nt_cgrain_sorghum_1992'
     [WARN] Non-numeric target_crop_num 'SORGHUM' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: NT
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Govindasamy_2020/Govindasamy_2020_out/Govindasamy_2020_NT_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1993
--! WARNING: Calculation failed for 'govindasamy_2020_nt_cgrain_sorghum_1993'. No data found.
+    [DEBUG] Found 1 data points in NT
+Successfully processed: 'govindasamy_2020_nt_cgrain_sorghum_1993'
     [WARN] Non-numeric target_crop_num 'SORGHUM' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: NT
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Govindasamy_2020/Govindasamy_2020_out/Govindasamy_2020_NT_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2004
--! WARNING: Calculation failed for 'govindasamy_2020_nt_cgrain_sorghum_2004'. No data found.
+    [DEBUG] Found 1 data points in NT
+Successfully processed: 'govindasamy_2020_nt_cgrain_sorghum_2004'
     [WARN] Non-numeric target_crop_num 'SORGHUM' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: NT
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Govindasamy_2020/Govindasamy_2020_out/Govindasamy_2020_NT_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2016
--! WARNING: Calculation failed for 'govindasamy_2020_nt_cgrain_sorghum_2016'. No data found.
+    [DEBUG] Found 1 data points in NT
+Successfully processed: 'govindasamy_2020_nt_cgrain_sorghum_2016'
     [WARN] Non-numeric target_crop_num 'SORGHUM' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: NT
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Govindasamy_2020/Govindasamy_2020_out/Govindasamy_2020_NT_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2017
--! WARNING: Calculation failed for 'govindasamy_2020_nt_cgrain_sorghum_2017'. No data found.
+    [DEBUG] Found 1 data points in NT
+Successfully processed: 'govindasamy_2020_nt_cgrain_sorghum_2017'
     [WARN] Non-numeric target_crop_num 'SORGHUM' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: CT
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Govindasamy_2020/Govindasamy_2020_out/Govindasamy_2020_CT_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1984
--! WARNING: Calculation failed for 'govindasamy_2020_ct_cgrain_sorghum_1984'. No data found.
+    [DEBUG] Found 1 data points in CT
+Successfully processed: 'govindasamy_2020_ct_cgrain_sorghum_1984'
     [WARN] Non-numeric target_crop_num 'SORGHUM' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: CT
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Govindasamy_2020/Govindasamy_2020_out/Govindasamy_2020_CT_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1985
--! WARNING: Calculation failed for 'govindasamy_2020_ct_cgrain_sorghum_1985'. No data found.
+    [DEBUG] Found 1 data points in CT
+Successfully processed: 'govindasamy_2020_ct_cgrain_sorghum_1985'
     [WARN] Non-numeric target_crop_num 'SORGHUM' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: CT
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Govindasamy_2020/Govindasamy_2020_out/Govindasamy_2020_CT_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1986
--! WARNING: Calculation failed for 'govindasamy_2020_ct_cgrain_sorghum_1986'. No data found.
+    [DEBUG] Found 1 data points in CT
+Successfully processed: 'govindasamy_2020_ct_cgrain_sorghum_1986'
     [WARN] Non-numeric target_crop_num 'SORGHUM' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: CT
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Govindasamy_2020/Govindasamy_2020_out/Govindasamy_2020_CT_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1987
--! WARNING: Calculation failed for 'govindasamy_2020_ct_cgrain_sorghum_1987'. No data found.
+    [DEBUG] Found 1 data points in CT
+Successfully processed: 'govindasamy_2020_ct_cgrain_sorghum_1987'
     [WARN] Non-numeric target_crop_num 'SORGHUM' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: CT
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Govindasamy_2020/Govindasamy_2020_out/Govindasamy_2020_CT_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1988
--! WARNING: Calculation failed for 'govindasamy_2020_ct_cgrain_sorghum_1988'. No data found.
+    [DEBUG] Found 1 data points in CT
+Successfully processed: 'govindasamy_2020_ct_cgrain_sorghum_1988'
     [WARN] Non-numeric target_crop_num 'SORGHUM' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: CT
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Govindasamy_2020/Govindasamy_2020_out/Govindasamy_2020_CT_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1989
--! WARNING: Calculation failed for 'govindasamy_2020_ct_cgrain_sorghum_1989'. No data found.
+    [DEBUG] Found 1 data points in CT
+Successfully processed: 'govindasamy_2020_ct_cgrain_sorghum_1989'
     [WARN] Non-numeric target_crop_num 'SORGHUM' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: CT
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Govindasamy_2020/Govindasamy_2020_out/Govindasamy_2020_CT_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1990
--! WARNING: Calculation failed for 'govindasamy_2020_ct_cgrain_sorghum_1990'. No data found.
+    [DEBUG] Found 1 data points in CT
+Successfully processed: 'govindasamy_2020_ct_cgrain_sorghum_1990'
     [WARN] Non-numeric target_crop_num 'SORGHUM' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: CT
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Govindasamy_2020/Govindasamy_2020_out/Govindasamy_2020_CT_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1991
--! WARNING: Calculation failed for 'govindasamy_2020_ct_cgrain_sorghum_1991'. No data found.
+    [DEBUG] Found 1 data points in CT
+Successfully processed: 'govindasamy_2020_ct_cgrain_sorghum_1991'
     [WARN] Non-numeric target_crop_num 'SORGHUM' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: CT
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Govindasamy_2020/Govindasamy_2020_out/Govindasamy_2020_CT_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1992
--! WARNING: Calculation failed for 'govindasamy_2020_ct_cgrain_sorghum_1992'. No data found.
+    [DEBUG] Found 1 data points in CT
+Successfully processed: 'govindasamy_2020_ct_cgrain_sorghum_1992'
     [WARN] Non-numeric target_crop_num 'SORGHUM' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: CT
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Govindasamy_2020/Govindasamy_2020_out/Govindasamy_2020_CT_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1993
--! WARNING: Calculation failed for 'govindasamy_2020_ct_cgrain_sorghum_1993'. No data found.
+    [DEBUG] Found 1 data points in CT
+Successfully processed: 'govindasamy_2020_ct_cgrain_sorghum_1993'
     [WARN] Non-numeric target_crop_num 'SORGHUM' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: CT
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Govindasamy_2020/Govindasamy_2020_out/Govindasamy_2020_CT_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2004
--! WARNING: Calculation failed for 'govindasamy_2020_ct_cgrain_sorghum_2004'. No data found.
+    [DEBUG] Found 1 data points in CT
+Successfully processed: 'govindasamy_2020_ct_cgrain_sorghum_2004'
     [WARN] Non-numeric target_crop_num 'SORGHUM' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: CT
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Govindasamy_2020/Govindasamy_2020_out/Govindasamy_2020_CT_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2016
--! WARNING: Calculation failed for 'govindasamy_2020_ct_cgrain_sorghum_2016'. No data found.
+    [DEBUG] Found 1 data points in CT
+Successfully processed: 'govindasamy_2020_ct_cgrain_sorghum_2016'
     [WARN] Non-numeric target_crop_num 'SORGHUM' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: CT
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Govindasamy_2020/Govindasamy_2020_out/Govindasamy_2020_CT_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2017
--! WARNING: Calculation failed for 'govindasamy_2020_ct_cgrain_sorghum_2017'. No data found.
+    [DEBUG] Found 1 data points in CT
+Successfully processed: 'govindasamy_2020_ct_cgrain_sorghum_2017'
 
 PEST++ output file written to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Govindasamy_2020/output_biomass.txt'
-
-No data available to plot or save.
+Raw simulated data points saved to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Govindasamy_2020/raw_simulated_points.csv'
+Averaged comparison data saved to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Govindasamy_2020/averaged_biomass_comparison.csv'
+Plot saved to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Govindasamy_2020/observed_vs_modeled_biomass.png'
 --- Script finished. ---

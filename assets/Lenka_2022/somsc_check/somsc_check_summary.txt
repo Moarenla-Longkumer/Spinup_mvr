@@ -1,17 +1,17 @@
 SOMSC Check Summary for Site: Lenka_2022
 
-RESULT: Model NEEDS INVESTIGATION - Base SOMSC is below SoilGrids observation (-70.03%).
+RESULT: Model NEEDS INVESTIGATION - Base SOMSC is below SoilGrids observation (-70.33%).
 
 --- Spinup Analysis ---
-Initial SOMSC (Year 0): 1,960.62 g C / m²
-Change during Equilibrium Phase: +2,934.57 g C / m²
-Change during Base Phase: -3,924.31 g C / m²
-Final SOMSC at end of Base Phase: 998.91 g C / m²
+Initial SOMSC (Year 0): 1,960.75 g C / m²
+Change during Equilibrium Phase: +2,659.29 g C / m²
+Change during Base Phase: -3,648.82 g C / m²
+Final SOMSC at end of Base Phase: 988.63 g C / m²
 
 --- SoilGrids Comparison ---
 SoilGrids Observed Value: 3,332.52 g C / m²
-Model is 70.03% lower than observation.
-(Difference: -2,333.61 g C / m²)
+Model is 70.33% lower than observation.
+(Difference: -2,343.89 g C / m²)
 
 Rule: FAIL if model < observation; PASS if model >= observation. Any positive gap passes (no upper limit).
 
@@ -21,25 +21,25 @@ Treatments assessed (n): 6
 Experiments with SOMSC increase: 6, SOMSC decrease: 0
 
 SOMSC Increase (g C / m²):
-  + NT-T1 (+77.27)
-  + NT-T2 (+439.41)
-  + NT-T3 (+801.59)
-  + RT-T1 (+3.36)
-  + RT-T2 (+385.46)
-  + RT-T3 (+767.89)
+  + NT-T1 (+76.46)
+  + NT-T2 (+438.65)
+  + NT-T3 (+800.90)
+  + RT-T1 (+3.20)
+  + RT-T2 (+385.38)
+  + RT-T3 (+767.79)
 
 SOMSC Decrease (g C / m²):
   (none)
 
 --- Experimental Analysis ---
-'lenka_2022_nt-t1_somsc' Change: +77.27 g C / m² (End value: 3,409.79)
-'lenka_2022_nt-t2_somsc' Change: +439.41 g C / m² (End value: 3,771.92)
-'lenka_2022_nt-t3_somsc' Change: +801.59 g C / m² (End value: 4,134.10)
-'lenka_2022_rt-t1_somsc' Change: +3.36 g C / m² (End value: 3,335.88)
-'lenka_2022_rt-t2_somsc' Change: +385.46 g C / m² (End value: 3,717.97)
-'lenka_2022_rt-t3_somsc' Change: +767.89 g C / m² (End value: 4,100.40)
+'lenka_2022_nt-t1_somsc' Change: +76.46 g C / m² (End value: 3,408.97)
+'lenka_2022_nt-t2_somsc' Change: +438.65 g C / m² (End value: 3,771.16)
+'lenka_2022_nt-t3_somsc' Change: +800.90 g C / m² (End value: 4,133.41)
+'lenka_2022_rt-t1_somsc' Change: +3.20 g C / m² (End value: 3,335.71)
+'lenka_2022_rt-t2_somsc' Change: +385.38 g C / m² (End value: 3,717.89)
+'lenka_2022_rt-t3_somsc' Change: +767.79 g C / m² (End value: 4,100.30)
 
-Average SOMSC at end of all experimental phases: 3,745.01 g C / m²
+Average SOMSC at end of all experimental phases: 3,744.57 g C / m²
 
 --- Calibration Script Test ---
 Status: Successful Run

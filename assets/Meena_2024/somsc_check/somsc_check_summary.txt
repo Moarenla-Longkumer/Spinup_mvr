@@ -1,17 +1,17 @@
 SOMSC Check Summary for Site: Meena_2024
 
-RESULT: Model NEEDS INVESTIGATION - Base SOMSC is below SoilGrids observation (-83.78%).
+RESULT: Model NEEDS INVESTIGATION - Base SOMSC is below SoilGrids observation (-83.86%).
 
 --- Spinup Analysis ---
-Initial SOMSC (Year 0): 1,904.18 g C / m²
-Change during Equilibrium Phase: +1,329.90 g C / m²
-Change during Base Phase: -2,679.83 g C / m²
-Final SOMSC at end of Base Phase: 560.57 g C / m²
+Initial SOMSC (Year 0): 1,904.32 g C / m²
+Change during Equilibrium Phase: +1,237.64 g C / m²
+Change during Base Phase: -2,590.98 g C / m²
+Final SOMSC at end of Base Phase: 557.66 g C / m²
 
 --- SoilGrids Comparison ---
 SoilGrids Observed Value: 3,455.95 g C / m²
-Model is 83.78% lower than observation.
-(Difference: -2,895.38 g C / m²)
+Model is 83.86% lower than observation.
+(Difference: -2,898.29 g C / m²)
 
 Rule: FAIL if model < observation; PASS if model >= observation. Any positive gap passes (no upper limit).
 
@@ -21,23 +21,23 @@ Treatments assessed (n): 5
 Experiments with SOMSC increase: 5, SOMSC decrease: 0
 
 SOMSC Increase (g C / m²):
-  + TRT_CACM (+354.64)
-  + TRT_CAOM (+1143.30)
-  + TRT_CTCM (+531.41)
-  + TRT_CTOM (+2262.78)
-  + TRT_POPS (+231.86)
+  + TRT_CACM (+354.66)
+  + TRT_CAOM (+1143.02)
+  + TRT_CTCM (+531.32)
+  + TRT_CTOM (+2262.56)
+  + TRT_POPS (+231.74)
 
 SOMSC Decrease (g C / m²):
   (none)
 
 --- Experimental Analysis ---
-'meena_2024_trt_cacm_somsc' Change: +354.64 g C / m² (End value: 3,810.62)
-'meena_2024_trt_caom_somsc' Change: +1,143.30 g C / m² (End value: 4,599.28)
-'meena_2024_trt_ctcm_somsc' Change: +531.41 g C / m² (End value: 3,987.39)
-'meena_2024_trt_ctom_somsc' Change: +2,262.78 g C / m² (End value: 5,718.76)
-'meena_2024_trt_pops_somsc' Change: +231.86 g C / m² (End value: 3,687.83)
+'meena_2024_trt_cacm_somsc' Change: +354.66 g C / m² (End value: 3,810.64)
+'meena_2024_trt_caom_somsc' Change: +1,143.02 g C / m² (End value: 4,599.00)
+'meena_2024_trt_ctcm_somsc' Change: +531.32 g C / m² (End value: 3,987.30)
+'meena_2024_trt_ctom_somsc' Change: +2,262.56 g C / m² (End value: 5,718.53)
+'meena_2024_trt_pops_somsc' Change: +231.74 g C / m² (End value: 3,687.72)
 
-Average SOMSC at end of all experimental phases: 4,360.78 g C / m²
+Average SOMSC at end of all experimental phases: 4,360.64 g C / m²
 
 --- Calibration Script Test ---
 Status: Successful Run

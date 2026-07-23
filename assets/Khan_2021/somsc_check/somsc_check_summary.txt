@@ -1,61 +1,102 @@
 SOMSC Check Summary for Site: Khan_2021
 
-RESULT: Model NEEDS INVESTIGATION - Base SOMSC is below SoilGrids observation (-5.21%).
+RESULT: Model NEEDS INVESTIGATION - Base SOMSC is below SoilGrids observation (-36.77%).
 
 --- Spinup Analysis ---
-Initial SOMSC (Year 0): 1,957.39 g C / m²
-Change during Equilibrium Phase: +355.19 g C / m²
-Change during Base Phase: +705.20 g C / m²
-Final SOMSC at end of Base Phase: 3,054.54 g C / m²
+Initial SOMSC (Year 0): 2,001.26 g C / m²
+Change during Equilibrium Phase: +1,043.14 g C / m²
+Change during Base Phase: -1,025.90 g C / m²
+Final SOMSC at end of Base Phase: 2,037.42 g C / m²
 
 --- SoilGrids Comparison ---
 SoilGrids Observed Value: 3,222.49 g C / m²
-Model is 5.21% lower than observation.
-(Difference: -167.95 g C / m²)
+Model is 36.77% lower than observation.
+(Difference: -1,185.07 g C / m²)
 
 Rule: FAIL if model < observation; PASS if model >= observation. Any positive gap passes (no upper limit).
 
 --- Treatment SOMSC Change Summary ---
 Source: soilc.out (som1c(2) + som2c(2) + som3c)
 Treatments assessed (n): 8
-Experiments with SOMSC increase: 4, SOMSC decrease: 4
+Experiments with SOMSC increase: 8, SOMSC decrease: 0
 
 SOMSC Increase (g C / m²):
-  + ZTsas_F1 (+16.44)
-  + ZTsas_F2 (+17.34)
-  + ZTsas_F3 (+17.78)
-  + ZTsas_F4 (+17.96)
+  + MTsi_F1 (+116.94)
+  + MTsi_F2 (+116.55)
+  + MTsi_F3 (+116.54)
+  + MTsi_F4 (+116.51)
+  + ZTsas_F1 (+153.08)
+  + ZTsas_F2 (+154.72)
+  + ZTsas_F3 (+155.13)
+  + ZTsas_F4 (+155.33)
 
 SOMSC Decrease (g C / m²):
-  - MTsi_F1 (-57.01)
-  - MTsi_F2 (-57.41)
-  - MTsi_F3 (-57.39)
-  - MTsi_F4 (-57.40)
+  (none)
 
 --- Experimental Analysis ---
-'khan_2021_mtsi_f1_somsc' Change: -57.01 g C / m² (End value: 3,165.62)
-'khan_2021_mtsi_f2_somsc' Change: -57.41 g C / m² (End value: 3,165.22)
-'khan_2021_mtsi_f3_somsc' Change: -57.39 g C / m² (End value: 3,165.24)
-'khan_2021_mtsi_f4_somsc' Change: -57.40 g C / m² (End value: 3,165.23)
-'khan_2021_ztsas_f1_somsc' Change: +16.44 g C / m² (End value: 3,239.07)
-'khan_2021_ztsas_f2_somsc' Change: +17.34 g C / m² (End value: 3,239.97)
-'khan_2021_ztsas_f3_somsc' Change: +17.78 g C / m² (End value: 3,240.41)
-'khan_2021_ztsas_f4_somsc' Change: +17.96 g C / m² (End value: 3,240.59)
+'khan_2021_mtsi_f1_somsc' Change: +116.94 g C / m² (End value: 3,339.44)
+'khan_2021_mtsi_f2_somsc' Change: +116.55 g C / m² (End value: 3,339.05)
+'khan_2021_mtsi_f3_somsc' Change: +116.54 g C / m² (End value: 3,339.05)
+'khan_2021_mtsi_f4_somsc' Change: +116.51 g C / m² (End value: 3,339.01)
+'khan_2021_ztsas_f1_somsc' Change: +153.08 g C / m² (End value: 3,375.58)
+'khan_2021_ztsas_f2_somsc' Change: +154.72 g C / m² (End value: 3,377.22)
+'khan_2021_ztsas_f3_somsc' Change: +155.13 g C / m² (End value: 3,377.63)
+'khan_2021_ztsas_f4_somsc' Change: +155.33 g C / m² (End value: 3,377.83)
 
-Average SOMSC at end of all experimental phases: 3,202.67 g C / m²
+Average SOMSC at end of all experimental phases: 3,358.10 g C / m²
 
 --- Calibration Script Test ---
-Status: FAILED
-Reason: Script exited with error code 1
+Status: Successful Run
 
---- Error Output ---
-Traceback (most recent call last):
-  File "/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Khan_2021/scripts/extract_somsc.py", line 402, in <module>
-    main()
-  File "/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Khan_2021/scripts/extract_somsc.py", line 251, in main
-    target_day = int(row['target_day'])
-ValueError: cannot convert float NaN to integer
+--- Output ---
+-> Checking ztsas (Years: 2013, Days: 332)... SUCCESS: 3247.28
+ -> Checking ztsas (Years: , Days: )... FAILED: No valid target year/day pairs.
+ -> Checking ztsas (Years: , Days: )... FAILED: No valid target year/day pairs.
+ -> Checking ztsas (Years: , Days: )... FAILED: No valid target year/day pairs.
+ -> Checking ztsas (Years: , Days: )... FAILED: No valid target year/day pairs.
+ -> Checking mtsi (Years: , Days: )... FAILED: No valid target year/day pairs.
+ -> Checking mtsi (Years: , Days: )... FAILED: No valid target year/day pairs.
+ -> Checking mtsi (Years: , Days: )... FAILED: No valid target year/day pairs.
+ -> Checking mtsi (Years: , Days: )... FAILED: No valid target year/day pairs.
+ -> Checking mtsi (Years: , Days: )... FAILED: No valid target year/day pairs.
+ -> Checking ztsas_f1 (Years: , Days: )... FAILED: No valid target year/day pairs.
+ -> Checking ztsas_f2 (Years: , Days: )... FAILED: No valid target year/day pairs.
+ -> Checking ztsas_f3 (Years: , Days: )... FAILED: No valid target year/day pairs.
+ -> Checking ztsas_f4 (Years: , Days: )... FAILED: No valid target year/day pairs.
+ -> Checking mtsi_f1 (Years: , Days: )... FAILED: No valid target year/day pairs.
+ -> Checking mtsi_f2 (Years: , Days: )... FAILED: No valid target year/day pairs.
+ -> Checking mtsi_f3 (Years: , Days: )... FAILED: No valid target year/day pairs.
+ -> Checking mtsi_f4 (Years: , Days: )... FAILED: No valid target year/day pairs.
+
+Standard PEST++ output file written to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Khan_2021/output_somsc.txt'
+Averaged comparison data saved to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Khan_2021/averaged_somsc_comparison.csv'
+Plot saved to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Khan_2021/observed_vs_modeled_somsc.png'
 
 
 --- Averaged SOMSC Comparison Data ---
-NOTE: 'averaged_somsc_comparison.csv' not found. This may be because the 'extract_somsc.py' script failed or does not produce this file.
+RESULT: NEEDS INVESTIGATION - Model below observation and/or invalid comparison rows (see Point-wise delta).
+
+--- Point-wise delta (obs vs sim) ---
+Rule: FAIL if simulated < observed (percent_diff < 0); PASS if simulated >= observed. Any positive gap passes (no upper limit).
+Rows in comparison file (n): 1
+Rows passing delta rule (sim >= obs): 0
+Rows with shortfall (sim < obs): 0
+Rows with zero simulated: 0
+Rows with missing simulated: 0
+Rows with invalid/missing observed (cannot compute %): 1
+
+          Observation  Observed   Simulated         Difference
+khan_2021_ztsas_somsc       0.0 3247.282525 FLAG (invalid obs)
+
+Status: FLAG - At least one row failed the delta rule.
+Action: Review treatment `.sch` files, `target_year` / `target_day`, and `target_variable` in `observations/Khan_2021_obs.csv`.
+
+--- Treatment fit (obs vs sim) ---
+R² cutoff (minimum for PASS): 0.50
+Paired points (n): 1
+R²: undefined
+RMSE: undefined
+Status: CANNOT ASSESS - R² is undefined (need at least 2 paired points).
+
+observation_name,treatment_name,target_years,target_day,observed_value,simulated_value_avg
+khan_2021_ztsas_somsc,ztsas,2013,332,0.0,3247.282525

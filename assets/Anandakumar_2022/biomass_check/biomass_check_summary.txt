@@ -1,18 +1,39 @@
 Biomass Check Summary for Site: Anandakumar_2022
 
-RESULT: MODEL ONLY - No biomass/grain observations in the observation file.
-Observed-vs-modelled metrics were skipped, but modelled biomass plots were generated from DayCent output.
-Add biomass/grain rows to the Comparison Sheet if biomass calibration metrics are needed.
+RESULT: CANNOT ASSESS - 'averaged_biomass_comparison.csv' was not found.
+This is likely because the 'extract_biomass.py' script failed.
 
 
 --- Biomass Extraction Script ---
-Status: Successful Run
+Status: FAILED
+Reason: Script exited with error code 1
 
---- Output ---
---- Script started (with upgraded functions). ---
-[DEBUG] Observation Columns Detected: ['site_name', 'treatment_name', 'treatment_sch_file_name', 'observation_name', 'observation_description', 'observation_type', 'target_variable', 'target_crop', 'target_crop_num', 'depth (cm)', 'target_year', 'target_day', 'soc_calc', 'units', 'uncertainty_type', 'uncertainty units', 'uncertainty_value', 'n_obs', 'COMMENT', 'Comment', 'start_target_year', 'start_target_day']
-[DEBUG] Rows remaining after filtering: 0
-[DEBUG] ! Found 0 matching rows. No Biomass obs to process in column 'observation_type'
-[INFO] No Biomass observation rows found. Creating model-only plot.
-Model-only plot saved to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Anandakumar_2022/observed_vs_modeled_biomass.png'
-[INFO] Observed-vs-modelled metrics skipped because observed Biomass data is missing.
+--- Error Output ---
+Traceback (most recent call last):
+  File "/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Anandakumar_2022/scripts/extract_biomass.py", line 516, in <module>
+    main()
+  File "/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Anandakumar_2022/scripts/extract_biomass.py", line 351, in main
+    if plot_model_only_biomass(main_output_dir, parent_dir, site_name):
+  File "/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Anandakumar_2022/scripts/extract_biomass.py", line 126, in plot_model_only_biomass
+    plt.savefig(plot_path, bbox_inches="tight")
+  File "/Users/mac/Library/Python/3.9/lib/python/site-packages/matplotlib/pyplot.py", line 1228, in savefig
+    res = fig.savefig(*args, **kwargs)  # type: ignore[func-returns-value]
+  File "/Users/mac/Library/Python/3.9/lib/python/site-packages/matplotlib/figure.py", line 3395, in savefig
+    self.canvas.print_figure(fname, **kwargs)
+  File "/Users/mac/Library/Python/3.9/lib/python/site-packages/matplotlib/backend_bases.py", line 2167, in print_figure
+    renderer = _get_renderer(
+  File "/Users/mac/Library/Python/3.9/lib/python/site-packages/matplotlib/backend_bases.py", line 1588, in _get_renderer
+    print_method(io.BytesIO())
+  File "/Users/mac/Library/Python/3.9/lib/python/site-packages/matplotlib/backend_bases.py", line 2054, in <lambda>
+    print_method = functools.wraps(meth)(lambda *args, **kwargs: meth(
+  File "/Users/mac/Library/Python/3.9/lib/python/site-packages/matplotlib/backends/backend_agg.py", line 496, in print_png
+    self._print_pil(filename_or_obj, "png", pil_kwargs, metadata)
+  File "/Users/mac/Library/Python/3.9/lib/python/site-packages/matplotlib/backends/backend_agg.py", line 444, in _print_pil
+    FigureCanvasAgg.draw(self)
+  File "/Users/mac/Library/Python/3.9/lib/python/site-packages/matplotlib/backends/backend_agg.py", line 382, in draw
+    self.renderer = self.get_renderer()
+  File "/Users/mac/Library/Python/3.9/lib/python/site-packages/matplotlib/backends/backend_agg.py", line 397, in get_renderer
+    self.renderer = RendererAgg(w, h, self.figure.dpi)
+  File "/Users/mac/Library/Python/3.9/lib/python/site-packages/matplotlib/backends/backend_agg.py", line 70, in __init__
+    self._renderer = _RendererAgg(int(width), int(height), dpi)
+ValueError: Image size of 70400x800 pixels is too large. It must be less than 2^16 in each direction.

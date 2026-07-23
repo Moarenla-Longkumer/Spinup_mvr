@@ -1,17 +1,17 @@
 SOMSC Check Summary for Site: Sathish_2018
 
-RESULT: Model NEEDS INVESTIGATION - Base SOMSC is below SoilGrids observation (-90.65%).
+RESULT: Model NEEDS INVESTIGATION - Base SOMSC is below SoilGrids observation (-90.63%).
 
 --- Spinup Analysis ---
-Initial SOMSC (Year 0): 1,832.63 g C / m²
-Change during Equilibrium Phase: -26.63 g C / m²
-Change during Base Phase: -1,351.40 g C / m²
-Final SOMSC at end of Base Phase: 462.03 g C / m²
+Initial SOMSC (Year 0): 1,832.59 g C / m²
+Change during Equilibrium Phase: +5.96 g C / m²
+Change during Base Phase: -1,382.87 g C / m²
+Final SOMSC at end of Base Phase: 463.21 g C / m²
 
 --- SoilGrids Comparison ---
 SoilGrids Observed Value: 4,941.46 g C / m²
-Model is 90.65% lower than observation.
-(Difference: -4,479.43 g C / m²)
+Model is 90.63% lower than observation.
+(Difference: -4,478.25 g C / m²)
 
 Rule: FAIL if model < observation; PASS if model >= observation. Any positive gap passes (no upper limit).
 
@@ -21,32 +21,32 @@ Treatments assessed (n): 5
 Experiments with SOMSC increase: 3, SOMSC decrease: 2
 
 SOMSC Increase (g C / m²):
-  + T2 (+722.97)
-  + T3 (+767.97)
-  + T4 (+795.91)
+  + T2 (+723.05)
+  + T3 (+768.06)
+  + T4 (+796.01)
 
 SOMSC Decrease (g C / m²):
-  - T1 (-387.47)
-  - T5 (-298.73)
+  - T1 (-387.53)
+  - T5 (-298.76)
 
 --- Experimental Analysis ---
-'sathish_2018_t1_somsc' Change: -387.47 g C / m² (End value: 4,554.01)
-'sathish_2018_t2_somsc' Change: +722.97 g C / m² (End value: 5,664.45)
-'sathish_2018_t3_somsc' Change: +767.97 g C / m² (End value: 5,709.45)
-'sathish_2018_t4_somsc' Change: +795.91 g C / m² (End value: 5,737.39)
-'sathish_2018_t5_somsc' Change: -298.73 g C / m² (End value: 4,642.75)
+'sathish_2018_t1_somsc' Change: -387.53 g C / m² (End value: 4,553.95)
+'sathish_2018_t2_somsc' Change: +723.05 g C / m² (End value: 5,664.53)
+'sathish_2018_t3_somsc' Change: +768.06 g C / m² (End value: 5,709.54)
+'sathish_2018_t4_somsc' Change: +796.01 g C / m² (End value: 5,737.49)
+'sathish_2018_t5_somsc' Change: -298.76 g C / m² (End value: 4,642.72)
 
-Average SOMSC at end of all experimental phases: 5,261.61 g C / m²
+Average SOMSC at end of all experimental phases: 5,261.65 g C / m²
 
 --- Calibration Script Test ---
 Status: Successful Run
 
 --- Output ---
--> Checking t1 (Years: 2016, Day: 40)... FAILED: No matching data found.
- -> Checking t2 (Years: 2016, Day: 40)... FAILED: No matching data found.
- -> Checking t3 (Years: 2016, Day: 40)... FAILED: No matching data found.
- -> Checking t4 (Years: 2016, Day: 40)... FAILED: No matching data found.
- -> Checking t5 (Years: 2016, Day: 40)... FAILED: No matching data found.
+-> Checking t1 (Years: 2016, Days: 40)... FAILED: No matching data found.
+ -> Checking t2 (Years: 2016, Days: 40)... FAILED: No matching data found.
+ -> Checking t3 (Years: 2016, Days: 40)... FAILED: No matching data found.
+ -> Checking t4 (Years: 2016, Days: 40)... FAILED: No matching data found.
+ -> Checking t5 (Years: 2016, Days: 40)... FAILED: No matching data found.
 
 Standard PEST++ output file written to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sathish_2018/output_somsc.txt'
 

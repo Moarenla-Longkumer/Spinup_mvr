@@ -12,16 +12,16 @@ Rows with missing simulated: 0
 Rows with invalid/missing observed (cannot compute %): 0
 
                                              Observation  Observed  Simulated          Difference
-           chaudhari_2020_trt_t1_ct-ct_cgrain_ggram_2017    26.415     0.7990 -96.98% [SHORTFALL]
-           chaudhari_2020_trt_t2_ct-zt_cgrain_ggram_2017    24.615     0.7986 -96.76% [SHORTFALL]
+           chaudhari_2020_trt_t1_ct-ct_cgrain_ggram_2017    26.415     0.7989 -96.98% [SHORTFALL]
+           chaudhari_2020_trt_t2_ct-zt_cgrain_ggram_2017    24.615     0.7985 -96.76% [SHORTFALL]
            chaudhari_2020_trt_t3_zt-zt_cgrain_ggram_2017    24.795     0.7986 -96.78% [SHORTFALL]
          chaudhari_2020_trt_t4_zt-zt+r_cgrain_ggram_2017    25.200     0.7986 -96.83% [SHORTFALL]
-       chaudhari_2020_trt_t5_zt+r-zt+r_cgrain_ggram_2017    30.465     0.7982 -97.38% [SHORTFALL]
-    chaudhari_2020_trt_t1_ct-ct_aglivc-cgrain_ggram_2017    41.715     1.7820 -95.73% [SHORTFALL]
-    chaudhari_2020_trt_t2_ct-zt_aglivc-cgrain_ggram_2017    40.410     1.7824 -95.59% [SHORTFALL]
+       chaudhari_2020_trt_t5_zt+r-zt+r_cgrain_ggram_2017    30.465     0.7980 -97.38% [SHORTFALL]
+    chaudhari_2020_trt_t1_ct-ct_aglivc-cgrain_ggram_2017    41.715     1.7821 -95.73% [SHORTFALL]
+    chaudhari_2020_trt_t2_ct-zt_aglivc-cgrain_ggram_2017    40.410     1.7825 -95.59% [SHORTFALL]
     chaudhari_2020_trt_t3_zt-zt_aglivc-cgrain_ggram_2017    40.545     1.7824 -95.60% [SHORTFALL]
   chaudhari_2020_trt_t4_zt-zt+r_aglivc-cgrain_ggram_2017    41.535     1.7824 -95.71% [SHORTFALL]
-chaudhari_2020_trt_t5_zt+r-zt+r_aglivc-cgrain_ggram_2017    47.880     1.7826 -96.28% [SHORTFALL]
+chaudhari_2020_trt_t5_zt+r-zt+r_aglivc-cgrain_ggram_2017    47.880     1.7824 -96.28% [SHORTFALL]
 
 Status: FLAG - At least one row failed the delta rule.
 Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_crop`, and `target_variable` in `observations/Chaudhari_2020_obs.csv`.
@@ -29,7 +29,7 @@ Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_cro
 --- Treatment fit (obs vs sim) ---
 R² cutoff (minimum for PASS): 0.50
 Paired points (n): 10
-R²: 0.9124
+R²: 0.9123
 RMSE: 34.01 g C / m²
 Status: PASS - R² >= 0.50 with n >= 2.
 

@@ -12,70 +12,70 @@ Rows with missing simulated: 0
 Rows with invalid/missing observed (cannot compute %): 0
 
                                                   Observation  Observed  Simulated          Difference
-         rafique_2012_shahpur_ffu_res_flatbed_cgrain_cot_2001     100.4   75.06950 -25.23% [SHORTFALL]
-       rafique_2012_shahpur_ffu_nores_flatbed_cgrain_cot_2001     114.4   70.84090 -38.08% [SHORTFALL]
-       rafique_2012_shahpur_ffu_res_raisedbed_cgrain_cot_2001     116.0   75.06950 -35.28% [SHORTFALL]
-     rafique_2012_shahpur_ffu_nores_raisedbed_cgrain_cot_2001     114.0   70.84090 -37.86% [SHORTFALL]
-         rafique_2012_shahpur_bnm_res_flatbed_cgrain_cot_2001      38.0   96.21150            +153.19%
-       rafique_2012_shahpur_bnm_nores_flatbed_cgrain_cot_2001      24.0   87.30810            +263.78%
-       rafique_2012_shahpur_bnm_res_raisedbed_cgrain_cot_2001      19.2   96.21150            +401.10%
-     rafique_2012_shahpur_bnm_nores_raisedbed_cgrain_cot_2001      22.8   87.30810            +282.93%
-         rafique_2012_shahpur_inm_res_flatbed_cgrain_cot_2001      31.2   83.05740            +166.21%
-       rafique_2012_shahpur_inm_nores_flatbed_cgrain_cot_2001      28.0   83.41340            +197.90%
-       rafique_2012_shahpur_inm_res_raisedbed_cgrain_cot_2001      24.0   83.05740            +246.07%
-     rafique_2012_shahpur_inm_nores_raisedbed_cgrain_cot_2001      26.8   83.41340            +211.24%
-      rafique_2012_shahpur_bnm_gm_res_flatbed_cgrain_cot_2001      38.4   86.00580            +123.97%
-    rafique_2012_shahpur_bnm_gm_nores_flatbed_cgrain_cot_2001      17.2   84.25090            +389.83%
-    rafique_2012_shahpur_bnm_gm_res_raisedbed_cgrain_cot_2001      14.8   86.00580            +481.12%
-  rafique_2012_shahpur_bnm_gm_nores_raisedbed_cgrain_cot_2001      16.8   84.25090            +401.49%
-              rafique_2012_shahpur_ffu_res_flatbed_cgrain_cot      92.8   77.97610 -15.97% [SHORTFALL]
-            rafique_2012_shahpur_ffu_nores_flatbed_cgrain_cot     109.2   68.68890 -37.10% [SHORTFALL]
-            rafique_2012_shahpur_ffu_res_raisedbed_cgrain_cot     111.2   77.97610 -29.88% [SHORTFALL]
-          rafique_2012_shahpur_ffu_nores_raisedbed_cgrain_cot     110.0   68.68890 -37.56% [SHORTFALL]
-              rafique_2012_shahpur_bnm_res_flatbed_cgrain_cot     102.4   92.14726 -10.01% [SHORTFALL]
-            rafique_2012_shahpur_bnm_nores_flatbed_cgrain_cot     117.6   81.52510 -30.68% [SHORTFALL]
-            rafique_2012_shahpur_bnm_res_raisedbed_cgrain_cot     118.8   92.14726 -22.43% [SHORTFALL]
-          rafique_2012_shahpur_bnm_nores_raisedbed_cgrain_cot     117.6   81.52510 -30.68% [SHORTFALL]
-              rafique_2012_shahpur_inm_res_flatbed_cgrain_cot     106.0   89.53974 -15.53% [SHORTFALL]
-            rafique_2012_shahpur_inm_nores_flatbed_cgrain_cot     122.0   82.21194 -32.61% [SHORTFALL]
-            rafique_2012_shahpur_inm_res_raisedbed_cgrain_cot     124.0   89.53974 -27.79% [SHORTFALL]
-          rafique_2012_shahpur_inm_nores_raisedbed_cgrain_cot     122.4   82.21194 -32.83% [SHORTFALL]
-           rafique_2012_shahpur_bnm_gm_res_flatbed_cgrain_cot     107.6   90.47280 -15.92% [SHORTFALL]
-         rafique_2012_shahpur_bnm_gm_nores_flatbed_cgrain_cot     124.8   83.64040 -32.98% [SHORTFALL]
-         rafique_2012_shahpur_bnm_gm_res_raisedbed_cgrain_cot     127.6   90.47280 -29.10% [SHORTFALL]
-       rafique_2012_shahpur_bnm_gm_nores_raisedbed_cgrain_cot     125.2   83.64040 -33.19% [SHORTFALL]
-       rafique_2012_shahpur_ffu_res_flatbed_cgrain_sw3eg_2001     150.8  138.22390  -8.34% [SHORTFALL]
-     rafique_2012_shahpur_ffu_nores_flatbed_cgrain_sw3eg_2001     176.4  138.22390 -21.64% [SHORTFALL]
-     rafique_2012_shahpur_ffu_res_raisedbed_cgrain_sw3eg_2001     179.6  138.22390 -23.04% [SHORTFALL]
-   rafique_2012_shahpur_ffu_nores_raisedbed_cgrain_sw3eg_2001     175.6  138.22390 -21.28% [SHORTFALL]
-       rafique_2012_shahpur_bnm_res_flatbed_cgrain_sw3eg_2001     152.4  147.16050  -3.44% [SHORTFALL]
-     rafique_2012_shahpur_bnm_nores_flatbed_cgrain_sw3eg_2001     179.2  147.16050 -17.88% [SHORTFALL]
-     rafique_2012_shahpur_bnm_res_raisedbed_cgrain_sw3eg_2001     182.8  147.16050 -19.50% [SHORTFALL]
-   rafique_2012_shahpur_bnm_nores_raisedbed_cgrain_sw3eg_2001     180.0  147.16050 -18.24% [SHORTFALL]
-       rafique_2012_shahpur_inm_res_flatbed_cgrain_sw3eg_2001     153.2  147.16050  -3.94% [SHORTFALL]
-     rafique_2012_shahpur_inm_nores_flatbed_cgrain_sw3eg_2001     177.6  147.16050 -17.14% [SHORTFALL]
-     rafique_2012_shahpur_inm_res_raisedbed_cgrain_sw3eg_2001     182.4  147.16050 -19.32% [SHORTFALL]
-   rafique_2012_shahpur_inm_nores_raisedbed_cgrain_sw3eg_2001     179.2  147.16050 -17.88% [SHORTFALL]
-    rafique_2012_shahpur_bnm_gm_res_flatbed_cgrain_sw3eg_2001     155.2  147.16050  -5.18% [SHORTFALL]
-  rafique_2012_shahpur_bnm_gm_nores_flatbed_cgrain_sw3eg_2001     182.0  147.16050 -19.14% [SHORTFALL]
-  rafique_2012_shahpur_bnm_gm_res_raisedbed_cgrain_sw3eg_2001     185.6  147.16050 -20.71% [SHORTFALL]
-rafique_2012_shahpur_bnm_gm_nores_raisedbed_cgrain_sw3eg_2001     182.8  147.16050 -19.50% [SHORTFALL]
-            rafique_2012_shahpur_ffu_res_flatbed_cgrain_sw3eg     154.0   86.93946 -43.55% [SHORTFALL]
-          rafique_2012_shahpur_ffu_nores_flatbed_cgrain_sw3eg     184.0  106.39028 -42.18% [SHORTFALL]
-          rafique_2012_shahpur_ffu_res_raisedbed_cgrain_sw3eg     188.4   86.93946 -53.85% [SHORTFALL]
-        rafique_2012_shahpur_ffu_nores_raisedbed_cgrain_sw3eg     181.2  106.39028 -41.29% [SHORTFALL]
-            rafique_2012_shahpur_bnm_res_flatbed_cgrain_sw3eg     158.4  124.78264 -21.22% [SHORTFALL]
-          rafique_2012_shahpur_bnm_nores_flatbed_cgrain_sw3eg     190.0  133.43816 -29.77% [SHORTFALL]
-          rafique_2012_shahpur_bnm_res_raisedbed_cgrain_sw3eg     196.8  124.78264 -36.59% [SHORTFALL]
-        rafique_2012_shahpur_bnm_nores_raisedbed_cgrain_sw3eg     187.2  133.43816 -28.72% [SHORTFALL]
-            rafique_2012_shahpur_inm_res_flatbed_cgrain_sw3eg     156.4  106.19362 -32.10% [SHORTFALL]
-          rafique_2012_shahpur_inm_nores_flatbed_cgrain_sw3eg     188.4  133.42932 -29.18% [SHORTFALL]
-          rafique_2012_shahpur_inm_res_raisedbed_cgrain_sw3eg     193.6  106.19362 -45.15% [SHORTFALL]
-        rafique_2012_shahpur_inm_nores_raisedbed_cgrain_sw3eg     186.0  133.42932 -28.26% [SHORTFALL]
-         rafique_2012_shahpur_bnm_gm_res_flatbed_cgrain_sw3eg     161.6  116.05490 -28.18% [SHORTFALL]
-       rafique_2012_shahpur_bnm_gm_nores_flatbed_cgrain_sw3eg     196.0  134.80290 -31.22% [SHORTFALL]
-       rafique_2012_shahpur_bnm_gm_res_raisedbed_cgrain_sw3eg     201.6  116.05490 -42.43% [SHORTFALL]
-     rafique_2012_shahpur_bnm_gm_nores_raisedbed_cgrain_sw3eg     193.2  134.80290 -30.23% [SHORTFALL]
+         rafique_2012_shahpur_ffu_res_flatbed_cgrain_cot_2001     100.4  80.105000 -20.21% [SHORTFALL]
+       rafique_2012_shahpur_ffu_nores_flatbed_cgrain_cot_2001     114.4  92.095700 -19.50% [SHORTFALL]
+       rafique_2012_shahpur_ffu_res_raisedbed_cgrain_cot_2001     116.0  80.105000 -30.94% [SHORTFALL]
+     rafique_2012_shahpur_ffu_nores_raisedbed_cgrain_cot_2001     114.0  92.095700 -19.21% [SHORTFALL]
+         rafique_2012_shahpur_bnm_res_flatbed_cgrain_cot_2001      38.0 106.049200            +179.08%
+       rafique_2012_shahpur_bnm_nores_flatbed_cgrain_cot_2001      24.0 106.516900            +343.82%
+       rafique_2012_shahpur_bnm_res_raisedbed_cgrain_cot_2001      19.2 106.049200            +452.34%
+     rafique_2012_shahpur_bnm_nores_raisedbed_cgrain_cot_2001      22.8 106.516900            +367.18%
+         rafique_2012_shahpur_inm_res_flatbed_cgrain_cot_2001      31.2  91.740700            +194.04%
+       rafique_2012_shahpur_inm_nores_flatbed_cgrain_cot_2001      28.0 105.762000            +277.72%
+       rafique_2012_shahpur_inm_res_raisedbed_cgrain_cot_2001      24.0  91.740700            +282.25%
+     rafique_2012_shahpur_inm_nores_raisedbed_cgrain_cot_2001      26.8 105.762000            +294.63%
+      rafique_2012_shahpur_bnm_gm_res_flatbed_cgrain_cot_2001      38.4  96.700900            +151.83%
+    rafique_2012_shahpur_bnm_gm_nores_flatbed_cgrain_cot_2001      17.2 106.516500            +519.28%
+    rafique_2012_shahpur_bnm_gm_res_raisedbed_cgrain_cot_2001      14.8  96.700900            +553.38%
+  rafique_2012_shahpur_bnm_gm_nores_raisedbed_cgrain_cot_2001      16.8 106.516500            +534.03%
+              rafique_2012_shahpur_ffu_res_flatbed_cgrain_cot      92.8  86.592920  -6.69% [SHORTFALL]
+            rafique_2012_shahpur_ffu_nores_flatbed_cgrain_cot     109.2  87.263740 -20.09% [SHORTFALL]
+            rafique_2012_shahpur_ffu_res_raisedbed_cgrain_cot     111.2  86.592920 -22.13% [SHORTFALL]
+          rafique_2012_shahpur_ffu_nores_raisedbed_cgrain_cot     110.0  87.263740 -20.67% [SHORTFALL]
+              rafique_2012_shahpur_bnm_res_flatbed_cgrain_cot     102.4  96.736400  -5.53% [SHORTFALL]
+            rafique_2012_shahpur_bnm_nores_flatbed_cgrain_cot     117.6  97.037140 -17.49% [SHORTFALL]
+            rafique_2012_shahpur_bnm_res_raisedbed_cgrain_cot     118.8  96.736400 -18.57% [SHORTFALL]
+          rafique_2012_shahpur_bnm_nores_raisedbed_cgrain_cot     117.6  97.037140 -17.49% [SHORTFALL]
+              rafique_2012_shahpur_inm_res_flatbed_cgrain_cot     106.0  93.773580 -11.53% [SHORTFALL]
+            rafique_2012_shahpur_inm_nores_flatbed_cgrain_cot     122.0  96.127320 -21.21% [SHORTFALL]
+            rafique_2012_shahpur_inm_res_raisedbed_cgrain_cot     124.0  93.773580 -24.38% [SHORTFALL]
+          rafique_2012_shahpur_inm_nores_raisedbed_cgrain_cot     122.4  96.127320 -21.46% [SHORTFALL]
+           rafique_2012_shahpur_bnm_gm_res_flatbed_cgrain_cot     107.6  94.896360 -11.81% [SHORTFALL]
+         rafique_2012_shahpur_bnm_gm_nores_flatbed_cgrain_cot     124.8  97.004380 -22.27% [SHORTFALL]
+         rafique_2012_shahpur_bnm_gm_res_raisedbed_cgrain_cot     127.6  94.896360 -25.63% [SHORTFALL]
+       rafique_2012_shahpur_bnm_gm_nores_raisedbed_cgrain_cot     125.2  97.004380 -22.52% [SHORTFALL]
+       rafique_2012_shahpur_ffu_res_flatbed_cgrain_sw3eg_2001     150.8 147.161100  -2.41% [SHORTFALL]
+     rafique_2012_shahpur_ffu_nores_flatbed_cgrain_sw3eg_2001     176.4 147.161100 -16.58% [SHORTFALL]
+     rafique_2012_shahpur_ffu_res_raisedbed_cgrain_sw3eg_2001     179.6 147.161100 -18.06% [SHORTFALL]
+   rafique_2012_shahpur_ffu_nores_raisedbed_cgrain_sw3eg_2001     175.6 147.161100 -16.20% [SHORTFALL]
+       rafique_2012_shahpur_bnm_res_flatbed_cgrain_sw3eg_2001     152.4 147.161100  -3.44% [SHORTFALL]
+     rafique_2012_shahpur_bnm_nores_flatbed_cgrain_sw3eg_2001     179.2 147.161100 -17.88% [SHORTFALL]
+     rafique_2012_shahpur_bnm_res_raisedbed_cgrain_sw3eg_2001     182.8 147.161100 -19.50% [SHORTFALL]
+   rafique_2012_shahpur_bnm_nores_raisedbed_cgrain_sw3eg_2001     180.0 147.161100 -18.24% [SHORTFALL]
+       rafique_2012_shahpur_inm_res_flatbed_cgrain_sw3eg_2001     153.2 147.161000  -3.94% [SHORTFALL]
+     rafique_2012_shahpur_inm_nores_flatbed_cgrain_sw3eg_2001     177.6 147.161000 -17.14% [SHORTFALL]
+     rafique_2012_shahpur_inm_res_raisedbed_cgrain_sw3eg_2001     182.4 147.161000 -19.32% [SHORTFALL]
+   rafique_2012_shahpur_inm_nores_raisedbed_cgrain_sw3eg_2001     179.2 147.161000 -17.88% [SHORTFALL]
+    rafique_2012_shahpur_bnm_gm_res_flatbed_cgrain_sw3eg_2001     155.2 147.161100  -5.18% [SHORTFALL]
+  rafique_2012_shahpur_bnm_gm_nores_flatbed_cgrain_sw3eg_2001     182.0 147.161100 -19.14% [SHORTFALL]
+  rafique_2012_shahpur_bnm_gm_res_raisedbed_cgrain_sw3eg_2001     185.6 147.161100 -20.71% [SHORTFALL]
+rafique_2012_shahpur_bnm_gm_nores_raisedbed_cgrain_sw3eg_2001     182.8 147.161100 -19.50% [SHORTFALL]
+            rafique_2012_shahpur_ffu_res_flatbed_cgrain_sw3eg     154.0  87.015460 -43.50% [SHORTFALL]
+          rafique_2012_shahpur_ffu_nores_flatbed_cgrain_sw3eg     184.0 113.214040 -38.47% [SHORTFALL]
+          rafique_2012_shahpur_ffu_res_raisedbed_cgrain_sw3eg     188.4  87.015460 -53.81% [SHORTFALL]
+        rafique_2012_shahpur_ffu_nores_raisedbed_cgrain_sw3eg     181.2 113.214040 -37.52% [SHORTFALL]
+            rafique_2012_shahpur_bnm_res_flatbed_cgrain_sw3eg     158.4 124.252580 -21.56% [SHORTFALL]
+          rafique_2012_shahpur_bnm_nores_flatbed_cgrain_sw3eg     190.0 133.438380 -29.77% [SHORTFALL]
+          rafique_2012_shahpur_bnm_res_raisedbed_cgrain_sw3eg     196.8 124.252580 -36.86% [SHORTFALL]
+        rafique_2012_shahpur_bnm_nores_raisedbed_cgrain_sw3eg     187.2 133.438380 -28.72% [SHORTFALL]
+            rafique_2012_shahpur_inm_res_flatbed_cgrain_sw3eg     156.4 104.055600 -33.47% [SHORTFALL]
+          rafique_2012_shahpur_inm_nores_flatbed_cgrain_sw3eg     188.4 133.429500 -29.18% [SHORTFALL]
+          rafique_2012_shahpur_inm_res_raisedbed_cgrain_sw3eg     193.6 104.055600 -46.25% [SHORTFALL]
+        rafique_2012_shahpur_inm_nores_raisedbed_cgrain_sw3eg     186.0 133.429500 -28.26% [SHORTFALL]
+         rafique_2012_shahpur_bnm_gm_res_flatbed_cgrain_sw3eg     161.6 119.890567 -25.81% [SHORTFALL]
+       rafique_2012_shahpur_bnm_gm_nores_flatbed_cgrain_sw3eg     196.0 134.803233 -31.22% [SHORTFALL]
+       rafique_2012_shahpur_bnm_gm_res_raisedbed_cgrain_sw3eg     201.6 119.890567 -40.53% [SHORTFALL]
+     rafique_2012_shahpur_bnm_gm_nores_raisedbed_cgrain_sw3eg     193.2 134.803233 -30.23% [SHORTFALL]
 
 Status: FLAG - At least one row failed the delta rule.
 Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_crop`, and `target_variable` in `observations/Rafique_2012_shahpur_obs.csv`.
@@ -83,8 +83,8 @@ Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_cro
 --- Treatment fit (obs vs sim) ---
 R² cutoff (minimum for PASS): 0.50
 Paired points (n): 64
-R²: 0.4720
-RMSE: 49.52 g C / m²
+R²: 0.3448
+RMSE: 50.93 g C / m²
 Status: FLAG - R² < 0.50 (poor obs–sim agreement).
 Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_crop`, and `target_variable` in `observations/Rafique_2012_shahpur_obs.csv`.
 

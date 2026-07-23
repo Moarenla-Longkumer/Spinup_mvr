@@ -12,22 +12,22 @@ Rows with missing simulated: 0
 Rows with invalid/missing observed (cannot compute %): 0
 
                                  Observation  Observed  Simulated          Difference
-karunakaran_2013_ct-b_zt-b_cgrain_sw3eg_2010     167.2 111.145425 -33.53% [SHORTFALL]
-karunakaran_2013_zt-b_ct-b_cgrain_sw3eg_2010     167.2 111.124600 -33.54% [SHORTFALL]
-karunakaran_2013_ct-b_zt-b_cgrain_sw3eg_2011     187.6 115.375050 -38.50% [SHORTFALL]
-karunakaran_2013_zt-b_ct-b_cgrain_sw3eg_2011     187.2 115.513050 -38.29% [SHORTFALL]
-     karunakaran_2013_ct-b_zt-b_cgrain_sbean      80.1  12.375550 -84.55% [SHORTFALL]
-     karunakaran_2013_zt-b_ct-b_cgrain_sbean      80.1  12.373287 -84.55% [SHORTFALL]
-          karunakaran_2013_no_r_cgrain_sbean      75.6  12.373900 -83.63% [SHORTFALL]
-           karunakaran_2013_w_r_cgrain_sbean      81.9  12.374050 -84.89% [SHORTFALL]
-           karunakaran_2013_s_r_cgrain_sbean      81.0  12.375750 -84.72% [SHORTFALL]
-         karunakaran_2013_w_s_r_cgrain_sbean      88.2  12.373975 -85.97% [SHORTFALL]
-     karunakaran_2013_ct-b_zt-b_cgrain_sw3eg     177.6 113.260238 -36.23% [SHORTFALL]
-     karunakaran_2013_zt-b_ct-b_cgrain_sw3eg     177.2 113.318825 -36.05% [SHORTFALL]
-          karunakaran_2013_no_r_cgrain_sw3eg     169.2 112.926100 -33.26% [SHORTFALL]
-           karunakaran_2013_w_r_cgrain_sw3eg     176.4 113.829700 -35.47% [SHORTFALL]
-           karunakaran_2013_s_r_cgrain_sw3eg     182.0 112.645950 -38.11% [SHORTFALL]
-         karunakaran_2013_w_s_r_cgrain_sw3eg     188.4 113.756375 -39.62% [SHORTFALL]
+karunakaran_2013_ct-b_zt-b_cgrain_sw3eg_2010     167.2 108.734700 -34.97% [SHORTFALL]
+karunakaran_2013_zt-b_ct-b_cgrain_sw3eg_2010     167.2 108.939400 -34.84% [SHORTFALL]
+karunakaran_2013_ct-b_zt-b_cgrain_sw3eg_2011     187.6 110.169800 -41.27% [SHORTFALL]
+karunakaran_2013_zt-b_ct-b_cgrain_sw3eg_2011     187.2 110.292825 -41.08% [SHORTFALL]
+     karunakaran_2013_ct-b_zt-b_cgrain_sbean      80.1  12.291150 -84.66% [SHORTFALL]
+     karunakaran_2013_zt-b_ct-b_cgrain_sbean      80.1  12.292100 -84.65% [SHORTFALL]
+          karunakaran_2013_no_r_cgrain_sbean      75.6  12.244400 -83.80% [SHORTFALL]
+           karunakaran_2013_w_r_cgrain_sbean      81.9  12.332800 -84.94% [SHORTFALL]
+           karunakaran_2013_s_r_cgrain_sbean      81.0  12.252350 -84.87% [SHORTFALL]
+         karunakaran_2013_w_s_r_cgrain_sbean      88.2  12.336950 -86.01% [SHORTFALL]
+     karunakaran_2013_ct-b_zt-b_cgrain_sw3eg     177.6 109.452250 -38.37% [SHORTFALL]
+     karunakaran_2013_zt-b_ct-b_cgrain_sw3eg     177.2 109.616112 -38.14% [SHORTFALL]
+          karunakaran_2013_no_r_cgrain_sw3eg     169.2 109.216600 -35.45% [SHORTFALL]
+           karunakaran_2013_w_r_cgrain_sw3eg     176.4 110.078775 -37.60% [SHORTFALL]
+           karunakaran_2013_s_r_cgrain_sw3eg     182.0 109.033725 -40.09% [SHORTFALL]
+         karunakaran_2013_w_s_r_cgrain_sw3eg     188.4 109.807625 -41.72% [SHORTFALL]
 
 Status: FLAG - At least one row failed the delta rule.
 Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_crop`, and `target_variable` in `observations/Karunakaran_2013_obs.csv`.
@@ -35,8 +35,8 @@ Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_cro
 --- Treatment fit (obs vs sim) ---
 R² cutoff (minimum for PASS): 0.50
 Paired points (n): 16
-R²: 0.9849
-RMSE: 66.52 g C / m²
+R²: 0.9822
+RMSE: 68.90 g C / m²
 Status: PASS - R² >= 0.50 with n >= 2.
 
 

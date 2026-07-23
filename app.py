@@ -30,6 +30,7 @@ st.write({
     "Biomass": row["biomass_result"],
     "N2O": row["n2o_result"],
     "Biomass livec plots": int(row["biomass_livec_plot_count"]) if str(row["biomass_livec_plot_count"]).isdigit() else row["biomass_livec_plot_count"],
+    "LIS plots": int(row["lis_plot_count"]) if str(row.get("lis_plot_count", "")).isdigit() else row.get("lis_plot_count", 0),
     "N2O summary plots": int(row["n2o_summary_plot_count"]) if str(row["n2o_summary_plot_count"]).isdigit() else row["n2o_summary_plot_count"],
 })
 
@@ -46,8 +47,8 @@ def parse_path_list(value) -> list[str]:
         return []
     return [p.strip() for p in str(value).split(";") if p.strip()]
 
-tab_summary, tab1, tab2, tab3 = st.tabs(
-    ["QA/QC Summary", "SOMSC", "Biomass", "N2O"]
+tab_summary, tab1, tab2, tab3, tab_lis = st.tabs(
+    ["QA/QC Summary", "SOMSC", "Biomass", "N2O", "LIS plots"]
 )
 
 with tab_summary:
@@ -122,3 +123,14 @@ with tab3:
     show_img(row["n2o_scatter_png"], "observed_vs_modeled_n2o.png")
     if Path(row["n2o_summary"]).exists():
         st.text(Path(row["n2o_summary"]).read_text(encoding="utf-8", errors="replace"))
+
+with tab_lis:
+    lis_paths = parse_path_list(row.get("lis_pngs", ""))
+    if lis_paths:
+        st.markdown("**DayCent `.lis` time series (`lis_plots`)**")
+        for lis_path in lis_paths:
+            show_img(lis_path, Path(lis_path).name)
+    elif int(row.get("lis_plot_count") or 0) > 0:
+        st.info("LIS plot paths missing from inventory; re-run update_dashboard.py.")
+    else:
+        st.info("No LIS plots found for this site.")

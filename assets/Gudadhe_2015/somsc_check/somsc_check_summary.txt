@@ -88,17 +88,17 @@ Average SOMSC at end of all experimental phases: 5,282.73 g C / m²
 Status: Successful Run
 
 --- Output ---
--> Checking t1 (Years: 2008, Day: 66)... SUCCESS: 5423.27
- -> Checking t2 (Years: 2008, Day: 66)... SUCCESS: 5263.87
- -> Checking t3 (Years: 2008, Day: 66)... SUCCESS: 5273.50
- -> Checking t4 (Years: 2008, Day: 66)... SUCCESS: 5282.98
- -> Checking t5 (Years: 2008, Day: 66)... SUCCESS: 5292.31
- -> Checking t6 (Years: 2008, Day: 66)... SUCCESS: 5254.09
- -> Checking t7 (Years: 2008, Day: 66)... SUCCESS: 5252.96
- -> Checking v1 (Years: 2008, Day: 66)... SUCCESS: 5291.83
- -> Checking v2 (Years: 2008, Day: 66)... SUCCESS: 5291.85
- -> Checking v3 (Years: 2008, Day: 66)... SUCCESS: 5291.86
- -> Checking v4 (Years: 2008, Day: 66)... SUCCESS: 5291.88
+-> Checking t1 (Years: 2008, Days: 66)... SUCCESS: 5423.27
+ -> Checking t2 (Years: 2008, Days: 66)... SUCCESS: 5263.87
+ -> Checking t3 (Years: 2008, Days: 66)... SUCCESS: 5273.50
+ -> Checking t4 (Years: 2008, Days: 66)... SUCCESS: 5282.98
+ -> Checking t5 (Years: 2008, Days: 66)... SUCCESS: 5292.31
+ -> Checking t6 (Years: 2008, Days: 66)... SUCCESS: 5254.09
+ -> Checking t7 (Years: 2008, Days: 66)... SUCCESS: 5252.96
+ -> Checking v1 (Years: 2008, Days: 66)... SUCCESS: 5291.83
+ -> Checking v2 (Years: 2008, Days: 66)... SUCCESS: 5291.85
+ -> Checking v3 (Years: 2008, Days: 66)... SUCCESS: 5291.86
+ -> Checking v4 (Years: 2008, Days: 66)... SUCCESS: 5291.88
 
 Standard PEST++ output file written to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Gudadhe_2015/output_somsc.txt'
 Averaged comparison data saved to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Gudadhe_2015/averaged_somsc_comparison.csv'

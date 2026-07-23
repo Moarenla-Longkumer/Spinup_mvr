@@ -1,77 +1,77 @@
 SOMSC Check Summary for Site: Meena_2015
 
-RESULT: Model NEEDS INVESTIGATION - Base SOMSC is below SoilGrids observation (-57.58%).
+RESULT: Model NEEDS INVESTIGATION - Base SOMSC is below SoilGrids observation (-84.41%).
 
 --- Spinup Analysis ---
-Initial SOMSC (Year 0): 1,915.27 g C / m²
-Change during Equilibrium Phase: +1,078.63 g C / m²
-Change during Base Phase: -1,434.67 g C / m²
-Final SOMSC at end of Base Phase: 1,583.20 g C / m²
+Initial SOMSC (Year 0): 1,839.23 g C / m²
+Change during Equilibrium Phase: +445.14 g C / m²
+Change during Base Phase: -1,710.27 g C / m²
+Final SOMSC at end of Base Phase: 581.88 g C / m²
 
 --- SoilGrids Comparison ---
 SoilGrids Observed Value: 3,732.46 g C / m²
-Model is 57.58% lower than observation.
-(Difference: -2,149.26 g C / m²)
+Model is 84.41% lower than observation.
+(Difference: -3,150.58 g C / m²)
 
 Rule: FAIL if model < observation; PASS if model >= observation. Any positive gap passes (no upper limit).
 
 --- Treatment SOMSC Change Summary ---
 Source: soilc.out (som1c(2) + som2c(2) + som3c)
 Treatments assessed (n): 16
-Experiments with SOMSC increase: 8, SOMSC decrease: 8
+Experiments with SOMSC increase: 13, SOMSC decrease: 3
 
 SOMSC Increase (g C / m²):
-  + TRT_MCG_ZT_MUL (+94.67)
-  + TRT_MCG_ZT_REM (+12.76)
-  + TRT_MLG_ZT_MUL (+92.49)
-  + TRT_MLG_ZT_REM (+4.29)
-  + TRT_MMG_ZT_MUL (+84.74)
-  + TRT_MMG_ZT_REM (+17.12)
-  + TRT_MWG_ZT_MUL (+150.66)
-  + TRT_MWG_ZT_REM (+33.01)
+  + TRT_MCG_CT_INC (+67.76)
+  + TRT_MCG_ZT_MUL (+111.40)
+  + TRT_MCG_ZT_REM (+47.16)
+  + TRT_MLG_CT_INC (+78.03)
+  + TRT_MLG_ZT_MUL (+109.74)
+  + TRT_MLG_ZT_REM (+39.47)
+  + TRT_MMG_CT_INC (+49.30)
+  + TRT_MMG_ZT_MUL (+101.67)
+  + TRT_MMG_ZT_REM (+52.58)
+  + TRT_MWG_CT_INC (+125.74)
+  + TRT_MWG_CT_REM (+0.02)
+  + TRT_MWG_ZT_MUL (+156.42)
+  + TRT_MWG_ZT_REM (+62.02)
 
 SOMSC Decrease (g C / m²):
-  - TRT_MCG_CT_INC (-162.24)
-  - TRT_MCG_CT_REM (-269.69)
-  - TRT_MLG_CT_INC (-138.59)
-  - TRT_MLG_CT_REM (-279.56)
-  - TRT_MMG_CT_INC (-176.15)
-  - TRT_MMG_CT_REM (-260.46)
-  - TRT_MWG_CT_INC (-69.86)
-  - TRT_MWG_CT_REM (-252.27)
+  - TRT_MCG_CT_REM (-11.38)
+  - TRT_MLG_CT_REM (-19.57)
+  - TRT_MMG_CT_REM (-6.61)
 
 --- Experimental Analysis ---
-'meena_2015_trt_mcg_ct_inc_somsc' Change: -162.24 g C / m² (End value: 3,570.20)
-'meena_2015_trt_mcg_ct_rem_somsc' Change: -269.69 g C / m² (End value: 3,462.75)
-'meena_2015_trt_mcg_zt_mul_somsc' Change: +94.67 g C / m² (End value: 3,827.12)
-'meena_2015_trt_mcg_zt_rem_somsc' Change: +12.76 g C / m² (End value: 3,745.21)
-'meena_2015_trt_mlg_ct_inc_somsc' Change: -138.59 g C / m² (End value: 3,593.86)
-'meena_2015_trt_mlg_ct_rem_somsc' Change: -279.56 g C / m² (End value: 3,452.88)
-'meena_2015_trt_mlg_zt_mul_somsc' Change: +92.49 g C / m² (End value: 3,824.93)
-'meena_2015_trt_mlg_zt_rem_somsc' Change: +4.29 g C / m² (End value: 3,736.74)
-'meena_2015_trt_mmg_ct_inc_somsc' Change: -176.15 g C / m² (End value: 3,556.29)
-'meena_2015_trt_mmg_ct_rem_somsc' Change: -260.46 g C / m² (End value: 3,471.98)
-'meena_2015_trt_mmg_zt_mul_somsc' Change: +84.74 g C / m² (End value: 3,817.18)
-'meena_2015_trt_mmg_zt_rem_somsc' Change: +17.12 g C / m² (End value: 3,749.56)
-'meena_2015_trt_mwg_ct_inc_somsc' Change: -69.86 g C / m² (End value: 3,662.58)
-'meena_2015_trt_mwg_ct_rem_somsc' Change: -252.27 g C / m² (End value: 3,480.18)
-'meena_2015_trt_mwg_zt_mul_somsc' Change: +150.66 g C / m² (End value: 3,883.11)
-'meena_2015_trt_mwg_zt_rem_somsc' Change: +33.01 g C / m² (End value: 3,765.46)
+'meena_2015_trt_mcg_ct_inc_somsc' Change: +67.76 g C / m² (End value: 3,800.22)
+'meena_2015_trt_mcg_ct_rem_somsc' Change: -11.38 g C / m² (End value: 3,721.08)
+'meena_2015_trt_mcg_zt_mul_somsc' Change: +111.40 g C / m² (End value: 3,843.86)
+'meena_2015_trt_mcg_zt_rem_somsc' Change: +47.16 g C / m² (End value: 3,779.62)
+'meena_2015_trt_mlg_ct_inc_somsc' Change: +78.03 g C / m² (End value: 3,810.49)
+'meena_2015_trt_mlg_ct_rem_somsc' Change: -19.57 g C / m² (End value: 3,712.90)
+'meena_2015_trt_mlg_zt_mul_somsc' Change: +109.74 g C / m² (End value: 3,842.20)
+'meena_2015_trt_mlg_zt_rem_somsc' Change: +39.47 g C / m² (End value: 3,771.93)
+'meena_2015_trt_mmg_ct_inc_somsc' Change: +49.30 g C / m² (End value: 3,781.76)
+'meena_2015_trt_mmg_ct_rem_somsc' Change: -6.61 g C / m² (End value: 3,725.85)
+'meena_2015_trt_mmg_zt_mul_somsc' Change: +101.67 g C / m² (End value: 3,834.14)
+'meena_2015_trt_mmg_zt_rem_somsc' Change: +52.58 g C / m² (End value: 3,785.05)
+'meena_2015_trt_mwg_ct_inc_somsc' Change: +125.74 g C / m² (End value: 3,858.21)
+'meena_2015_trt_mwg_ct_rem_somsc' Change: +0.02 g C / m² (End value: 3,732.48)
+'meena_2015_trt_mwg_zt_mul_somsc' Change: +156.42 g C / m² (End value: 3,888.89)
+'meena_2015_trt_mwg_zt_rem_somsc' Change: +62.02 g C / m² (End value: 3,794.48)
 
-Average SOMSC at end of all experimental phases: 3,662.50 g C / m²
+Average SOMSC at end of all experimental phases: 3,792.70 g C / m²
 
 --- Calibration Script Test ---
 Status: Successful Run
 
 --- Output ---
--> Checking trt_group_mmg (Years: 2007, Day: 176)... SUCCESS: 3674.85
- -> Checking trt_group_mcg (Years: 2007, Day: 176)... SUCCESS: 3677.34
- -> Checking trt_group_mlg (Years: 2007, Day: 176)... SUCCESS: 3677.44
- -> Checking trt_group_mwg (Years: 2007, Day: 176)... SUCCESS: 3723.81
- -> Checking trt_group_ct_rem (Years: 2007, Day: 176)... SUCCESS: 3489.78
- -> Checking trt_group_ct_inc (Years: 2007, Day: 176)... SUCCESS: 3622.70
- -> Checking trt_group_zt_rem (Years: 2007, Day: 176)... SUCCESS: 3778.60
- -> Checking trt_group_zt_mul (Years: 2007, Day: 176)... SUCCESS: 3862.35
+-> Checking trt_group_mmg (Years: 2007, Days: 176)... SUCCESS: 3794.98
+ -> Checking trt_group_mcg (Years: 2007, Days: 176)... SUCCESS: 3799.45
+ -> Checking trt_group_mlg (Years: 2007, Days: 176)... SUCCESS: 3796.79
+ -> Checking trt_group_mwg (Years: 2007, Days: 176)... SUCCESS: 3832.41
+ -> Checking trt_group_ct_rem (Years: 2007, Days: 176)... SUCCESS: 3734.78
+ -> Checking trt_group_ct_inc (Years: 2007, Days: 176)... SUCCESS: 3828.76
+ -> Checking trt_group_zt_rem (Years: 2007, Days: 176)... SUCCESS: 3796.49
+ -> Checking trt_group_zt_mul (Years: 2007, Days: 176)... SUCCESS: 3863.60
 
 Standard PEST++ output file written to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Meena_2015/output_somsc.txt'
 Averaged comparison data saved to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Meena_2015/averaged_somsc_comparison.csv'
@@ -91,30 +91,30 @@ Rows with missing simulated: 0
 Rows with invalid/missing observed (cannot compute %): 0
 
                       Observation  Observed   Simulated Difference
-   meena_2015_trt_group_mmg_somsc  1297.125 3674.851050   +183.31%
-   meena_2015_trt_group_mcg_somsc  1568.835 3677.337750   +134.40%
-   meena_2015_trt_group_mlg_somsc  1358.775 3677.440400   +170.64%
-   meena_2015_trt_group_mwg_somsc  1434.150 3723.809050   +159.65%
-meena_2015_trt_group_ct_rem_somsc  1209.360 3489.782825   +188.56%
-meena_2015_trt_group_ct_inc_somsc  1430.460 3622.700850   +153.25%
-meena_2015_trt_group_zt_rem_somsc  1480.500 3778.601850   +155.22%
-meena_2015_trt_group_zt_mul_somsc  1556.700 3862.352725   +148.11%
+   meena_2015_trt_group_mmg_somsc  1297.125 3794.983300   +192.57%
+   meena_2015_trt_group_mcg_somsc  1568.835 3799.447225   +142.18%
+   meena_2015_trt_group_mlg_somsc  1358.775 3796.786275   +179.43%
+   meena_2015_trt_group_mwg_somsc  1434.150 3832.414175   +167.23%
+meena_2015_trt_group_ct_rem_somsc  1209.360 3734.777175   +208.82%
+meena_2015_trt_group_ct_inc_somsc  1430.460 3828.761600   +167.66%
+meena_2015_trt_group_zt_rem_somsc  1480.500 3796.487775   +156.43%
+meena_2015_trt_group_zt_mul_somsc  1556.700 3863.604425   +148.19%
 
 Status: PASS - No shortfalls; simulated meets or exceeds observed.
 
 --- Treatment fit (obs vs sim) ---
 R² cutoff (minimum for PASS): 0.50
 Paired points (n): 8
-R²: 0.5660
-RMSE: 2272.71 g C / m²
+R²: 0.5299
+RMSE: 2390.76 g C / m²
 Status: PASS - R² >= 0.50 with n >= 2.
 
 observation_name,treatment_name,target_years,target_day,observed_value,simulated_value_avg
-meena_2015_trt_group_mmg_somsc,trt_group_mmg,2007,176,1297.125,3674.85105
-meena_2015_trt_group_mcg_somsc,trt_group_mcg,2007,176,1568.835,3677.33775
-meena_2015_trt_group_mlg_somsc,trt_group_mlg,2007,176,1358.775,3677.4404
-meena_2015_trt_group_mwg_somsc,trt_group_mwg,2007,176,1434.15,3723.80905
-meena_2015_trt_group_ct_rem_somsc,trt_group_ct_rem,2007,176,1209.36,3489.7828250000002
-meena_2015_trt_group_ct_inc_somsc,trt_group_ct_inc,2007,176,1430.46,3622.70085
-meena_2015_trt_group_zt_rem_somsc,trt_group_zt_rem,2007,176,1480.5,3778.60185
-meena_2015_trt_group_zt_mul_somsc,trt_group_zt_mul,2007,176,1556.7,3862.3527249999997
+meena_2015_trt_group_mmg_somsc,trt_group_mmg,2007,176,1297.125,3794.9833000000003
+meena_2015_trt_group_mcg_somsc,trt_group_mcg,2007,176,1568.835,3799.447225
+meena_2015_trt_group_mlg_somsc,trt_group_mlg,2007,176,1358.775,3796.786275
+meena_2015_trt_group_mwg_somsc,trt_group_mwg,2007,176,1434.15,3832.414175
+meena_2015_trt_group_ct_rem_somsc,trt_group_ct_rem,2007,176,1209.36,3734.7771749999997
+meena_2015_trt_group_ct_inc_somsc,trt_group_ct_inc,2007,176,1430.46,3828.7616000000003
+meena_2015_trt_group_zt_rem_somsc,trt_group_zt_rem,2007,176,1480.5,3796.4877749999996
+meena_2015_trt_group_zt_mul_somsc,trt_group_zt_mul,2007,176,1556.7,3863.6044249999995

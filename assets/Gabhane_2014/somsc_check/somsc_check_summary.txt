@@ -18,68 +18,68 @@ Rule: FAIL if model < observation; PASS if model >= observation. Any positive ga
 --- Treatment SOMSC Change Summary ---
 Source: soilc.out (som1c(2) + som2c(2) + som3c)
 Treatments assessed (n): 10
-Experiments with SOMSC increase: 3, SOMSC decrease: 7
+Experiments with SOMSC increase: 6, SOMSC decrease: 4
 
 SOMSC Increase (g C / m²):
-  + TRT_T1_F4 (+10.75)
-  + TRT_T1_F5 (+342.69)
-  + TRT_T2_F5 (+269.12)
+  + TRT_T1_F3 (+167.36)
+  + TRT_T1_F4 (+368.63)
+  + TRT_T1_F5 (+2123.66)
+  + TRT_T2_F3 (+176.24)
+  + TRT_T2_F4 (+366.14)
+  + TRT_T2_F5 (+2030.34)
 
 SOMSC Decrease (g C / m²):
-  - TRT_T1_F1 (-63.32)
-  - TRT_T1_F2 (-64.59)
-  - TRT_T1_F3 (-26.92)
-  - TRT_T2_F1 (-59.93)
-  - TRT_T2_F2 (-61.25)
-  - TRT_T2_F3 (-30.74)
-  - TRT_T2_F4 (-0.25)
+  - TRT_T1_F1 (-25.05)
+  - TRT_T1_F2 (-33.71)
+  - TRT_T2_F1 (-4.36)
+  - TRT_T2_F2 (-13.68)
 
 --- Experimental Analysis ---
-'gabhane_2014_trt_t1_f1_somsc' Change: -63.32 g C / m² (End value: 3,225.24)
-'gabhane_2014_trt_t1_f2_somsc' Change: -64.59 g C / m² (End value: 3,223.98)
-'gabhane_2014_trt_t1_f3_somsc' Change: -26.92 g C / m² (End value: 3,261.65)
-'gabhane_2014_trt_t1_f4_somsc' Change: +10.75 g C / m² (End value: 3,299.32)
-'gabhane_2014_trt_t1_f5_somsc' Change: +342.69 g C / m² (End value: 3,631.26)
-'gabhane_2014_trt_t2_f1_somsc' Change: -59.93 g C / m² (End value: 3,228.64)
-'gabhane_2014_trt_t2_f2_somsc' Change: -61.25 g C / m² (End value: 3,227.31)
-'gabhane_2014_trt_t2_f3_somsc' Change: -30.74 g C / m² (End value: 3,257.83)
-'gabhane_2014_trt_t2_f4_somsc' Change: -0.25 g C / m² (End value: 3,288.31)
-'gabhane_2014_trt_t2_f5_somsc' Change: +269.12 g C / m² (End value: 3,557.69)
+'gabhane_2014_trt_t1_f1_somsc' Change: -25.05 g C / m² (End value: 3,263.52)
+'gabhane_2014_trt_t1_f2_somsc' Change: -33.71 g C / m² (End value: 3,254.86)
+'gabhane_2014_trt_t1_f3_somsc' Change: +167.36 g C / m² (End value: 3,455.93)
+'gabhane_2014_trt_t1_f4_somsc' Change: +368.63 g C / m² (End value: 3,657.19)
+'gabhane_2014_trt_t1_f5_somsc' Change: +2,123.66 g C / m² (End value: 5,412.23)
+'gabhane_2014_trt_t2_f1_somsc' Change: -4.36 g C / m² (End value: 3,284.21)
+'gabhane_2014_trt_t2_f2_somsc' Change: -13.68 g C / m² (End value: 3,274.89)
+'gabhane_2014_trt_t2_f3_somsc' Change: +176.24 g C / m² (End value: 3,464.80)
+'gabhane_2014_trt_t2_f4_somsc' Change: +366.14 g C / m² (End value: 3,654.70)
+'gabhane_2014_trt_t2_f5_somsc' Change: +2,030.34 g C / m² (End value: 5,318.91)
 
-Average SOMSC at end of all experimental phases: 3,320.12 g C / m²
+Average SOMSC at end of all experimental phases: 3,804.12 g C / m²
 
 --- Calibration Script Test ---
 Status: Successful Run
 
 --- Output ---
--> Checking trt_ct (Years: 2009, Day: 300)... 
+-> Checking trt_ct (Years: 2009, Days: 300)... 
     [WARN] File missing: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Gabhane_2014/Gabhane_2014_out/Gabhane_2014_TRT_CT_F1_output/soilc.out 
     [WARN] File missing: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Gabhane_2014/Gabhane_2014_out/Gabhane_2014_TRT_CT_F2_output/soilc.out 
     [WARN] File missing: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Gabhane_2014/Gabhane_2014_out/Gabhane_2014_TRT_CT_F3_output/soilc.out 
     [WARN] File missing: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Gabhane_2014/Gabhane_2014_out/Gabhane_2014_TRT_CT_F4_output/soilc.out 
     [WARN] File missing: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Gabhane_2014/Gabhane_2014_out/Gabhane_2014_TRT_CT_F5_output/soilc.out FAILED: No matching data found.
- -> Checking trt_mt (Years: 2009, Day: 300)... 
+ -> Checking trt_mt (Years: 2009, Days: 300)... 
     [WARN] File missing: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Gabhane_2014/Gabhane_2014_out/Gabhane_2014_TRT_MT_F1_output/soilc.out 
     [WARN] File missing: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Gabhane_2014/Gabhane_2014_out/Gabhane_2014_TRT_MT_F2_output/soilc.out 
     [WARN] File missing: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Gabhane_2014/Gabhane_2014_out/Gabhane_2014_TRT_MT_F3_output/soilc.out 
     [WARN] File missing: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Gabhane_2014/Gabhane_2014_out/Gabhane_2014_TRT_MT_F4_output/soilc.out 
     [WARN] File missing: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Gabhane_2014/Gabhane_2014_out/Gabhane_2014_TRT_MT_F5_output/soilc.out FAILED: No matching data found.
- -> Checking trt_f1 (Years: 2009, Day: 300)... 
+ -> Checking trt_f1 (Years: 2009, Days: 300)... 
     [WARN] File missing: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Gabhane_2014/Gabhane_2014_out/Gabhane_2014_TRT_CT_F1_output/soilc.out 
     [WARN] File missing: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Gabhane_2014/Gabhane_2014_out/Gabhane_2014_TRT_MT_F1_output/soilc.out FAILED: No matching data found.
- -> Checking trt_f2 (Years: 2009, Day: 300)... 
+ -> Checking trt_f2 (Years: 2009, Days: 300)... 
     [WARN] File missing: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Gabhane_2014/Gabhane_2014_out/Gabhane_2014_TRT_CT_F2_output/soilc.out 
     [WARN] File missing: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Gabhane_2014/Gabhane_2014_out/Gabhane_2014_TRT_MT_F2_output/soilc.out FAILED: No matching data found.
- -> Checking trt_f3 (Years: 2009, Day: 300)... 
+ -> Checking trt_f3 (Years: 2009, Days: 300)... 
     [WARN] File missing: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Gabhane_2014/Gabhane_2014_out/Gabhane_2014_TRT_CT_F3_output/soilc.out 
     [WARN] File missing: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Gabhane_2014/Gabhane_2014_out/Gabhane_2014_TRT_MT_F3_output/soilc.out FAILED: No matching data found.
- -> Checking trt_f4 (Years: 2009, Day: 300)... 
+ -> Checking trt_f4 (Years: 2009, Days: 300)... 
     [WARN] File missing: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Gabhane_2014/Gabhane_2014_out/Gabhane_2014_TRT_CT_F4_output/soilc.out 
     [WARN] File missing: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Gabhane_2014/Gabhane_2014_out/Gabhane_2014_TRT_MT_F4_output/soilc.out FAILED: No matching data found.
- -> Checking trt_f5 (Years: 2009, Day: 300)... 
+ -> Checking trt_f5 (Years: 2009, Days: 300)... 
     [WARN] File missing: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Gabhane_2014/Gabhane_2014_out/Gabhane_2014_TRT_CT_F5_output/soilc.out 
     [WARN] File missing: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Gabhane_2014/Gabhane_2014_out/Gabhane_2014_TRT_MT_F5_output/soilc.out FAILED: No matching data found.
- -> Checking trt_f6 (Years: 2009, Day: 300)... 
+ -> Checking trt_f6 (Years: 2009, Days: 300)... 
     [WARN] File missing: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Gabhane_2014/Gabhane_2014_out/Gabhane_2014_TRT_MT_F6_output/soilc.out 
     [WARN] File missing: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Gabhane_2014/Gabhane_2014_out/Gabhane_2014_TRT_CT_F6_output/soilc.out FAILED: No matching data found.
 

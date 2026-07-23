@@ -3,15 +3,15 @@ SOMSC Check Summary for Site: Chary_2019
 RESULT: Model NEEDS INVESTIGATION - Base SOMSC is below SoilGrids observation (-91.60%).
 
 --- Spinup Analysis ---
-Initial SOMSC (Year 0): 1,905.72 g C / m²
-Change during Equilibrium Phase: +3,172.94 g C / m²
-Change during Base Phase: -4,887.42 g C / m²
-Final SOMSC at end of Base Phase: 271.20 g C / m²
+Initial SOMSC (Year 0): 1,905.75 g C / m²
+Change during Equilibrium Phase: +3,106.38 g C / m²
+Change during Base Phase: -4,820.11 g C / m²
+Final SOMSC at end of Base Phase: 271.04 g C / m²
 
 --- SoilGrids Comparison ---
 SoilGrids Observed Value: 3,226.80 g C / m²
 Model is 91.60% lower than observation.
-(Difference: -2,955.60 g C / m²)
+(Difference: -2,955.76 g C / m²)
 
 Rule: FAIL if model < observation; PASS if model >= observation. Any positive gap passes (no upper limit).
 
@@ -21,161 +21,161 @@ Treatments assessed (n): 48
 Experiments with SOMSC increase: 25, SOMSC decrease: 23
 
 SOMSC Increase (g C / m²):
-  + BB_INM (+394.99)
-  + BB_O (+94.13)
+  + BB_INM (+394.98)
+  + BB_O (+93.81)
   + BC_INM (+402.29)
-  + BC_O (+106.46)
-  + BG_INM (+112.96)
-  + BG_O (+53.99)
-  + CC_INM (+403.82)
-  + CC_O (+122.04)
-  + CG_INM (+118.31)
-  + CG_O (+79.13)
-  + CaC_INM (+404.68)
-  + CaC_O (+111.09)
-  + CaCa_INM (+421.30)
-  + CaCa_O (+115.77)
-  + CaCa_RDF (+3.01)
-  + CaG_INM (+123.70)
-  + CaG_O (+66.53)
-  + GG_INM (+11.88)
-  + GG_O (+33.32)
-  + SC_INM (+90.58)
-  + SC_O (+99.60)
-  + SG_INM (+101.78)
-  + SG_O (+50.58)
-  + SS_INM (+254.47)
-  + SS_O (+69.65)
+  + BC_O (+106.24)
+  + BG_INM (+112.95)
+  + BG_O (+53.81)
+  + CC_INM (+403.86)
+  + CC_O (+121.94)
+  + CG_INM (+118.33)
+  + CG_O (+79.10)
+  + CaC_INM (+404.60)
+  + CaC_O (+111.08)
+  + CaCa_INM (+421.11)
+  + CaCa_O (+115.65)
+  + CaCa_RDF (+2.88)
+  + CaG_INM (+123.64)
+  + CaG_O (+66.46)
+  + GG_INM (+11.90)
+  + GG_O (+33.34)
+  + SC_INM (+90.60)
+  + SC_O (+99.58)
+  + SG_INM (+101.80)
+  + SG_O (+50.59)
+  + SS_INM (+254.50)
+  + SS_O (+69.68)
 
 SOMSC Decrease (g C / m²):
-  - BB_C (-77.69)
+  - BB_C (-77.99)
   - BB_RDF (-5.74)
-  - BC_C (-63.14)
-  - BC_RDF (-9.53)
-  - BG_C (-104.77)
+  - BC_C (-63.24)
+  - BC_RDF (-9.54)
+  - BG_C (-104.93)
   - BG_RDF (-63.28)
-  - CC_C (-47.85)
-  - CC_RDF (-22.23)
-  - CG_C (-65.80)
-  - CG_RDF (-69.87)
-  - CaC_C (-56.78)
-  - CaC_RDF (-10.11)
-  - CaCa_C (-32.76)
-  - CaG_C (-79.24)
-  - CaG_RDF (-59.48)
-  - GG_C (-115.37)
-  - GG_RDF (-115.32)
-  - SC_C (-61.79)
-  - SC_RDF (-49.85)
-  - SG_C (-101.55)
-  - SG_RDF (-101.48)
-  - SS_C (-83.93)
-  - SS_RDF (-83.87)
+  - CC_C (-47.96)
+  - CC_RDF (-22.22)
+  - CG_C (-65.85)
+  - CG_RDF (-69.86)
+  - CaC_C (-56.91)
+  - CaC_RDF (-10.21)
+  - CaCa_C (-33.03)
+  - CaG_C (-79.40)
+  - CaG_RDF (-59.57)
+  - GG_C (-115.35)
+  - GG_RDF (-115.31)
+  - SC_C (-61.82)
+  - SC_RDF (-49.83)
+  - SG_C (-101.53)
+  - SG_RDF (-101.46)
+  - SS_C (-83.91)
+  - SS_RDF (-83.84)
 
 --- Experimental Analysis ---
-'chary_2019_bb_c_somsc' Change: -77.69 g C / m² (End value: 3,149.08)
-'chary_2019_bb_inm_somsc' Change: +394.99 g C / m² (End value: 3,621.77)
-'chary_2019_bb_o_somsc' Change: +94.13 g C / m² (End value: 3,320.91)
+'chary_2019_bb_c_somsc' Change: -77.99 g C / m² (End value: 3,148.78)
+'chary_2019_bb_inm_somsc' Change: +394.98 g C / m² (End value: 3,621.76)
+'chary_2019_bb_o_somsc' Change: +93.81 g C / m² (End value: 3,320.59)
 'chary_2019_bb_rdf_somsc' Change: -5.74 g C / m² (End value: 3,221.04)
-'chary_2019_bc_c_somsc' Change: -63.14 g C / m² (End value: 3,163.63)
+'chary_2019_bc_c_somsc' Change: -63.24 g C / m² (End value: 3,163.54)
 'chary_2019_bc_inm_somsc' Change: +402.29 g C / m² (End value: 3,629.06)
-'chary_2019_bc_o_somsc' Change: +106.46 g C / m² (End value: 3,333.24)
-'chary_2019_bc_rdf_somsc' Change: -9.53 g C / m² (End value: 3,217.24)
-'chary_2019_bg_c_somsc' Change: -104.77 g C / m² (End value: 3,122.00)
-'chary_2019_bg_inm_somsc' Change: +112.96 g C / m² (End value: 3,339.74)
-'chary_2019_bg_o_somsc' Change: +53.99 g C / m² (End value: 3,280.76)
+'chary_2019_bc_o_somsc' Change: +106.24 g C / m² (End value: 3,333.02)
+'chary_2019_bc_rdf_somsc' Change: -9.54 g C / m² (End value: 3,217.24)
+'chary_2019_bg_c_somsc' Change: -104.93 g C / m² (End value: 3,121.84)
+'chary_2019_bg_inm_somsc' Change: +112.95 g C / m² (End value: 3,339.73)
+'chary_2019_bg_o_somsc' Change: +53.81 g C / m² (End value: 3,280.59)
 'chary_2019_bg_rdf_somsc' Change: -63.28 g C / m² (End value: 3,163.50)
-'chary_2019_cc_c_somsc' Change: -47.85 g C / m² (End value: 3,178.93)
-'chary_2019_cc_inm_somsc' Change: +403.82 g C / m² (End value: 3,630.60)
-'chary_2019_cc_o_somsc' Change: +122.04 g C / m² (End value: 3,348.81)
-'chary_2019_cc_rdf_somsc' Change: -22.23 g C / m² (End value: 3,204.55)
-'chary_2019_cg_c_somsc' Change: -65.80 g C / m² (End value: 3,160.98)
-'chary_2019_cg_inm_somsc' Change: +118.31 g C / m² (End value: 3,345.09)
-'chary_2019_cg_o_somsc' Change: +79.13 g C / m² (End value: 3,305.90)
-'chary_2019_cg_rdf_somsc' Change: -69.87 g C / m² (End value: 3,156.91)
-'chary_2019_cac_c_somsc' Change: -56.78 g C / m² (End value: 3,170.00)
-'chary_2019_cac_inm_somsc' Change: +404.68 g C / m² (End value: 3,631.46)
-'chary_2019_cac_o_somsc' Change: +111.09 g C / m² (End value: 3,337.87)
-'chary_2019_cac_rdf_somsc' Change: -10.11 g C / m² (End value: 3,216.67)
-'chary_2019_caca_c_somsc' Change: -32.76 g C / m² (End value: 3,194.01)
-'chary_2019_caca_inm_somsc' Change: +421.30 g C / m² (End value: 3,648.07)
-'chary_2019_caca_o_somsc' Change: +115.77 g C / m² (End value: 3,342.55)
-'chary_2019_caca_rdf_somsc' Change: +3.01 g C / m² (End value: 3,229.79)
-'chary_2019_cag_c_somsc' Change: -79.24 g C / m² (End value: 3,147.54)
-'chary_2019_cag_inm_somsc' Change: +123.70 g C / m² (End value: 3,350.48)
-'chary_2019_cag_o_somsc' Change: +66.53 g C / m² (End value: 3,293.31)
-'chary_2019_cag_rdf_somsc' Change: -59.48 g C / m² (End value: 3,167.30)
-'chary_2019_gg_c_somsc' Change: -115.37 g C / m² (End value: 3,111.41)
-'chary_2019_gg_inm_somsc' Change: +11.88 g C / m² (End value: 3,238.66)
-'chary_2019_gg_o_somsc' Change: +33.32 g C / m² (End value: 3,260.10)
-'chary_2019_gg_rdf_somsc' Change: -115.32 g C / m² (End value: 3,111.45)
-'chary_2019_sc_c_somsc' Change: -61.79 g C / m² (End value: 3,164.99)
-'chary_2019_sc_inm_somsc' Change: +90.58 g C / m² (End value: 3,317.35)
-'chary_2019_sc_o_somsc' Change: +99.60 g C / m² (End value: 3,326.38)
-'chary_2019_sc_rdf_somsc' Change: -49.85 g C / m² (End value: 3,176.93)
-'chary_2019_sg_c_somsc' Change: -101.55 g C / m² (End value: 3,125.23)
-'chary_2019_sg_inm_somsc' Change: +101.78 g C / m² (End value: 3,328.56)
-'chary_2019_sg_o_somsc' Change: +50.58 g C / m² (End value: 3,277.35)
-'chary_2019_sg_rdf_somsc' Change: -101.48 g C / m² (End value: 3,125.30)
-'chary_2019_ss_c_somsc' Change: -83.93 g C / m² (End value: 3,142.85)
-'chary_2019_ss_inm_somsc' Change: +254.47 g C / m² (End value: 3,481.25)
-'chary_2019_ss_o_somsc' Change: +69.65 g C / m² (End value: 3,296.43)
-'chary_2019_ss_rdf_somsc' Change: -83.87 g C / m² (End value: 3,142.91)
+'chary_2019_cc_c_somsc' Change: -47.96 g C / m² (End value: 3,178.82)
+'chary_2019_cc_inm_somsc' Change: +403.86 g C / m² (End value: 3,630.63)
+'chary_2019_cc_o_somsc' Change: +121.94 g C / m² (End value: 3,348.72)
+'chary_2019_cc_rdf_somsc' Change: -22.22 g C / m² (End value: 3,204.56)
+'chary_2019_cg_c_somsc' Change: -65.85 g C / m² (End value: 3,160.93)
+'chary_2019_cg_inm_somsc' Change: +118.33 g C / m² (End value: 3,345.10)
+'chary_2019_cg_o_somsc' Change: +79.10 g C / m² (End value: 3,305.88)
+'chary_2019_cg_rdf_somsc' Change: -69.86 g C / m² (End value: 3,156.92)
+'chary_2019_cac_c_somsc' Change: -56.91 g C / m² (End value: 3,169.87)
+'chary_2019_cac_inm_somsc' Change: +404.60 g C / m² (End value: 3,631.38)
+'chary_2019_cac_o_somsc' Change: +111.08 g C / m² (End value: 3,337.85)
+'chary_2019_cac_rdf_somsc' Change: -10.21 g C / m² (End value: 3,216.57)
+'chary_2019_caca_c_somsc' Change: -33.03 g C / m² (End value: 3,193.74)
+'chary_2019_caca_inm_somsc' Change: +421.11 g C / m² (End value: 3,647.89)
+'chary_2019_caca_o_somsc' Change: +115.65 g C / m² (End value: 3,342.42)
+'chary_2019_caca_rdf_somsc' Change: +2.88 g C / m² (End value: 3,229.66)
+'chary_2019_cag_c_somsc' Change: -79.40 g C / m² (End value: 3,147.37)
+'chary_2019_cag_inm_somsc' Change: +123.64 g C / m² (End value: 3,350.42)
+'chary_2019_cag_o_somsc' Change: +66.46 g C / m² (End value: 3,293.24)
+'chary_2019_cag_rdf_somsc' Change: -59.57 g C / m² (End value: 3,167.21)
+'chary_2019_gg_c_somsc' Change: -115.35 g C / m² (End value: 3,111.42)
+'chary_2019_gg_inm_somsc' Change: +11.90 g C / m² (End value: 3,238.68)
+'chary_2019_gg_o_somsc' Change: +33.34 g C / m² (End value: 3,260.12)
+'chary_2019_gg_rdf_somsc' Change: -115.31 g C / m² (End value: 3,111.47)
+'chary_2019_sc_c_somsc' Change: -61.82 g C / m² (End value: 3,164.96)
+'chary_2019_sc_inm_somsc' Change: +90.60 g C / m² (End value: 3,317.38)
+'chary_2019_sc_o_somsc' Change: +99.58 g C / m² (End value: 3,326.35)
+'chary_2019_sc_rdf_somsc' Change: -49.83 g C / m² (End value: 3,176.95)
+'chary_2019_sg_c_somsc' Change: -101.53 g C / m² (End value: 3,125.25)
+'chary_2019_sg_inm_somsc' Change: +101.80 g C / m² (End value: 3,328.58)
+'chary_2019_sg_o_somsc' Change: +50.59 g C / m² (End value: 3,277.37)
+'chary_2019_sg_rdf_somsc' Change: -101.46 g C / m² (End value: 3,125.32)
+'chary_2019_ss_c_somsc' Change: -83.91 g C / m² (End value: 3,142.87)
+'chary_2019_ss_inm_somsc' Change: +254.50 g C / m² (End value: 3,481.27)
+'chary_2019_ss_o_somsc' Change: +69.68 g C / m² (End value: 3,296.46)
+'chary_2019_ss_rdf_somsc' Change: -83.84 g C / m² (End value: 3,142.93)
 
-Average SOMSC at end of all experimental phases: 3,276.04 g C / m²
+Average SOMSC at end of all experimental phases: 3,275.98 g C / m²
 
 --- Calibration Script Test ---
 Status: Successful Run
 
 --- Output ---
--> Checking sc_c (Years: 2005, Day: 282)... SUCCESS: 3164.47
- -> Checking sc_rdf (Years: 2005, Day: 282)... SUCCESS: 3176.42
- -> Checking sc_inm (Years: 2005, Day: 282)... SUCCESS: 3316.93
- -> Checking sc_o (Years: 2005, Day: 282)... SUCCESS: 3325.92
- -> Checking ss_c (Years: 2005, Day: 282)... SUCCESS: 3142.31
- -> Checking ss_rdf (Years: 2005, Day: 282)... SUCCESS: 3142.37
- -> Checking ss_inm (Years: 2005, Day: 282)... SUCCESS: 3480.90
- -> Checking ss_o (Years: 2005, Day: 282)... SUCCESS: 3295.96
- -> Checking sg_c (Years: 2005, Day: 282)... SUCCESS: 3124.69
- -> Checking sg_rdf (Years: 2005, Day: 282)... SUCCESS: 3124.76
- -> Checking sg_inm (Years: 2005, Day: 282)... SUCCESS: 3328.16
- -> Checking sg_o (Years: 2005, Day: 282)... SUCCESS: 3276.88
- -> Checking bg_c (Years: 2005, Day: 264)... SUCCESS: 3123.04
- -> Checking bg_rdf (Years: 2005, Day: 264)... SUCCESS: 3155.99
- -> Checking bg_inm (Years: 2005, Day: 264)... SUCCESS: 3334.67
- -> Checking bg_o (Years: 2005, Day: 264)... SUCCESS: 3282.87
- -> Checking bb_c (Years: 2005, Day: 264)... SUCCESS: 3150.24
- -> Checking bb_rdf (Years: 2005, Day: 264)... SUCCESS: 3214.14
- -> Checking bb_inm (Years: 2005, Day: 264)... SUCCESS: 3620.38
- -> Checking bb_o (Years: 2005, Day: 264)... SUCCESS: 3323.22
- -> Checking bc_c (Years: 2005, Day: 264)... SUCCESS: 3164.75
- -> Checking bc_rdf (Years: 2005, Day: 264)... SUCCESS: 3210.25
- -> Checking bc_inm (Years: 2005, Day: 264)... SUCCESS: 3627.72
- -> Checking bc_o (Years: 2005, Day: 264)... SUCCESS: 3335.44
- -> Checking cac_c (Years: 2006, Day: 114)... SUCCESS: 3176.54
- -> Checking cac_rdf (Years: 2006, Day: 114)... SUCCESS: 3218.76
- -> Checking cac_inm (Years: 2006, Day: 114)... SUCCESS: 3645.94
- -> Checking cac_o (Years: 2006, Day: 114)... SUCCESS: 3348.29
- -> Checking caca_c (Years: 2006, Day: 114)... SUCCESS: 3199.78
- -> Checking caca_rdf (Years: 2006, Day: 114)... SUCCESS: 3232.69
- -> Checking caca_inm (Years: 2006, Day: 114)... SUCCESS: 3663.48
- -> Checking caca_o (Years: 2006, Day: 114)... SUCCESS: 3353.25
- -> Checking cag_c (Years: 2006, Day: 114)... SUCCESS: 3152.68
- -> Checking cag_rdf (Years: 2006, Day: 114)... SUCCESS: 3168.51
- -> Checking cag_inm (Years: 2006, Day: 114)... SUCCESS: 3357.03
- -> Checking cag_o (Years: 2006, Day: 114)... SUCCESS: 3303.16
- -> Checking cg_c (Years: 2005, Day: 294)... SUCCESS: 3160.53
- -> Checking cg_rdf (Years: 2005, Day: 294)... SUCCESS: 3156.19
- -> Checking cg_inm (Years: 2005, Day: 294)... SUCCESS: 3344.40
- -> Checking cg_o (Years: 2005, Day: 294)... SUCCESS: 3305.44
- -> Checking cc_c (Years: 2005, Day: 294)... SUCCESS: 3178.72
- -> Checking cc_rdf (Years: 2005, Day: 294)... SUCCESS: 3203.99
- -> Checking cc_inm (Years: 2005, Day: 294)... SUCCESS: 3630.14
- -> Checking cc_o (Years: 2005, Day: 294)... SUCCESS: 3348.54
- -> Checking gg_c (Years: 2005, Day: 249)... SUCCESS: 3113.75
- -> Checking gg_rdf (Years: 2005, Day: 249)... SUCCESS: 3113.79
- -> Checking gg_inm (Years: 2005, Day: 249)... SUCCESS: 3243.07
- -> Checking gg_o (Years: 2005, Day: 249)... SUCCESS: 3264.61
+-> Checking sc_c (Years: 2005, Days: 282)... SUCCESS: 3164.43
+ -> Checking sc_rdf (Years: 2005, Days: 282)... SUCCESS: 3176.44
+ -> Checking sc_inm (Years: 2005, Days: 282)... SUCCESS: 3316.95
+ -> Checking sc_o (Years: 2005, Days: 282)... SUCCESS: 3325.90
+ -> Checking ss_c (Years: 2005, Days: 282)... SUCCESS: 3142.33
+ -> Checking ss_rdf (Years: 2005, Days: 282)... SUCCESS: 3142.40
+ -> Checking ss_inm (Years: 2005, Days: 282)... SUCCESS: 3480.92
+ -> Checking ss_o (Years: 2005, Days: 282)... SUCCESS: 3295.98
+ -> Checking sg_c (Years: 2005, Days: 282)... SUCCESS: 3124.71
+ -> Checking sg_rdf (Years: 2005, Days: 282)... SUCCESS: 3124.77
+ -> Checking sg_inm (Years: 2005, Days: 282)... SUCCESS: 3328.17
+ -> Checking sg_o (Years: 2005, Days: 282)... SUCCESS: 3276.89
+ -> Checking bg_c (Years: 2005, Days: 264)... SUCCESS: 3122.91
+ -> Checking bg_rdf (Years: 2005, Days: 264)... SUCCESS: 3155.99
+ -> Checking bg_inm (Years: 2005, Days: 264)... SUCCESS: 3334.67
+ -> Checking bg_o (Years: 2005, Days: 264)... SUCCESS: 3282.73
+ -> Checking bb_c (Years: 2005, Days: 264)... SUCCESS: 3149.98
+ -> Checking bb_rdf (Years: 2005, Days: 264)... SUCCESS: 3214.15
+ -> Checking bb_inm (Years: 2005, Days: 264)... SUCCESS: 3620.39
+ -> Checking bb_o (Years: 2005, Days: 264)... SUCCESS: 3322.94
+ -> Checking bc_c (Years: 2005, Days: 264)... SUCCESS: 3164.69
+ -> Checking bc_rdf (Years: 2005, Days: 264)... SUCCESS: 3210.25
+ -> Checking bc_inm (Years: 2005, Days: 264)... SUCCESS: 3627.73
+ -> Checking bc_o (Years: 2005, Days: 264)... SUCCESS: 3335.25
+ -> Checking cac_c (Years: 2006, Days: 114)... SUCCESS: 3176.42
+ -> Checking cac_rdf (Years: 2006, Days: 114)... SUCCESS: 3218.66
+ -> Checking cac_inm (Years: 2006, Days: 114)... SUCCESS: 3645.85
+ -> Checking cac_o (Years: 2006, Days: 114)... SUCCESS: 3348.29
+ -> Checking caca_c (Years: 2006, Days: 114)... SUCCESS: 3199.53
+ -> Checking caca_rdf (Years: 2006, Days: 114)... SUCCESS: 3232.55
+ -> Checking caca_inm (Years: 2006, Days: 114)... SUCCESS: 3663.28
+ -> Checking caca_o (Years: 2006, Days: 114)... SUCCESS: 3353.14
+ -> Checking cag_c (Years: 2006, Days: 114)... SUCCESS: 3152.56
+ -> Checking cag_rdf (Years: 2006, Days: 114)... SUCCESS: 3168.42
+ -> Checking cag_inm (Years: 2006, Days: 114)... SUCCESS: 3356.97
+ -> Checking cag_o (Years: 2006, Days: 114)... SUCCESS: 3303.10
+ -> Checking cg_c (Years: 2005, Days: 294)... SUCCESS: 3160.48
+ -> Checking cg_rdf (Years: 2005, Days: 294)... SUCCESS: 3156.20
+ -> Checking cg_inm (Years: 2005, Days: 294)... SUCCESS: 3344.42
+ -> Checking cg_o (Years: 2005, Days: 294)... SUCCESS: 3305.41
+ -> Checking cc_c (Years: 2005, Days: 294)... SUCCESS: 3178.61
+ -> Checking cc_rdf (Years: 2005, Days: 294)... SUCCESS: 3204.00
+ -> Checking cc_inm (Years: 2005, Days: 294)... SUCCESS: 3630.17
+ -> Checking cc_o (Years: 2005, Days: 294)... SUCCESS: 3348.45
+ -> Checking gg_c (Years: 2005, Days: 249)... SUCCESS: 3113.76
+ -> Checking gg_rdf (Years: 2005, Days: 249)... SUCCESS: 3113.80
+ -> Checking gg_inm (Years: 2005, Days: 249)... SUCCESS: 3243.09
+ -> Checking gg_o (Years: 2005, Days: 249)... SUCCESS: 3264.63
 
 Standard PEST++ output file written to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Chary_2019/output_somsc.txt'
 Averaged comparison data saved to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Chary_2019/averaged_somsc_comparison.csv'
@@ -195,111 +195,111 @@ Rows with missing simulated: 0
 Rows with invalid/missing observed (cannot compute %): 0
 
               Observation  Observed  Simulated Difference
-    chary_2019_sc_c_somsc   1102.95  3164.4650   +186.91%
-  chary_2019_sc_rdf_somsc   1236.15  3176.4189   +156.96%
-  chary_2019_sc_inm_somsc   1213.80  3316.9290   +173.27%
-    chary_2019_sc_o_somsc   1062.00  3325.9244   +213.18%
-    chary_2019_ss_c_somsc   1061.10  3142.3129   +196.14%
-  chary_2019_ss_rdf_somsc   1035.45  3142.3740   +203.48%
-  chary_2019_ss_inm_somsc   1070.10  3480.8970   +225.29%
-    chary_2019_ss_o_somsc    957.00  3295.9603   +244.41%
-    chary_2019_sg_c_somsc   1102.95  3124.6904   +183.30%
-  chary_2019_sg_rdf_somsc   1162.05  3124.7577   +168.90%
-  chary_2019_sg_inm_somsc   1070.10  3328.1581   +211.01%
-    chary_2019_sg_o_somsc   1069.50  3276.8769   +206.39%
-    chary_2019_bg_c_somsc   1041.60  3123.0364   +199.83%
-  chary_2019_bg_rdf_somsc   1044.00  3155.9866   +202.30%
-  chary_2019_bg_inm_somsc   1088.85  3334.6694   +206.26%
-    chary_2019_bg_o_somsc   1148.40  3282.8694   +185.86%
-    chary_2019_bb_c_somsc   1004.40  3150.2442   +213.64%
-  chary_2019_bb_rdf_somsc    947.70  3214.1440   +239.15%
-  chary_2019_bb_inm_somsc   1121.25  3620.3809   +222.89%
-    chary_2019_bb_o_somsc   1207.50  3323.2225   +175.22%
-    chary_2019_bc_c_somsc   1171.35  3164.7503   +170.18%
-  chary_2019_bc_rdf_somsc   1107.00  3210.2503   +190.00%
-  chary_2019_bc_inm_somsc   1179.75  3627.7246   +207.50%
-    chary_2019_bc_o_somsc   1203.60  3335.4395   +177.12%
-   chary_2019_cac_c_somsc    985.80  3176.5383   +222.23%
- chary_2019_cac_rdf_somsc   1078.80  3218.7590   +198.36%
- chary_2019_cac_inm_somsc   1097.40  3645.9364   +232.23%
-   chary_2019_cac_o_somsc   1060.20  3348.2944   +215.82%
-  chary_2019_caca_c_somsc    969.90  3199.7795   +229.91%
-chary_2019_caca_rdf_somsc   1089.00  3232.6898   +196.85%
-chary_2019_caca_inm_somsc   1170.00  3663.4798   +213.12%
-  chary_2019_caca_o_somsc   1069.50  3353.2542   +213.53%
-   chary_2019_cag_c_somsc    988.20  3152.6847   +219.03%
- chary_2019_cag_rdf_somsc   1071.00  3168.5052   +195.85%
- chary_2019_cag_inm_somsc   1062.00  3357.0269   +216.10%
-   chary_2019_cag_o_somsc   1145.70  3303.1569   +188.31%
-    chary_2019_cg_c_somsc   1062.00  3160.5294   +197.60%
-  chary_2019_cg_rdf_somsc   1070.55  3156.1911   +194.82%
-  chary_2019_cg_inm_somsc   1276.50  3344.4044   +162.00%
-    chary_2019_cg_o_somsc   1067.85  3305.4355   +209.54%
-    chary_2019_cc_c_somsc   1087.50  3178.7152   +192.30%
-  chary_2019_cc_rdf_somsc   1044.30  3203.9868   +206.81%
-  chary_2019_cc_inm_somsc   1173.00  3630.1354   +209.47%
-    chary_2019_cc_o_somsc   1155.75  3348.5382   +189.73%
-    chary_2019_gg_c_somsc   1190.70  3113.7462   +161.51%
-  chary_2019_gg_rdf_somsc   1138.50  3113.7875   +173.50%
-  chary_2019_gg_inm_somsc   1138.50  3243.0711   +184.85%
-    chary_2019_gg_o_somsc   1128.60  3264.6093   +189.26%
+    chary_2019_sc_c_somsc   1102.95  3164.4313   +186.91%
+  chary_2019_sc_rdf_somsc   1236.15  3176.4388   +156.96%
+  chary_2019_sc_inm_somsc   1213.80  3316.9516   +173.27%
+    chary_2019_sc_o_somsc   1062.00  3325.8982   +213.17%
+    chary_2019_ss_c_somsc   1061.10  3142.3320   +196.14%
+  chary_2019_ss_rdf_somsc   1035.45  3142.3957   +203.48%
+  chary_2019_ss_inm_somsc   1070.10  3480.9215   +225.29%
+    chary_2019_ss_o_somsc    957.00  3295.9826   +244.41%
+    chary_2019_sg_c_somsc   1102.95  3124.7055   +183.30%
+  chary_2019_sg_rdf_somsc   1162.05  3124.7740   +168.90%
+  chary_2019_sg_inm_somsc   1070.10  3328.1748   +211.02%
+    chary_2019_sg_o_somsc   1069.50  3276.8912   +206.39%
+    chary_2019_bg_c_somsc   1041.60  3122.9102   +199.82%
+  chary_2019_bg_rdf_somsc   1044.00  3155.9927   +202.30%
+  chary_2019_bg_inm_somsc   1088.85  3334.6716   +206.26%
+    chary_2019_bg_o_somsc   1148.40  3282.7319   +185.85%
+    chary_2019_bb_c_somsc   1004.40  3149.9783   +213.62%
+  chary_2019_bb_rdf_somsc    947.70  3214.1507   +239.15%
+  chary_2019_bb_inm_somsc   1121.25  3620.3865   +222.89%
+    chary_2019_bb_o_somsc   1207.50  3322.9393   +175.19%
+    chary_2019_bc_c_somsc   1171.35  3164.6856   +170.17%
+  chary_2019_bc_rdf_somsc   1107.00  3210.2529   +190.00%
+  chary_2019_bc_inm_somsc   1179.75  3627.7298   +207.50%
+    chary_2019_bc_o_somsc   1203.60  3335.2467   +177.11%
+   chary_2019_cac_c_somsc    985.80  3176.4234   +222.22%
+ chary_2019_cac_rdf_somsc   1078.80  3218.6575   +198.36%
+ chary_2019_cac_inm_somsc   1097.40  3645.8459   +232.23%
+   chary_2019_cac_o_somsc   1060.20  3348.2943   +215.82%
+  chary_2019_caca_c_somsc    969.90  3199.5319   +229.88%
+chary_2019_caca_rdf_somsc   1089.00  3232.5469   +196.84%
+chary_2019_caca_inm_somsc   1170.00  3663.2786   +213.10%
+  chary_2019_caca_o_somsc   1069.50  3353.1386   +213.52%
+   chary_2019_cag_c_somsc    988.20  3152.5596   +219.02%
+ chary_2019_cag_rdf_somsc   1071.00  3168.4182   +195.84%
+ chary_2019_cag_inm_somsc   1062.00  3356.9688   +216.10%
+   chary_2019_cag_o_somsc   1145.70  3303.0961   +188.30%
+    chary_2019_cg_c_somsc   1062.00  3160.4818   +197.60%
+  chary_2019_cg_rdf_somsc   1070.55  3156.2040   +194.82%
+  chary_2019_cg_inm_somsc   1276.50  3344.4164   +162.00%
+    chary_2019_cg_o_somsc   1067.85  3305.4097   +209.54%
+    chary_2019_cc_c_somsc   1087.50  3178.6055   +192.29%
+  chary_2019_cc_rdf_somsc   1044.30  3204.0006   +206.81%
+  chary_2019_cc_inm_somsc   1173.00  3630.1694   +209.48%
+    chary_2019_cc_o_somsc   1155.75  3348.4474   +189.72%
+    chary_2019_gg_c_somsc   1190.70  3113.7646   +161.51%
+  chary_2019_gg_rdf_somsc   1138.50  3113.8047   +173.50%
+  chary_2019_gg_inm_somsc   1138.50  3243.0911   +184.86%
+    chary_2019_gg_o_somsc   1128.60  3264.6303   +189.26%
 
 Status: PASS - No shortfalls; simulated meets or exceeds observed.
 
 --- Treatment fit (obs vs sim) ---
 R² cutoff (minimum for PASS): 0.50
 Paired points (n): 48
-R²: 0.0809
-RMSE: 2183.96 g C / m²
+R²: 0.0810
+RMSE: 2183.91 g C / m²
 Status: FLAG - R² < 0.50.
 Action: Review `.sch` files and observation timing in `observations/Chary_2019_obs.csv`.
 
 observation_name,treatment_name,target_years,target_day,observed_value,simulated_value_avg
-chary_2019_sc_c_somsc,sc_c,2005,282,1102.95,3164.465
-chary_2019_sc_rdf_somsc,sc_rdf,2005,282,1236.15,3176.4189
-chary_2019_sc_inm_somsc,sc_inm,2005,282,1213.8,3316.929
-chary_2019_sc_o_somsc,sc_o,2005,282,1062.0,3325.9244
-chary_2019_ss_c_somsc,ss_c,2005,282,1061.1,3142.3129
-chary_2019_ss_rdf_somsc,ss_rdf,2005,282,1035.45,3142.374
-chary_2019_ss_inm_somsc,ss_inm,2005,282,1070.1,3480.897
-chary_2019_ss_o_somsc,ss_o,2005,282,957.0,3295.9603
-chary_2019_sg_c_somsc,sg_c,2005,282,1102.95,3124.6904
-chary_2019_sg_rdf_somsc,sg_rdf,2005,282,1162.05,3124.7577
-chary_2019_sg_inm_somsc,sg_inm,2005,282,1070.1,3328.1581
-chary_2019_sg_o_somsc,sg_o,2005,282,1069.5,3276.8769
-chary_2019_bg_c_somsc,bg_c,2005,264,1041.6,3123.0364
-chary_2019_bg_rdf_somsc,bg_rdf,2005,264,1044.0,3155.9866
-chary_2019_bg_inm_somsc,bg_inm,2005,264,1088.85,3334.6694
-chary_2019_bg_o_somsc,bg_o,2005,264,1148.4,3282.8694
-chary_2019_bb_c_somsc,bb_c,2005,264,1004.4,3150.2442
-chary_2019_bb_rdf_somsc,bb_rdf,2005,264,947.7,3214.1440000000002
-chary_2019_bb_inm_somsc,bb_inm,2005,264,1121.25,3620.3809
-chary_2019_bb_o_somsc,bb_o,2005,264,1207.5,3323.2225
-chary_2019_bc_c_somsc,bc_c,2005,264,1171.35,3164.7503
-chary_2019_bc_rdf_somsc,bc_rdf,2005,264,1107.0,3210.2502999999997
-chary_2019_bc_inm_somsc,bc_inm,2005,264,1179.75,3627.7245999999996
-chary_2019_bc_o_somsc,bc_o,2005,264,1203.6,3335.4395
-chary_2019_cac_c_somsc,cac_c,2006,114,985.8,3176.5383
-chary_2019_cac_rdf_somsc,cac_rdf,2006,114,1078.8,3218.759
-chary_2019_cac_inm_somsc,cac_inm,2006,114,1097.4,3645.9364
-chary_2019_cac_o_somsc,cac_o,2006,114,1060.2,3348.2944
-chary_2019_caca_c_somsc,caca_c,2006,114,969.9,3199.7795
-chary_2019_caca_rdf_somsc,caca_rdf,2006,114,1089.0,3232.6898
-chary_2019_caca_inm_somsc,caca_inm,2006,114,1170.0,3663.4798
-chary_2019_caca_o_somsc,caca_o,2006,114,1069.5,3353.2542000000003
-chary_2019_cag_c_somsc,cag_c,2006,114,988.2,3152.6847
-chary_2019_cag_rdf_somsc,cag_rdf,2006,114,1071.0,3168.5051999999996
-chary_2019_cag_inm_somsc,cag_inm,2006,114,1062.0,3357.0269
-chary_2019_cag_o_somsc,cag_o,2006,114,1145.7,3303.1569
-chary_2019_cg_c_somsc,cg_c,2005,294,1062.0,3160.5294
-chary_2019_cg_rdf_somsc,cg_rdf,2005,294,1070.55,3156.1911
-chary_2019_cg_inm_somsc,cg_inm,2005,294,1276.5,3344.4044
-chary_2019_cg_o_somsc,cg_o,2005,294,1067.85,3305.4355
-chary_2019_cc_c_somsc,cc_c,2005,294,1087.5,3178.7152
-chary_2019_cc_rdf_somsc,cc_rdf,2005,294,1044.3,3203.9867999999997
-chary_2019_cc_inm_somsc,cc_inm,2005,294,1173.0,3630.1354
-chary_2019_cc_o_somsc,cc_o,2005,294,1155.75,3348.5382
-chary_2019_gg_c_somsc,gg_c,2005,249,1190.7,3113.7462
-chary_2019_gg_rdf_somsc,gg_rdf,2005,249,1138.5,3113.7875
-chary_2019_gg_inm_somsc,gg_inm,2005,249,1138.5,3243.0711
-chary_2019_gg_o_somsc,gg_o,2005,249,1128.6,3264.6093
+chary_2019_sc_c_somsc,sc_c,2005,282,1102.95,3164.4312999999997
+chary_2019_sc_rdf_somsc,sc_rdf,2005,282,1236.15,3176.4388
+chary_2019_sc_inm_somsc,sc_inm,2005,282,1213.8,3316.9516
+chary_2019_sc_o_somsc,sc_o,2005,282,1062.0,3325.8981999999996
+chary_2019_ss_c_somsc,ss_c,2005,282,1061.1,3142.3320000000003
+chary_2019_ss_rdf_somsc,ss_rdf,2005,282,1035.45,3142.3957
+chary_2019_ss_inm_somsc,ss_inm,2005,282,1070.1,3480.9215
+chary_2019_ss_o_somsc,ss_o,2005,282,957.0,3295.9826
+chary_2019_sg_c_somsc,sg_c,2005,282,1102.95,3124.7054999999996
+chary_2019_sg_rdf_somsc,sg_rdf,2005,282,1162.05,3124.774
+chary_2019_sg_inm_somsc,sg_inm,2005,282,1070.1,3328.1748000000002
+chary_2019_sg_o_somsc,sg_o,2005,282,1069.5,3276.8911999999996
+chary_2019_bg_c_somsc,bg_c,2005,264,1041.6,3122.9102000000003
+chary_2019_bg_rdf_somsc,bg_rdf,2005,264,1044.0,3155.9927
+chary_2019_bg_inm_somsc,bg_inm,2005,264,1088.85,3334.6716
+chary_2019_bg_o_somsc,bg_o,2005,264,1148.4,3282.7318999999998
+chary_2019_bb_c_somsc,bb_c,2005,264,1004.4,3149.9782999999998
+chary_2019_bb_rdf_somsc,bb_rdf,2005,264,947.7,3214.1507
+chary_2019_bb_inm_somsc,bb_inm,2005,264,1121.25,3620.3865
+chary_2019_bb_o_somsc,bb_o,2005,264,1207.5,3322.9393
+chary_2019_bc_c_somsc,bc_c,2005,264,1171.35,3164.6856000000002
+chary_2019_bc_rdf_somsc,bc_rdf,2005,264,1107.0,3210.2529
+chary_2019_bc_inm_somsc,bc_inm,2005,264,1179.75,3627.7298
+chary_2019_bc_o_somsc,bc_o,2005,264,1203.6,3335.2466999999997
+chary_2019_cac_c_somsc,cac_c,2006,114,985.8,3176.4234
+chary_2019_cac_rdf_somsc,cac_rdf,2006,114,1078.8,3218.6575000000003
+chary_2019_cac_inm_somsc,cac_inm,2006,114,1097.4,3645.8459000000003
+chary_2019_cac_o_somsc,cac_o,2006,114,1060.2,3348.2943
+chary_2019_caca_c_somsc,caca_c,2006,114,969.9,3199.5319
+chary_2019_caca_rdf_somsc,caca_rdf,2006,114,1089.0,3232.5469
+chary_2019_caca_inm_somsc,caca_inm,2006,114,1170.0,3663.2785999999996
+chary_2019_caca_o_somsc,caca_o,2006,114,1069.5,3353.1386
+chary_2019_cag_c_somsc,cag_c,2006,114,988.2,3152.5596
+chary_2019_cag_rdf_somsc,cag_rdf,2006,114,1071.0,3168.4182
+chary_2019_cag_inm_somsc,cag_inm,2006,114,1062.0,3356.9688
+chary_2019_cag_o_somsc,cag_o,2006,114,1145.7,3303.0961
+chary_2019_cg_c_somsc,cg_c,2005,294,1062.0,3160.4818
+chary_2019_cg_rdf_somsc,cg_rdf,2005,294,1070.55,3156.204
+chary_2019_cg_inm_somsc,cg_inm,2005,294,1276.5,3344.4164
+chary_2019_cg_o_somsc,cg_o,2005,294,1067.85,3305.4097
+chary_2019_cc_c_somsc,cc_c,2005,294,1087.5,3178.6055
+chary_2019_cc_rdf_somsc,cc_rdf,2005,294,1044.3,3204.0006
+chary_2019_cc_inm_somsc,cc_inm,2005,294,1173.0,3630.1693999999998
+chary_2019_cc_o_somsc,cc_o,2005,294,1155.75,3348.4474
+chary_2019_gg_c_somsc,gg_c,2005,249,1190.7,3113.7646
+chary_2019_gg_rdf_somsc,gg_rdf,2005,249,1138.5,3113.8047
+chary_2019_gg_inm_somsc,gg_inm,2005,249,1138.5,3243.0911
+chary_2019_gg_o_somsc,gg_o,2005,249,1128.6,3264.6303000000003

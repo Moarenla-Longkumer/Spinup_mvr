@@ -5,13 +5,13 @@ RESULT: OK for Calibration - Base SOMSC meets or exceeds SoilGrids observation.
 --- Spinup Analysis ---
 Initial SOMSC (Year 0): 1,837.06 g C / m²
 Change during Equilibrium Phase: +120.47 g C / m²
-Change during Base Phase: +4,317.70 g C / m²
-Final SOMSC at end of Base Phase: 6,310.06 g C / m²
+Change during Base Phase: +4,318.10 g C / m²
+Final SOMSC at end of Base Phase: 6,310.47 g C / m²
 
 --- SoilGrids Comparison ---
 SoilGrids Observed Value: 3,493.82 g C / m²
-Model is 80.61% higher than observation.
-(Difference: +2,816.24 g C / m²)
+Model is 80.62% higher than observation.
+(Difference: +2,816.65 g C / m²)
 
 Rule: FAIL if model < observation; PASS if model >= observation. Any positive gap passes (no upper limit).
 
@@ -24,47 +24,47 @@ SOMSC Increase (g C / m²):
   (none)
 
 SOMSC Decrease (g C / m²):
-  - TRT_ZT_NR_33GS (-368.05)
-  - TRT_ZT_NR_50GS (-419.19)
-  - TRT_ZT_NR_70GS (-377.35)
-  - TRT_ZT_NR_RDN (-317.60)
-  - TRT_ZT_R_33GS (-346.42)
-  - TRT_ZT_R_50GS (-406.42)
-  - TRT_ZT_R_70GS (-403.97)
-  - TRT_ZT_R_RDN (-346.43)
+  - TRT_ZT_NR_33GS (-316.28)
+  - TRT_ZT_NR_50GS (-283.60)
+  - TRT_ZT_NR_70GS (-327.81)
+  - TRT_ZT_NR_RDN (-219.72)
+  - TRT_ZT_R_33GS (-81.49)
+  - TRT_ZT_R_50GS (-150.72)
+  - TRT_ZT_R_70GS (-118.60)
+  - TRT_ZT_R_RDN (-84.71)
 
 --- Experimental Analysis ---
-'dinesh_2022_trt_zt_nr_33gs_somsc' Change: -368.05 g C / m² (End value: 3,126.42)
-'dinesh_2022_trt_zt_nr_50gs_somsc' Change: -419.19 g C / m² (End value: 3,075.29)
-'dinesh_2022_trt_zt_nr_70gs_somsc' Change: -377.35 g C / m² (End value: 3,117.12)
-'dinesh_2022_trt_zt_nr_rdn_somsc' Change: -317.60 g C / m² (End value: 3,176.87)
-'dinesh_2022_trt_zt_r_33gs_somsc' Change: -346.42 g C / m² (End value: 3,148.06)
-'dinesh_2022_trt_zt_r_50gs_somsc' Change: -406.42 g C / m² (End value: 3,088.06)
-'dinesh_2022_trt_zt_r_70gs_somsc' Change: -403.97 g C / m² (End value: 3,090.50)
-'dinesh_2022_trt_zt_r_rdn_somsc' Change: -346.43 g C / m² (End value: 3,148.04)
+'dinesh_2022_trt_zt_nr_33gs_somsc' Change: -316.28 g C / m² (End value: 3,177.70)
+'dinesh_2022_trt_zt_nr_50gs_somsc' Change: -283.60 g C / m² (End value: 3,210.38)
+'dinesh_2022_trt_zt_nr_70gs_somsc' Change: -327.81 g C / m² (End value: 3,166.17)
+'dinesh_2022_trt_zt_nr_rdn_somsc' Change: -219.72 g C / m² (End value: 3,274.26)
+'dinesh_2022_trt_zt_r_33gs_somsc' Change: -81.49 g C / m² (End value: 3,412.49)
+'dinesh_2022_trt_zt_r_50gs_somsc' Change: -150.72 g C / m² (End value: 3,343.25)
+'dinesh_2022_trt_zt_r_70gs_somsc' Change: -118.60 g C / m² (End value: 3,375.37)
+'dinesh_2022_trt_zt_r_rdn_somsc' Change: -84.71 g C / m² (End value: 3,409.26)
 
-Average SOMSC at end of all experimental phases: 3,121.29 g C / m²
+Average SOMSC at end of all experimental phases: 3,296.11 g C / m²
 
 --- Calibration Script Test ---
 Status: Successful Run
 
 --- Output ---
--> Checking trt_zt_nr_rdn (Years: 2018, Day: 182)... SUCCESS: 3388.81
- -> Checking trt_zt_nr_33gs (Years: 2018, Day: 182)... SUCCESS: 3351.10
- -> Checking trt_zt_nr_50gs (Years: 2018, Day: 182)... SUCCESS: 3312.21
- -> Checking trt_zt_nr_70gs (Years: 2018, Day: 182)... SUCCESS: 3343.85
- -> Checking trt_zt_r_rdn (Years: 2018, Day: 182)... SUCCESS: 3368.17
- -> Checking trt_zt_r_33gs (Years: 2018, Day: 182)... SUCCESS: 3367.38
- -> Checking trt_zt_r_50gs (Years: 2018, Day: 182)... SUCCESS: 3322.27
- -> Checking trt_zt_r_70gs (Years: 2018, Day: 182)... SUCCESS: 3323.49
- -> Checking trt_zt_nr_rdn (Years: 2020, Day: 182)... SUCCESS: 3282.82
- -> Checking trt_zt_nr_33gs (Years: 2020, Day: 182)... SUCCESS: 3231.98
- -> Checking trt_zt_nr_50gs (Years: 2020, Day: 182)... SUCCESS: 3180.37
- -> Checking trt_zt_nr_70gs (Years: 2020, Day: 182)... SUCCESS: 3222.37
- -> Checking trt_zt_r_rdn (Years: 2020, Day: 182)... SUCCESS: 3253.77
- -> Checking trt_zt_r_33gs (Years: 2020, Day: 182)... SUCCESS: 3253.71
- -> Checking trt_zt_r_50gs (Years: 2020, Day: 182)... SUCCESS: 3193.22
- -> Checking trt_zt_r_70gs (Years: 2020, Day: 182)... SUCCESS: 3195.47
+-> Checking trt_zt_nr_rdn (Years: 2018, Days: 182)... SUCCESS: 3436.28
+ -> Checking trt_zt_nr_33gs (Years: 2018, Days: 182)... SUCCESS: 3342.47
+ -> Checking trt_zt_nr_50gs (Years: 2018, Days: 182)... SUCCESS: 3395.34
+ -> Checking trt_zt_nr_70gs (Years: 2018, Days: 182)... SUCCESS: 3333.73
+ -> Checking trt_zt_r_rdn (Years: 2018, Days: 182)... SUCCESS: 3509.04
+ -> Checking trt_zt_r_33gs (Years: 2018, Days: 182)... SUCCESS: 3512.26
+ -> Checking trt_zt_r_50gs (Years: 2018, Days: 182)... SUCCESS: 3491.43
+ -> Checking trt_zt_r_70gs (Years: 2018, Days: 182)... SUCCESS: 3483.05
+ -> Checking trt_zt_nr_rdn (Years: 2020, Days: 182)... SUCCESS: 3340.07
+ -> Checking trt_zt_nr_33gs (Years: 2020, Days: 182)... SUCCESS: 3241.30
+ -> Checking trt_zt_nr_50gs (Years: 2020, Days: 182)... SUCCESS: 3274.61
+ -> Checking trt_zt_nr_70gs (Years: 2020, Days: 182)... SUCCESS: 3229.35
+ -> Checking trt_zt_r_rdn (Years: 2020, Days: 182)... SUCCESS: 3472.61
+ -> Checking trt_zt_r_33gs (Years: 2020, Days: 182)... SUCCESS: 3475.85
+ -> Checking trt_zt_r_50gs (Years: 2020, Days: 182)... SUCCESS: 3403.95
+ -> Checking trt_zt_r_70gs (Years: 2020, Days: 182)... SUCCESS: 3438.51
 
 Standard PEST++ output file written to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2022/output_somsc.txt'
 

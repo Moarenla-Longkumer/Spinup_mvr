@@ -12,26 +12,26 @@ Rows with missing simulated: 0
 Rows with invalid/missing observed (cannot compute %): 0
 
                      Observation  Observed  Simulated          Difference
-      joseph_2023a_ct_aglivc_cot     408.0  252.83260 -38.03% [SHORTFALL]
-    joseph_2023a_pnbb_aglivc_cot     416.0  306.73430 -26.27% [SHORTFALL]
-  joseph_2023a_pnbb_r_aglivc_cot     476.0  362.50535 -23.84% [SHORTFALL]
-      joseph_2023a_fb_aglivc_cot     496.0  292.66310 -41.00% [SHORTFALL]
-    joseph_2023a_fb_r_aglivc_cot     628.0  349.60790 -44.33% [SHORTFALL]
-      joseph_2023a_ct_cgrain_cot      80.8   62.94490 -22.10% [SHORTFALL]
-    joseph_2023a_pnbb_cgrain_cot      94.2   76.46855 -18.82% [SHORTFALL]
-  joseph_2023a_pnbb_r_cgrain_cot     116.4   90.36930 -22.36% [SHORTFALL]
-      joseph_2023a_fb_cgrain_cot     111.2   69.57260 -37.43% [SHORTFALL]
-    joseph_2023a_fb_r_cgrain_cot     135.2   83.16250 -38.49% [SHORTFALL]
-    joseph_2023a_ct_aglivc_sw3eg     712.0  357.26140 -49.82% [SHORTFALL]
-  joseph_2023a_pnbb_aglivc_sw3eg     774.0  355.53530 -54.07% [SHORTFALL]
-joseph_2023a_pnbb_r_aglivc_sw3eg     780.0  343.05225 -56.02% [SHORTFALL]
-    joseph_2023a_fb_aglivc_sw3eg     784.0  315.27690 -59.79% [SHORTFALL]
-  joseph_2023a_fb_r_aglivc_sw3eg     836.0  312.22490 -62.65% [SHORTFALL]
-    joseph_2023a_ct_cgrain_sw3eg     272.8  123.02005 -54.90% [SHORTFALL]
-  joseph_2023a_pnbb_cgrain_sw3eg     305.0  122.46850 -59.85% [SHORTFALL]
-joseph_2023a_pnbb_r_cgrain_sw3eg     305.6  118.35930 -61.27% [SHORTFALL]
-    joseph_2023a_fb_cgrain_sw3eg     318.4  117.31150 -63.16% [SHORTFALL]
-  joseph_2023a_fb_r_cgrain_sw3eg     338.4  116.21220 -65.66% [SHORTFALL]
+      joseph_2023a_ct_aglivc_cot     408.0  237.02265 -41.91% [SHORTFALL]
+    joseph_2023a_pnbb_aglivc_cot     416.0  280.25795 -32.63% [SHORTFALL]
+  joseph_2023a_pnbb_r_aglivc_cot     476.0  340.64345 -28.44% [SHORTFALL]
+      joseph_2023a_fb_aglivc_cot     496.0  267.23550 -46.12% [SHORTFALL]
+    joseph_2023a_fb_r_aglivc_cot     628.0  328.24340 -47.73% [SHORTFALL]
+      joseph_2023a_ct_cgrain_cot      80.8   59.00170 -26.98% [SHORTFALL]
+    joseph_2023a_pnbb_cgrain_cot      94.2   69.86070 -25.84% [SHORTFALL]
+  joseph_2023a_pnbb_r_cgrain_cot     116.4   84.94840 -27.02% [SHORTFALL]
+      joseph_2023a_fb_cgrain_cot     111.2   63.50380 -42.89% [SHORTFALL]
+    joseph_2023a_fb_r_cgrain_cot     135.2   78.08230 -42.25% [SHORTFALL]
+    joseph_2023a_ct_aglivc_sw3eg     712.0  343.67510 -51.73% [SHORTFALL]
+  joseph_2023a_pnbb_aglivc_sw3eg     774.0  342.76560 -55.72% [SHORTFALL]
+joseph_2023a_pnbb_r_aglivc_sw3eg     780.0  327.15665 -58.06% [SHORTFALL]
+    joseph_2023a_fb_aglivc_sw3eg     784.0  309.94020 -60.47% [SHORTFALL]
+  joseph_2023a_fb_r_aglivc_sw3eg     836.0  305.24420 -63.49% [SHORTFALL]
+    joseph_2023a_ct_cgrain_sw3eg     272.8  118.27155 -56.65% [SHORTFALL]
+  joseph_2023a_pnbb_cgrain_sw3eg     305.0  117.98760 -61.32% [SHORTFALL]
+joseph_2023a_pnbb_r_cgrain_sw3eg     305.6  112.82105 -63.08% [SHORTFALL]
+    joseph_2023a_fb_cgrain_sw3eg     318.4  115.30480 -63.79% [SHORTFALL]
+  joseph_2023a_fb_r_cgrain_sw3eg     338.4  113.59210 -66.43% [SHORTFALL]
 
 Status: FLAG - At least one row failed the delta rule.
 Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_crop`, and `target_variable` in `observations/Joseph_2023a_obs.csv`.
@@ -39,8 +39,8 @@ Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_cro
 --- Treatment fit (obs vs sim) ---
 R² cutoff (minimum for PASS): 0.50
 Paired points (n): 20
-R²: 0.8072
-RMSE: 258.85 g C / m²
+R²: 0.8371
+RMSE: 268.02 g C / m²
 Status: PASS - R² >= 0.50 with n >= 2.
 
 

@@ -61,15 +61,15 @@ Average SOMSC at end of all experimental phases: 4,052.70 g C / m²
 Status: Successful Run
 
 --- Output ---
--> Checking mt (Years: 2016, Day: 30)... SUCCESS: 4103.65
- -> Checking ct (Years: 2016, Day: 30)... SUCCESS: 4025.16
- -> Checking t1 (Years: 2016, Day: 30)... SUCCESS: 3806.57
- -> Checking t3 (Years: 2016, Day: 30)... SUCCESS: 4048.12
- -> Checking t4 (Years: 2016, Day: 30)... SUCCESS: 4742.93
- -> Checking t5 (Years: 2016, Day: 30)... SUCCESS: 3878.13
- -> Checking t6 (Years: 2016, Day: 30)... SUCCESS: 4202.52
- -> Checking t7 (Years: 2016, Day: 30)... SUCCESS: 3856.65
- -> Checking t8 (Years: 2016, Day: 30)... SUCCESS: 3915.94
+-> Checking mt (Years: 2016, Days: 30)... SUCCESS: 4103.65
+ -> Checking ct (Years: 2016, Days: 30)... SUCCESS: 4025.16
+ -> Checking t1 (Years: 2016, Days: 30)... SUCCESS: 3806.57
+ -> Checking t3 (Years: 2016, Days: 30)... SUCCESS: 4048.12
+ -> Checking t4 (Years: 2016, Days: 30)... SUCCESS: 4742.93
+ -> Checking t5 (Years: 2016, Days: 30)... SUCCESS: 3878.13
+ -> Checking t6 (Years: 2016, Days: 30)... SUCCESS: 4202.52
+ -> Checking t7 (Years: 2016, Days: 30)... SUCCESS: 3856.65
+ -> Checking t8 (Years: 2016, Days: 30)... SUCCESS: 3915.94
 
 Standard PEST++ output file written to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sonune_2021/output_somsc.txt'
 Averaged comparison data saved to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sonune_2021/averaged_somsc_comparison.csv'

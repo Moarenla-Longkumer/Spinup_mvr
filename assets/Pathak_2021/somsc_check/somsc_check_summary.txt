@@ -1,17 +1,17 @@
 SOMSC Check Summary for Site: Pathak_2021
 
-RESULT: Model NEEDS INVESTIGATION - Base SOMSC is below SoilGrids observation (-62.07%).
+RESULT: Model NEEDS INVESTIGATION - Base SOMSC is below SoilGrids observation (-98.41%).
 
 --- Spinup Analysis ---
 Initial SOMSC (Year 0): 1,895.69 g C / m²
 Change during Equilibrium Phase: +1,776.78 g C / m²
-Change during Base Phase: -2,350.65 g C / m²
-Final SOMSC at end of Base Phase: 1,328.07 g C / m²
+Change during Base Phase: -3,612.77 g C / m²
+Final SOMSC at end of Base Phase: 55.73 g C / m²
 
 --- SoilGrids Comparison ---
 SoilGrids Observed Value: 3,500.93 g C / m²
-Model is 62.07% lower than observation.
-(Difference: -2,172.86 g C / m²)
+Model is 98.41% lower than observation.
+(Difference: -3,445.20 g C / m²)
 
 Rule: FAIL if model < observation; PASS if model >= observation. Any positive gap passes (no upper limit).
 
@@ -21,21 +21,21 @@ Treatments assessed (n): 1
 Experiments with SOMSC increase: 1, SOMSC decrease: 0
 
 SOMSC Increase (g C / m²):
-  + iii (+2570.56)
+  + iii (+3047.63)
 
 SOMSC Decrease (g C / m²):
   (none)
 
 --- Experimental Analysis ---
-'pathak_2021_iii_somsc' Change: +2,570.56 g C / m² (End value: 6,071.47)
+'pathak_2021_iii_somsc' Change: +3,047.63 g C / m² (End value: 6,548.54)
 
-Average SOMSC at end of all experimental phases: 6,071.47 g C / m²
+Average SOMSC at end of all experimental phases: 6,548.54 g C / m²
 
 --- Calibration Script Test ---
 Status: Successful Run
 
 --- Output ---
--> Checking iii (Years: 2018, Day: 95)... SUCCESS: 6167.07
+-> Checking iii (Years: 2018, Days: 95)... SUCCESS: 6637.71
 
 Standard PEST++ output file written to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Pathak_2021/output_somsc.txt'
 Averaged comparison data saved to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Pathak_2021/averaged_somsc_comparison.csv'
@@ -55,7 +55,7 @@ Rows with missing simulated: 0
 Rows with invalid/missing observed (cannot compute %): 0
 
           Observation    Observed  Simulated Difference
-pathak_2021_iii_somsc 2574.868421  6167.0672   +139.51%
+pathak_2021_iii_somsc 2574.868421  6637.7114   +157.79%
 
 Status: PASS - No shortfalls; simulated meets or exceeds observed.
 
@@ -67,4 +67,4 @@ RMSE: undefined
 Status: CANNOT ASSESS - R² is undefined (need at least 2 paired points).
 
 observation_name,treatment_name,target_years,target_day,observed_value,simulated_value_avg
-pathak_2021_iii_somsc,iii,2018,95,2574.868421,6167.0671999999995
+pathak_2021_iii_somsc,iii,2018,95,2574.868421,6637.7114

@@ -1,17 +1,17 @@
 SOMSC Check Summary for Site: Yadav_2021
 
-RESULT: Model NEEDS INVESTIGATION - Base SOMSC is below SoilGrids observation (-60.20%).
+RESULT: Model NEEDS INVESTIGATION - Base SOMSC is below SoilGrids observation (-57.26%).
 
 --- Spinup Analysis ---
-Initial SOMSC (Year 0): 1,969.76 g C / m²
-Change during Equilibrium Phase: +3,015.23 g C / m²
-Change during Base Phase: -2,775.02 g C / m²
-Final SOMSC at end of Base Phase: 2,233.50 g C / m²
+Initial SOMSC (Year 0): 1,969.87 g C / m²
+Change during Equilibrium Phase: +2,840.84 g C / m²
+Change during Base Phase: -2,433.78 g C / m²
+Final SOMSC at end of Base Phase: 2,398.66 g C / m²
 
 --- SoilGrids Comparison ---
 SoilGrids Observed Value: 5,612.12 g C / m²
-Model is 60.20% lower than observation.
-(Difference: -3,378.62 g C / m²)
+Model is 57.26% lower than observation.
+(Difference: -3,213.46 g C / m²)
 
 Rule: FAIL if model < observation; PASS if model >= observation. Any positive gap passes (no upper limit).
 
@@ -22,13 +22,13 @@ No experimental treatment outputs found.
 Status: Successful Run
 
 --- Output ---
--> Checking trt_zt_rr0 (Years: 2019, Day: 298)... 
+-> Checking trt_zt_rr0 (Years: 2019, Days: 298)... 
     [WARN] File missing: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Yadav_2021/Yadav_2021_out/Yadav_2021_TRT_ZT_RR0_output/soilc.out FAILED: No matching data found.
- -> Checking trt_zt_rr30 (Years: 2019, Day: 298)... 
+ -> Checking trt_zt_rr30 (Years: 2019, Days: 298)... 
     [WARN] File missing: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Yadav_2021/Yadav_2021_out/Yadav_2021_TRT_ZT_RR30_output/soilc.out FAILED: No matching data found.
- -> Checking trt_zt_rr60 (Years: 2019, Day: 298)... 
+ -> Checking trt_zt_rr60 (Years: 2019, Days: 298)... 
     [WARN] File missing: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Yadav_2021/Yadav_2021_out/Yadav_2021_TRT_ZT_RR60_output/soilc.out FAILED: No matching data found.
- -> Checking trt_zt_rr90 (Years: 2019, Day: 298)... 
+ -> Checking trt_zt_rr90 (Years: 2019, Days: 298)... 
     [WARN] File missing: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Yadav_2021/Yadav_2021_out/Yadav_2021_TRT_ZT_RR90_output/soilc.out FAILED: No matching data found.
 
 Standard PEST++ output file written to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Yadav_2021/output_somsc.txt'

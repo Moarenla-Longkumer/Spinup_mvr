@@ -12,16 +12,16 @@ Rows with missing simulated: 0
 Rows with invalid/missing observed (cannot compute %): 0
 
                                     Observation  Observed  Simulated          Difference
-      agegnehu_2015_trt_f_ctrl_cgrain_gnut_2014  257.1039    48.2226 -81.24% [SHORTFALL]
-       agegnehu_2015_trt_b10_f_cgrain_gnut_2014  311.4616    48.2010 -84.52% [SHORTFALL]
-     agegnehu_2015_trt_com25_f_cgrain_gnut_2014  303.6257    48.2010 -84.12% [SHORTFALL]
-agegnehu_2015_trt_b2_5_com25_f_cgrain_gnut_2014  309.9191    48.2010 -84.45% [SHORTFALL]
-   agegnehu_2015_trt_combi25_f_cgrain_gnut_2014  314.4232    48.2010 -84.67% [SHORTFALL]
-      agegnehu_2015_trt_f_ctrl_cgrain_gnut_2014  252.7650    48.2226 -80.92% [SHORTFALL]
-       agegnehu_2015_trt_b10_f_cgrain_gnut_2014  310.9500    48.2010 -84.50% [SHORTFALL]
-     agegnehu_2015_trt_com25_f_cgrain_gnut_2014  294.8400    48.2010 -83.65% [SHORTFALL]
-agegnehu_2015_trt_b2_5_com25_f_cgrain_gnut_2014  305.3700    48.2010 -84.22% [SHORTFALL]
-   agegnehu_2015_trt_combi25_f_cgrain_gnut_2014  312.5700    48.2010 -84.58% [SHORTFALL]
+      agegnehu_2015_trt_f_ctrl_cgrain_gnut_2014  257.1039    48.2224 -81.24% [SHORTFALL]
+       agegnehu_2015_trt_b10_f_cgrain_gnut_2014  311.4616    48.2008 -84.52% [SHORTFALL]
+     agegnehu_2015_trt_com25_f_cgrain_gnut_2014  303.6257    48.2008 -84.12% [SHORTFALL]
+agegnehu_2015_trt_b2_5_com25_f_cgrain_gnut_2014  309.9191    48.2008 -84.45% [SHORTFALL]
+   agegnehu_2015_trt_combi25_f_cgrain_gnut_2014  314.4232    48.2008 -84.67% [SHORTFALL]
+      agegnehu_2015_trt_f_ctrl_cgrain_gnut_2014  252.7650    48.2224 -80.92% [SHORTFALL]
+       agegnehu_2015_trt_b10_f_cgrain_gnut_2014  310.9500    48.2008 -84.50% [SHORTFALL]
+     agegnehu_2015_trt_com25_f_cgrain_gnut_2014  294.8400    48.2008 -83.65% [SHORTFALL]
+agegnehu_2015_trt_b2_5_com25_f_cgrain_gnut_2014  305.3700    48.2008 -84.22% [SHORTFALL]
+   agegnehu_2015_trt_combi25_f_cgrain_gnut_2014  312.5700    48.2008 -84.58% [SHORTFALL]
 
 Status: FLAG - At least one row failed the delta rule.
 Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_crop`, and `target_variable` in `observations/Agegnehu_2015_obs.csv`.

@@ -1,0 +1,123 @@
+SOMSC Check Summary for Site: Das_2013
+
+RESULT: Model NEEDS INVESTIGATION - Base SOMSC is below SoilGrids observation (-73.52%).
+
+--- Spinup Analysis ---
+Initial SOMSC (Year 0): 1,882.49 g C / m²
+Change during Equilibrium Phase: +450.40 g C / m²
+Change during Base Phase: -1,525.16 g C / m²
+Final SOMSC at end of Base Phase: 857.34 g C / m²
+
+--- SoilGrids Comparison ---
+SoilGrids Observed Value: 3,238.07 g C / m²
+Model is 73.52% lower than observation.
+(Difference: -2,380.73 g C / m²)
+
+Rule: FAIL if model < observation; PASS if model >= observation. Any positive gap passes (no upper limit).
+
+--- Treatment SOMSC Change Summary ---
+Source: soilc.out (som1c(2) + som2c(2) + som3c)
+Treatments assessed (n): 16
+Experiments with SOMSC increase: 14, SOMSC decrease: 2
+
+SOMSC Increase (g C / m²):
+  + CTB_CMRES (+32.47)
+  + CTB_CM_WRES (+185.60)
+  + CTB_WRES (+131.68)
+  + CTF_CMRES (+32.47)
+  + CTF_CM_WRES (+185.60)
+  + CTF_WRES (+131.68)
+  + ZTB_CMRES (+82.18)
+  + ZTB_CM_WRES (+209.84)
+  + ZTB_NRES (+47.43)
+  + ZTB_WRES (+175.62)
+  + ZTF_CMRES (+52.50)
+  + ZTF_CM_WRES (+93.06)
+  + ZTF_NRES (+41.34)
+  + ZTF_WRES (+81.42)
+
+SOMSC Decrease (g C / m²):
+  - CTB_NRES (-15.94)
+  - CTF_NRES (-15.94)
+
+--- Experimental Analysis ---
+'das_2013_ctb_cmres_somsc' Change: +32.47 g C / m² (End value: 3,270.69)
+'das_2013_ctb_cm_wres_somsc' Change: +185.60 g C / m² (End value: 3,423.82)
+'das_2013_ctb_nres_somsc' Change: -15.94 g C / m² (End value: 3,222.28)
+'das_2013_ctb_wres_somsc' Change: +131.68 g C / m² (End value: 3,369.90)
+'das_2013_ctf_cmres_somsc' Change: +32.47 g C / m² (End value: 3,270.69)
+'das_2013_ctf_cm_wres_somsc' Change: +185.60 g C / m² (End value: 3,423.82)
+'das_2013_ctf_nres_somsc' Change: -15.94 g C / m² (End value: 3,222.28)
+'das_2013_ctf_wres_somsc' Change: +131.68 g C / m² (End value: 3,369.90)
+'das_2013_ztb_cmres_somsc' Change: +82.18 g C / m² (End value: 3,320.40)
+'das_2013_ztb_cm_wres_somsc' Change: +209.84 g C / m² (End value: 3,448.06)
+'das_2013_ztb_nres_somsc' Change: +47.43 g C / m² (End value: 3,285.65)
+'das_2013_ztb_wres_somsc' Change: +175.62 g C / m² (End value: 3,413.84)
+'das_2013_ztf_cmres_somsc' Change: +52.50 g C / m² (End value: 3,290.72)
+'das_2013_ztf_cm_wres_somsc' Change: +93.06 g C / m² (End value: 3,331.28)
+'das_2013_ztf_nres_somsc' Change: +41.34 g C / m² (End value: 3,279.56)
+'das_2013_ztf_wres_somsc' Change: +81.42 g C / m² (End value: 3,319.64)
+
+Average SOMSC at end of all experimental phases: 3,328.91 g C / m²
+
+--- Calibration Script Test ---
+Status: Successful Run
+
+--- Output ---
+-> Checking ctf (Years: 2012, Days: 222)... SUCCESS: 3333.95
+ -> Checking ctb (Years: 2012, Days: 222)... SUCCESS: 3333.95
+ -> Checking ztf (Years: 2012, Days: 222)... SUCCESS: 3308.16
+ -> Checking ztb (Years: 2012, Days: 222)... SUCCESS: 3376.33
+ -> Checking nres (Years: 2012, Days: 222)... SUCCESS: 3262.67
+ -> Checking cmres (Years: 2012, Days: 222)... SUCCESS: 3298.30
+ -> Checking wres (Years: 2012, Days: 222)... 
+    [WARN] File missing: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CM_WRES_output/soilc.out SUCCESS: 3395.43
+ -> Checking cm_wres (Years: 2012, Days: 222)... SUCCESS: 3414.82
+
+Standard PEST++ output file written to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/output_somsc.txt'
+Averaged comparison data saved to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/averaged_somsc_comparison.csv'
+Plot saved to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/observed_vs_modeled_somsc.png'
+
+
+--- Averaged SOMSC Comparison Data ---
+RESULT: NEEDS INVESTIGATION - Model below observation and/or invalid comparison rows (see Point-wise delta).
+
+--- Point-wise delta (obs vs sim) ---
+Rule: FAIL if simulated < observed (percent_diff < 0); PASS if simulated >= observed. Any positive gap passes (no upper limit).
+Rows in comparison file (n): 8
+Rows passing delta rule (sim >= obs): 0
+Rows with shortfall (sim < obs): 8
+Rows with zero simulated: 0
+Rows with missing simulated: 0
+Rows with invalid/missing observed (cannot compute %): 0
+
+           Observation  Observed   Simulated         Difference
+    das_2013_ctf_somsc    3482.0 3333.946500 -4.25% [SHORTFALL]
+    das_2013_ctb_somsc    3423.0 3333.946500 -2.60% [SHORTFALL]
+    das_2013_ztf_somsc    3652.0 3308.161750 -9.42% [SHORTFALL]
+    das_2013_ztb_somsc    3662.0 3376.325950 -7.80% [SHORTFALL]
+   das_2013_nres_somsc    3472.0 3262.672025 -6.03% [SHORTFALL]
+  das_2013_cmres_somsc    3525.0 3298.300025 -6.43% [SHORTFALL]
+   das_2013_wres_somsc    3582.0 3395.432900 -5.21% [SHORTFALL]
+das_2013_cm_wres_somsc    3619.0 3414.816775 -5.64% [SHORTFALL]
+
+Status: FLAG - At least one row failed the delta rule.
+Action: Review treatment `.sch` files, `target_year` / `target_day`, and `target_variable` in `observations/Das_2013_obs.csv`.
+
+--- Treatment fit (obs vs sim) ---
+R² cutoff (minimum for PASS): 0.50
+Paired points (n): 8
+R²: 0.2427
+RMSE: 224.00 g C / m²
+Status: FLAG - R² < 0.50.
+Action: Review `.sch` files and observation timing in `observations/Das_2013_obs.csv`.
+
+observation_name,treatment_name,target_years,target_day,observed_value,simulated_value_avg
+das_2013_ctf_somsc,ctf,2012,222,3482.0,3333.9465
+das_2013_ctb_somsc,ctb,2012,222,3423.0,3333.9465
+das_2013_ztf_somsc,ztf,2012,222,3652.0,3308.16175
+das_2013_ztb_somsc,ztb,2012,222,3662.0,3376.32595
+das_2013_nres_somsc,nres,2012,222,3472.0,3262.672025
+das_2013_cmres_somsc,cmres,2012,222,3525.0,3298.300025
+das_2013_wres_somsc,wres,2012,222,3582.0,3395.4329
+das_2013_cm_wres_somsc,cm_wres,2012,222,3619.0,3414.8167750000002

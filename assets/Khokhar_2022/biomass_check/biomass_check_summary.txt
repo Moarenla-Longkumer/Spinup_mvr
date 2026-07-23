@@ -1,7 +1,38 @@
 Biomass Check Summary for Site: Khokhar_2022
 
-RESULT: CANNOT ASSESS - 'averaged_biomass_comparison.csv' was not found.
-Fix observations / re-run extract_biomass.py.
+RESULT: NEEDS INVESTIGATION - Model below observation and/or invalid comparison rows (see Point-wise delta).
+
+--- Point-wise delta (obs vs sim) ---
+Rule: FAIL if simulated < observed (percent_diff < 0); PASS if simulated >= observed. Any positive gap passes (no upper limit).
+Rows in comparison file (n): 10
+Rows passing delta rule (sim >= obs): 2
+Rows with shortfall (sim < obs): 8
+Rows with zero simulated: 0
+Rows with missing simulated: 0
+Rows with invalid/missing observed (cannot compute %): 0
+
+                       Observation  Observed  Simulated          Difference
+    khokhar_2022_ct_cgrain_c6_2017    135.72 117.506567 -13.42% [SHORTFALL]
+   khokhar_2022_rt1_cgrain_c6_2017    130.68 117.506567 -10.08% [SHORTFALL]
+    khokhar_2022_n1_cgrain_c6_2017    129.72 146.968600             +13.30%
+    khokhar_2022_n2_cgrain_c6_2017    151.16 146.968600  -2.77% [SHORTFALL]
+    khokhar_2022_n3_cgrain_c6_2017    141.36  58.582500 -58.56% [SHORTFALL]
+ khokhar_2022_ct_cgrain_sw3eg_2017    126.20 106.298633 -15.77% [SHORTFALL]
+khokhar_2022_rt1_cgrain_sw3eg_2017    114.92 106.298633  -7.50% [SHORTFALL]
+ khokhar_2022_n1_cgrain_sw3eg_2017    118.72 118.884000              +0.14%
+ khokhar_2022_n2_cgrain_sw3eg_2017    133.88 118.884000 -11.20% [SHORTFALL]
+ khokhar_2022_n3_cgrain_sw3eg_2017    127.28  81.127900 -36.26% [SHORTFALL]
+
+Status: FLAG - At least one row failed the delta rule.
+Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_crop`, and `target_variable` in `observations/Khokhar_2022_obs.csv`.
+
+--- Treatment fit (obs vs sim) ---
+R² cutoff (minimum for PASS): 0.50
+Paired points (n): 10
+R²: 0.0140
+RMSE: 32.40 g C / m²
+Status: FLAG - R² < 0.50 (poor obs–sim agreement).
+Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_crop`, and `target_variable` in `observations/Khokhar_2022_obs.csv`.
 
 
 --- Biomass Extraction Script ---
@@ -15,60 +46,60 @@ Status: Successful Run
     [DEBUG] Checking Treatment Sch: CT_N1
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Khokhar_2022/Khokhar_2022_out/Khokhar_2022_CT_N1_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2017
+    [DEBUG] Found 1 data points in CT_N1
     [DEBUG] Checking Treatment Sch: CT_N2
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Khokhar_2022/Khokhar_2022_out/Khokhar_2022_CT_N2_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2017
+    [DEBUG] Found 1 data points in CT_N2
     [DEBUG] Checking Treatment Sch: CT_N3
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Khokhar_2022/Khokhar_2022_out/Khokhar_2022_CT_N3_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2017
--! WARNING: Calculation failed for 'khokhar_2022_ct_cgrain_c6_2017'. No data found.
+    [DEBUG] Found 1 data points in CT_N3
+Successfully processed: 'khokhar_2022_ct_cgrain_c6_2017'
     [WARN] Non-numeric target_crop_num 'C7' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: RT1_N1
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Khokhar_2022/Khokhar_2022_out/Khokhar_2022_RT1_N1_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2017
+    [DEBUG] Found 1 data points in RT1_N1
     [DEBUG] Checking Treatment Sch: RT1_N2
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Khokhar_2022/Khokhar_2022_out/Khokhar_2022_RT1_N2_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2017
+    [DEBUG] Found 1 data points in RT1_N2
     [DEBUG] Checking Treatment Sch: RT1_N3
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Khokhar_2022/Khokhar_2022_out/Khokhar_2022_RT1_N3_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2017
--! WARNING: Calculation failed for 'khokhar_2022_rt1_cgrain_c6_2017'. No data found.
+    [DEBUG] Found 1 data points in RT1_N3
+Successfully processed: 'khokhar_2022_rt1_cgrain_c6_2017'
     [WARN] Non-numeric target_crop_num 'C7' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: CT_N1
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Khokhar_2022/Khokhar_2022_out/Khokhar_2022_CT_N1_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2017
+    [DEBUG] Found 1 data points in CT_N1
     [DEBUG] Checking Treatment Sch: RT1_N1
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Khokhar_2022/Khokhar_2022_out/Khokhar_2022_RT1_N1_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2017
--! WARNING: Calculation failed for 'khokhar_2022_n1_cgrain_c6_2017'. No data found.
+    [DEBUG] Found 1 data points in RT1_N1
+Successfully processed: 'khokhar_2022_n1_cgrain_c6_2017'
     [WARN] Non-numeric target_crop_num 'C7' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: CT_N2
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Khokhar_2022/Khokhar_2022_out/Khokhar_2022_CT_N2_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2017
+    [DEBUG] Found 1 data points in CT_N2
     [DEBUG] Checking Treatment Sch: RT1_N2
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Khokhar_2022/Khokhar_2022_out/Khokhar_2022_RT1_N2_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2017
--! WARNING: Calculation failed for 'khokhar_2022_n2_cgrain_c6_2017'. No data found.
+    [DEBUG] Found 1 data points in RT1_N2
+Successfully processed: 'khokhar_2022_n2_cgrain_c6_2017'
     [WARN] Non-numeric target_crop_num 'C7' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: CT_N3
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Khokhar_2022/Khokhar_2022_out/Khokhar_2022_CT_N3_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2017
+    [DEBUG] Found 1 data points in CT_N3
     [DEBUG] Checking Treatment Sch: RT1_N3
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Khokhar_2022/Khokhar_2022_out/Khokhar_2022_RT1_N3_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2017
--! WARNING: Calculation failed for 'khokhar_2022_n3_cgrain_c6_2017'. No data found.
+    [DEBUG] Found 1 data points in RT1_N3
+Successfully processed: 'khokhar_2022_n3_cgrain_c6_2017'
     [WARN] Non-numeric target_crop_num 'C7' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: CT_N1
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Khokhar_2022/Khokhar_2022_out/Khokhar_2022_CT_N1_output
@@ -131,60 +162,60 @@ Status: Successful Run
     [DEBUG] Checking Treatment Sch: CT_N1
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Khokhar_2022/Khokhar_2022_out/Khokhar_2022_CT_N1_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2017
+    [DEBUG] Found 1 data points in CT_N1
     [DEBUG] Checking Treatment Sch: CT_N2
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Khokhar_2022/Khokhar_2022_out/Khokhar_2022_CT_N2_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2017
+    [DEBUG] Found 1 data points in CT_N2
     [DEBUG] Checking Treatment Sch: CT_N3
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Khokhar_2022/Khokhar_2022_out/Khokhar_2022_CT_N3_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2017
--! WARNING: Calculation failed for 'khokhar_2022_ct_cgrain_sw3eg_2017'. No data found.
+    [DEBUG] Found 1 data points in CT_N3
+Successfully processed: 'khokhar_2022_ct_cgrain_sw3eg_2017'
     [WARN] Non-numeric target_crop_num 'SW3EG' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: RT1_N1
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Khokhar_2022/Khokhar_2022_out/Khokhar_2022_RT1_N1_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2017
+    [DEBUG] Found 1 data points in RT1_N1
     [DEBUG] Checking Treatment Sch: RT1_N2
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Khokhar_2022/Khokhar_2022_out/Khokhar_2022_RT1_N2_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2017
+    [DEBUG] Found 1 data points in RT1_N2
     [DEBUG] Checking Treatment Sch: RT1_N3
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Khokhar_2022/Khokhar_2022_out/Khokhar_2022_RT1_N3_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2017
--! WARNING: Calculation failed for 'khokhar_2022_rt1_cgrain_sw3eg_2017'. No data found.
+    [DEBUG] Found 1 data points in RT1_N3
+Successfully processed: 'khokhar_2022_rt1_cgrain_sw3eg_2017'
     [WARN] Non-numeric target_crop_num 'SW3EG' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: CT_N1
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Khokhar_2022/Khokhar_2022_out/Khokhar_2022_CT_N1_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2017
+    [DEBUG] Found 1 data points in CT_N1
     [DEBUG] Checking Treatment Sch: RT1_N1
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Khokhar_2022/Khokhar_2022_out/Khokhar_2022_RT1_N1_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2017
--! WARNING: Calculation failed for 'khokhar_2022_n1_cgrain_sw3eg_2017'. No data found.
+    [DEBUG] Found 1 data points in RT1_N1
+Successfully processed: 'khokhar_2022_n1_cgrain_sw3eg_2017'
     [WARN] Non-numeric target_crop_num 'SW3EG' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: CT_N2
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Khokhar_2022/Khokhar_2022_out/Khokhar_2022_CT_N2_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2017
+    [DEBUG] Found 1 data points in CT_N2
     [DEBUG] Checking Treatment Sch: RT1_N2
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Khokhar_2022/Khokhar_2022_out/Khokhar_2022_RT1_N2_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2017
--! WARNING: Calculation failed for 'khokhar_2022_n2_cgrain_sw3eg_2017'. No data found.
+    [DEBUG] Found 1 data points in RT1_N2
+Successfully processed: 'khokhar_2022_n2_cgrain_sw3eg_2017'
     [WARN] Non-numeric target_crop_num 'SW3EG' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: CT_N3
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Khokhar_2022/Khokhar_2022_out/Khokhar_2022_CT_N3_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2017
+    [DEBUG] Found 1 data points in CT_N3
     [DEBUG] Checking Treatment Sch: RT1_N3
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Khokhar_2022/Khokhar_2022_out/Khokhar_2022_RT1_N3_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2017
--! WARNING: Calculation failed for 'khokhar_2022_n3_cgrain_sw3eg_2017'. No data found.
+    [DEBUG] Found 1 data points in RT1_N3
+Successfully processed: 'khokhar_2022_n3_cgrain_sw3eg_2017'
     [WARN] Non-numeric target_crop_num 'SW3EG' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: CT_N1
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Khokhar_2022/Khokhar_2022_out/Khokhar_2022_CT_N1_output
@@ -245,6 +276,7 @@ Status: Successful Run
 -! WARNING: Calculation failed for 'khokhar_2022_n3_aglivc-cgrain_sw3eg_2017'. No data found.
 
 PEST++ output file written to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Khokhar_2022/output_biomass.txt'
-
-No data available to plot or save.
+Raw simulated data points saved to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Khokhar_2022/raw_simulated_points.csv'
+Averaged comparison data saved to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Khokhar_2022/averaged_biomass_comparison.csv'
+Plot saved to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Khokhar_2022/observed_vs_modeled_biomass.png'
 --- Script finished. ---

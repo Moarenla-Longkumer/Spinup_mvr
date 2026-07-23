@@ -64,38 +64,38 @@ Average SOMSC at end of all experimental phases: 4,002.19 g C / m²
 Status: Successful Run
 
 --- Output ---
--> Checking t1 (Years: 2007, Day: 88)... SUCCESS: 3836.33
- -> Checking t2 (Years: 2007, Day: 88)... SUCCESS: 3846.46
- -> Checking t3 (Years: 2007, Day: 88)... SUCCESS: 3846.46
- -> Checking t4 (Years: 2007, Day: 88)... SUCCESS: 4133.25
- -> Checking t5 (Years: 2007, Day: 88)... SUCCESS: 3850.99
- -> Checking t6 (Years: 2007, Day: 88)... SUCCESS: 3889.01
- -> Checking t7 (Years: 2007, Day: 88)... SUCCESS: 3888.98
- -> Checking t8 (Years: 2007, Day: 88)... SUCCESS: 4176.26
- -> Checking t9 (Years: 2007, Day: 88)... SUCCESS: 3842.50
- -> Checking t10 (Years: 2007, Day: 88)... SUCCESS: 3852.77
- -> Checking t11 (Years: 2007, Day: 88)... SUCCESS: 3852.75
- -> Checking t12 (Years: 2007, Day: 88)... SUCCESS: 4052.10
- -> Checking t13 (Years: 2007, Day: 88)... SUCCESS: 3851.94
- -> Checking t14 (Years: 2007, Day: 88)... SUCCESS: 3879.51
- -> Checking t15 (Years: 2007, Day: 88)... SUCCESS: 3879.41
- -> Checking t16 (Years: 2007, Day: 88)... SUCCESS: 4079.05
- -> Checking t1 (Years: 2009, Day: 88)... SUCCESS: 3799.54
- -> Checking t2 (Years: 2009, Day: 88)... SUCCESS: 3828.98
- -> Checking t3 (Years: 2009, Day: 88)... SUCCESS: 3829.04
- -> Checking t4 (Years: 2009, Day: 88)... SUCCESS: 4417.88
- -> Checking t5 (Years: 2009, Day: 88)... SUCCESS: 3835.67
- -> Checking t6 (Years: 2009, Day: 88)... SUCCESS: 3948.69
- -> Checking t7 (Years: 2009, Day: 88)... SUCCESS: 3948.79
- -> Checking t8 (Years: 2009, Day: 88)... SUCCESS: 4539.33
- -> Checking t9 (Years: 2009, Day: 88)... SUCCESS: 3813.38
- -> Checking t10 (Years: 2009, Day: 88)... SUCCESS: 3844.33
- -> Checking t11 (Years: 2009, Day: 88)... SUCCESS: 3844.35
- -> Checking t12 (Years: 2009, Day: 88)... SUCCESS: 4340.95
- -> Checking t13 (Years: 2009, Day: 88)... SUCCESS: 3842.29
- -> Checking t14 (Years: 2009, Day: 88)... SUCCESS: 3940.70
- -> Checking t15 (Years: 2009, Day: 88)... SUCCESS: 3940.64
- -> Checking t16 (Years: 2009, Day: 88)... SUCCESS: 4439.18
+-> Checking t1 (Years: 2007, Days: 88)... SUCCESS: 3836.33
+ -> Checking t2 (Years: 2007, Days: 88)... SUCCESS: 3846.46
+ -> Checking t3 (Years: 2007, Days: 88)... SUCCESS: 3846.46
+ -> Checking t4 (Years: 2007, Days: 88)... SUCCESS: 4133.25
+ -> Checking t5 (Years: 2007, Days: 88)... SUCCESS: 3850.99
+ -> Checking t6 (Years: 2007, Days: 88)... SUCCESS: 3889.01
+ -> Checking t7 (Years: 2007, Days: 88)... SUCCESS: 3888.98
+ -> Checking t8 (Years: 2007, Days: 88)... SUCCESS: 4176.26
+ -> Checking t9 (Years: 2007, Days: 88)... SUCCESS: 3842.50
+ -> Checking t10 (Years: 2007, Days: 88)... SUCCESS: 3852.77
+ -> Checking t11 (Years: 2007, Days: 88)... SUCCESS: 3852.75
+ -> Checking t12 (Years: 2007, Days: 88)... SUCCESS: 4052.10
+ -> Checking t13 (Years: 2007, Days: 88)... SUCCESS: 3851.94
+ -> Checking t14 (Years: 2007, Days: 88)... SUCCESS: 3879.51
+ -> Checking t15 (Years: 2007, Days: 88)... SUCCESS: 3879.41
+ -> Checking t16 (Years: 2007, Days: 88)... SUCCESS: 4079.05
+ -> Checking t1 (Years: 2009, Days: 88)... SUCCESS: 3799.54
+ -> Checking t2 (Years: 2009, Days: 88)... SUCCESS: 3828.98
+ -> Checking t3 (Years: 2009, Days: 88)... SUCCESS: 3829.04
+ -> Checking t4 (Years: 2009, Days: 88)... SUCCESS: 4417.88
+ -> Checking t5 (Years: 2009, Days: 88)... SUCCESS: 3835.67
+ -> Checking t6 (Years: 2009, Days: 88)... SUCCESS: 3948.69
+ -> Checking t7 (Years: 2009, Days: 88)... SUCCESS: 3948.79
+ -> Checking t8 (Years: 2009, Days: 88)... SUCCESS: 4539.33
+ -> Checking t9 (Years: 2009, Days: 88)... SUCCESS: 3813.38
+ -> Checking t10 (Years: 2009, Days: 88)... SUCCESS: 3844.33
+ -> Checking t11 (Years: 2009, Days: 88)... SUCCESS: 3844.35
+ -> Checking t12 (Years: 2009, Days: 88)... SUCCESS: 4340.95
+ -> Checking t13 (Years: 2009, Days: 88)... SUCCESS: 3842.29
+ -> Checking t14 (Years: 2009, Days: 88)... SUCCESS: 3940.70
+ -> Checking t15 (Years: 2009, Days: 88)... SUCCESS: 3940.64
+ -> Checking t16 (Years: 2009, Days: 88)... SUCCESS: 4439.18
 
 Standard PEST++ output file written to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Aulakh_2013/output_somsc.txt'
 Averaged comparison data saved to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Aulakh_2013/averaged_somsc_comparison.csv'

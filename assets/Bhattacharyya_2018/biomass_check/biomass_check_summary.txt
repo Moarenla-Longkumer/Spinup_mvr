@@ -12,12 +12,12 @@ Rows with missing simulated: 0
 Rows with invalid/missing observed (cannot compute %): 0
 
                                   Observation  Observed  Simulated          Difference
-       bhattacharyya_2018_ct_aglivc-cgrain_c6    317.28  207.59954 -34.57% [SHORTFALL]
-     bhattacharyya_2018_pnbb_aglivc-cgrain_c6    348.96  217.35030 -37.71% [SHORTFALL]
-   bhattacharyya_2018_pnbb_r_aglivc-cgrain_c6    406.92  237.43834 -41.65% [SHORTFALL]
-    bhattacharyya_2018_ct_aglivc-cgrain_sw3eg    305.20  240.83350 -21.09% [SHORTFALL]
-  bhattacharyya_2018_pnbb_aglivc-cgrain_sw3eg    307.44  210.02434 -31.69% [SHORTFALL]
-bhattacharyya_2018_pnbb_r_aglivc-cgrain_sw3eg    321.48  209.85752 -34.72% [SHORTFALL]
+       bhattacharyya_2018_ct_aglivc-cgrain_c6    317.28  172.08272 -45.76% [SHORTFALL]
+     bhattacharyya_2018_pnbb_aglivc-cgrain_c6    348.96  186.26534 -46.62% [SHORTFALL]
+   bhattacharyya_2018_pnbb_r_aglivc-cgrain_c6    406.92  208.00696 -48.88% [SHORTFALL]
+    bhattacharyya_2018_ct_aglivc-cgrain_sw3eg    305.20  213.27796 -30.12% [SHORTFALL]
+  bhattacharyya_2018_pnbb_aglivc-cgrain_sw3eg    307.44  203.05474 -33.95% [SHORTFALL]
+bhattacharyya_2018_pnbb_r_aglivc-cgrain_sw3eg    321.48  202.38142 -37.05% [SHORTFALL]
 
 Status: FLAG - At least one row failed the delta rule.
 Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_crop`, and `target_variable` in `observations/Bhattacharyya_2018_obs.csv`.
@@ -25,8 +25,8 @@ Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_cro
 --- Treatment fit (obs vs sim) ---
 R² cutoff (minimum for PASS): 0.50
 Paired points (n): 6
-R²: 0.1830
-RMSE: 118.44 g C / m²
+R²: 0.0145
+RMSE: 141.80 g C / m²
 Status: FLAG - R² < 0.50 (poor obs–sim agreement).
 Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_crop`, and `target_variable` in `observations/Bhattacharyya_2018_obs.csv`.
 

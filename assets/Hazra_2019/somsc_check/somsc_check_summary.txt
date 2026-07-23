@@ -56,13 +56,13 @@ Average SOMSC at end of all experimental phases: 4,361.48 g C / m²
 Status: Successful Run
 
 --- Output ---
--> Checking mw (Years: 2016, Day: 95)... SUCCESS: 4389.79
- -> Checking mwmb (Years: 2016, Day: 95)... SUCCESS: 4248.09
- -> Checking mwmc (Years: 2016, Day: 95)... SUCCESS: 4467.99
- -> Checking pw (Years: 2016, Day: 95)... SUCCESS: 4400.97
- -> Checking c (Years: 2016, Day: 95)... SUCCESS: 3799.02
- -> Checking npksznb (Years: 2016, Day: 95)... SUCCESS: 3981.58
- -> Checking inm (Years: 2016, Day: 95)... SUCCESS: 5349.53
+-> Checking mw (Years: 2016, Days: 95)... SUCCESS: 4389.79
+ -> Checking mwmb (Years: 2016, Days: 95)... SUCCESS: 4248.09
+ -> Checking mwmc (Years: 2016, Days: 95)... SUCCESS: 4467.99
+ -> Checking pw (Years: 2016, Days: 95)... SUCCESS: 4400.97
+ -> Checking c (Years: 2016, Days: 95)... SUCCESS: 3799.02
+ -> Checking npksznb (Years: 2016, Days: 95)... SUCCESS: 3981.58
+ -> Checking inm (Years: 2016, Days: 95)... SUCCESS: 5349.53
 
 Standard PEST++ output file written to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Hazra_2019/output_somsc.txt'
 Averaged comparison data saved to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Hazra_2019/averaged_somsc_comparison.csv'

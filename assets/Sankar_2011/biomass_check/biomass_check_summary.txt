@@ -4,28 +4,148 @@ RESULT: NEEDS INVESTIGATION - Model below observation and/or invalid comparison 
 
 --- Point-wise delta (obs vs sim) ---
 Rule: FAIL if simulated < observed (percent_diff < 0); PASS if simulated >= observed. Any positive gap passes (no upper limit).
-Rows in comparison file (n): 5
+Rows in comparison file (n): 125
 Rows passing delta rule (sim >= obs): 0
-Rows with shortfall (sim < obs): 5
+Rows with shortfall (sim < obs): 125
 Rows with zero simulated: 0
 Rows with missing simulated: 0
 Rows with invalid/missing observed (cannot compute %): 0
 
                                         Observation    Observed  Simulated          Difference
-   sankar_2011_trt_fym_control_cgrain_fig_mill_1984 1173.773249    30.9237 -97.37% [SHORTFALL]
-       sankar_2011_trt_fym_10t_cgrain_fig_mill_1984 3072.445895    32.9268 -98.93% [SHORTFALL]
- sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_1984 3712.458708    45.5819 -98.77% [SHORTFALL]
-sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_1984 4501.839877    56.0623 -98.75% [SHORTFALL]
-    sankar_2011_trt_fym_100npk_cgrain_fig_mill_1984 2709.804000    54.1582 -98.00% [SHORTFALL]
+   sankar_2011_trt_fym_control_cgrain_fig_mill_1984 1173.773249    32.2356 -97.25% [SHORTFALL]
+   sankar_2011_trt_fym_control_cgrain_fig_mill_1985 1345.276182    33.1743 -97.53% [SHORTFALL]
+   sankar_2011_trt_fym_control_cgrain_fig_mill_1986 1090.135939    23.7257 -97.82% [SHORTFALL]
+   sankar_2011_trt_fym_control_cgrain_fig_mill_1987 1091.000821    27.2977 -97.50% [SHORTFALL]
+   sankar_2011_trt_fym_control_cgrain_fig_mill_1988  771.827264    18.8651 -97.56% [SHORTFALL]
+   sankar_2011_trt_fym_control_cgrain_fig_mill_1989 1028.729304    20.8380 -97.97% [SHORTFALL]
+   sankar_2011_trt_fym_control_cgrain_fig_mill_1990 1242.899758    24.7896 -98.01% [SHORTFALL]
+   sankar_2011_trt_fym_control_cgrain_fig_mill_1991   91.741576    21.6826 -76.37% [SHORTFALL]
+   sankar_2011_trt_fym_control_cgrain_fig_mill_1992  796.620553    21.1387 -97.35% [SHORTFALL]
+   sankar_2011_trt_fym_control_cgrain_fig_mill_1993  477.446996    19.5685 -95.90% [SHORTFALL]
+   sankar_2011_trt_fym_control_cgrain_fig_mill_1994  627.616168    24.2414 -96.14% [SHORTFALL]
+   sankar_2011_trt_fym_control_cgrain_fig_mill_1995  329.808405    22.1666 -93.28% [SHORTFALL]
+   sankar_2011_trt_fym_control_cgrain_fig_mill_1996  394.706601    14.4370 -96.34% [SHORTFALL]
+   sankar_2011_trt_fym_control_cgrain_fig_mill_1997  587.543294    31.7602 -94.59% [SHORTFALL]
+   sankar_2011_trt_fym_control_cgrain_fig_mill_1998   55.032133    19.2327 -65.05% [SHORTFALL]
+   sankar_2011_trt_fym_control_cgrain_fig_mill_1999   77.230775    24.0722 -68.83% [SHORTFALL]
+   sankar_2011_trt_fym_control_cgrain_fig_mill_2000   78.095658    14.6211 -81.28% [SHORTFALL]
+   sankar_2011_trt_fym_control_cgrain_fig_mill_2001  164.295581    23.0192 -85.99% [SHORTFALL]
+   sankar_2011_trt_fym_control_cgrain_fig_mill_2002  293.163026    21.2429 -92.75% [SHORTFALL]
+   sankar_2011_trt_fym_control_cgrain_fig_mill_2003  315.361669    21.0048 -93.34% [SHORTFALL]
+   sankar_2011_trt_fym_control_cgrain_fig_mill_2004  209.493684    21.0005 -89.98% [SHORTFALL]
+   sankar_2011_trt_fym_control_cgrain_fig_mill_2005  359.694889    17.1954 -95.22% [SHORTFALL]
+   sankar_2011_trt_fym_control_cgrain_fig_mill_2006   61.919158    38.9577 -37.08% [SHORTFALL]
+   sankar_2011_trt_fym_control_cgrain_fig_mill_2007  126.753288    18.3091 -85.56% [SHORTFALL]
+   sankar_2011_trt_fym_control_cgrain_fig_mill_2008  596.960900    20.2506 -96.61% [SHORTFALL]
+       sankar_2011_trt_fym_10t_cgrain_fig_mill_1984 3072.445895    33.9675 -98.89% [SHORTFALL]
+       sankar_2011_trt_fym_10t_cgrain_fig_mill_1985 2966.641975    39.6651 -98.66% [SHORTFALL]
+       sankar_2011_trt_fym_10t_cgrain_fig_mill_1986 3052.841899    31.0073 -98.98% [SHORTFALL]
+       sankar_2011_trt_fym_10t_cgrain_fig_mill_1987 2285.691405    39.4276 -98.28% [SHORTFALL]
+       sankar_2011_trt_fym_10t_cgrain_fig_mill_1988 2051.852890    26.9596 -98.69% [SHORTFALL]
+       sankar_2011_trt_fym_10t_cgrain_fig_mill_1989 2927.433983    32.5688 -98.89% [SHORTFALL]
+       sankar_2011_trt_fym_10t_cgrain_fig_mill_1990 2202.918977    41.2197 -98.13% [SHORTFALL]
+       sankar_2011_trt_fym_10t_cgrain_fig_mill_1991 1777.108651    37.6101 -97.88% [SHORTFALL]
+       sankar_2011_trt_fym_10t_cgrain_fig_mill_1992 2673.991471    37.8727 -98.58% [SHORTFALL]
+       sankar_2011_trt_fym_10t_cgrain_fig_mill_1993 2888.161925    36.3993 -98.74% [SHORTFALL]
+       sankar_2011_trt_fym_10t_cgrain_fig_mill_1994 2675.689203    43.8811 -98.36% [SHORTFALL]
+       sankar_2011_trt_fym_10t_cgrain_fig_mill_1995 3017.894252    44.5822 -98.52% [SHORTFALL]
+       sankar_2011_trt_fym_10t_cgrain_fig_mill_1996 1738.733508    27.9034 -98.40% [SHORTFALL]
+       sankar_2011_trt_fym_10t_cgrain_fig_mill_1997 3040.893712    62.1353 -97.96% [SHORTFALL]
+       sankar_2011_trt_fym_10t_cgrain_fig_mill_1998 1996.372300    39.0850 -98.04% [SHORTFALL]
+       sankar_2011_trt_fym_10t_cgrain_fig_mill_1999 2167.939298    47.1817 -97.82% [SHORTFALL]
+       sankar_2011_trt_fym_10t_cgrain_fig_mill_2000 2723.481952    29.0639 -98.93% [SHORTFALL]
+       sankar_2011_trt_fym_10t_cgrain_fig_mill_2001 1913.599872    48.6135 -97.46% [SHORTFALL]
+       sankar_2011_trt_fym_10t_cgrain_fig_mill_2002 2298.504475    44.7269 -98.05% [SHORTFALL]
+       sankar_2011_trt_fym_10t_cgrain_fig_mill_2003 3067.352700    43.6872 -98.58% [SHORTFALL]
+       sankar_2011_trt_fym_10t_cgrain_fig_mill_2004 2385.569281    46.5608 -98.05% [SHORTFALL]
+       sankar_2011_trt_fym_10t_cgrain_fig_mill_2005 3047.748704    41.1086 -98.65% [SHORTFALL]
+       sankar_2011_trt_fym_10t_cgrain_fig_mill_2006 1149.940940    82.0573 -92.86% [SHORTFALL]
+       sankar_2011_trt_fym_10t_cgrain_fig_mill_2007 1321.411840    41.3322 -96.87% [SHORTFALL]
+       sankar_2011_trt_fym_10t_cgrain_fig_mill_2008 2602.302348    45.0665 -98.27% [SHORTFALL]
+ sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_1984 3712.458708    48.3443 -98.70% [SHORTFALL]
+ sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_1985 3094.644537    62.2910 -97.99% [SHORTFALL]
+ sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_1986 3202.146189    49.7518 -98.45% [SHORTFALL]
+ sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_1987 2626.999540    56.4910 -97.85% [SHORTFALL]
+ sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_1988 2499.861859    46.2898 -98.15% [SHORTFALL]
+ sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_1989 3460.777994    51.8215 -98.50% [SHORTFALL]
+ sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_1990 2309.619812    61.7560 -97.33% [SHORTFALL]
+ sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_1991 2203.783860    54.6413 -97.52% [SHORTFALL]
+ sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_1992 2929.996597    56.5194 -98.07% [SHORTFALL]
+ sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_1993 3016.164488    52.8730 -98.25% [SHORTFALL]
+ sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_1994 3145.031933    59.4377 -98.11% [SHORTFALL]
+ sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_1995 3423.235700    64.4733 -98.12% [SHORTFALL]
+ sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_1996 1866.704038    42.4232 -97.73% [SHORTFALL]
+ sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_1997 3232.897556    88.6610 -97.26% [SHORTFALL]
+ sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_1998 3233.794470    56.2881 -98.26% [SHORTFALL]
+ sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_1999 2807.920078    63.4412 -97.74% [SHORTFALL]
+ sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_2000 3192.824681    43.1782 -98.65% [SHORTFALL]
+ sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_2001 2041.666500    64.9349 -96.82% [SHORTFALL]
+ sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_2002 2106.532663    63.8366 -96.97% [SHORTFALL]
+ sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_2003 3771.430859    62.5040 -98.34% [SHORTFALL]
+ sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_2004 3110.949168    67.5153 -97.83% [SHORTFALL]
+ sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_2005 3047.684638    56.7141 -98.14% [SHORTFALL]
+ sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_2006 2003.291357   114.1223 -94.30% [SHORTFALL]
+ sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_2007 1406.778914    60.5100 -95.70% [SHORTFALL]
+ sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_2008 3477.018559    65.5522 -98.11% [SHORTFALL]
+sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_1984 4501.839877    61.9731 -98.62% [SHORTFALL]
+sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_1985 4054.631724    86.4757 -97.87% [SHORTFALL]
+sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_1986 4098.164127    67.8077 -98.35% [SHORTFALL]
+sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_1987 2989.705500    70.9674 -97.63% [SHORTFALL]
+sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_1988 3097.271217    67.4418 -97.82% [SHORTFALL]
+sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_1989 3716.783119    72.1782 -98.06% [SHORTFALL]
+sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_1990 2522.925384    84.1708 -96.66% [SHORTFALL]
+sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_1991 2801.129152    69.5516 -97.52% [SHORTFALL]
+sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_1992 3314.004284    75.8356 -97.71% [SHORTFALL]
+sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_1993 3762.878136    67.4494 -98.21% [SHORTFALL]
+sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_1994 3571.739174    73.5223 -97.94% [SHORTFALL]
+sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_1995 3615.239544    85.0043 -97.65% [SHORTFALL]
+sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_1996 2400.016016    56.1531 -97.66% [SHORTFALL]
+sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_1997 3659.636830   116.2976 -96.82% [SHORTFALL]
+sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_1998 3575.102605    72.3606 -97.98% [SHORTFALL]
+sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_1999 2274.640133    79.6113 -96.50% [SHORTFALL]
+sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_2000 2894.152035    56.6116 -98.04% [SHORTFALL]
+sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_2001 2297.671625    78.1213 -96.60% [SHORTFALL]
+sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_2002 2341.204028    79.1393 -96.62% [SHORTFALL]
+sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_2003 3920.703117    78.3910 -98.00% [SHORTFALL]
+sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_2004 2833.578250    88.3739 -96.88% [SHORTFALL]
+sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_2005 3111.814050    66.2982 -97.87% [SHORTFALL]
+sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_2006 1811.223448   143.9102 -92.05% [SHORTFALL]
+sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_2007 2046.791728    77.4205 -96.22% [SHORTFALL]
+sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_2008 3370.317724    86.9634 -97.42% [SHORTFALL]
+    sankar_2011_trt_fym_100npk_cgrain_fig_mill_1984 2709.804000    60.4290 -97.77% [SHORTFALL]
+    sankar_2011_trt_fym_100npk_cgrain_fig_mill_1985 3393.381249    80.4844 -97.63% [SHORTFALL]
+    sankar_2011_trt_fym_100npk_cgrain_fig_mill_1986 3266.147470    61.6552 -98.11% [SHORTFALL]
+    sankar_2011_trt_fym_100npk_cgrain_fig_mill_1987 2179.022603    60.6351 -97.22% [SHORTFALL]
+    sankar_2011_trt_fym_100npk_cgrain_fig_mill_1988 2883.869547    57.6201 -98.00% [SHORTFALL]
+    sankar_2011_trt_fym_100npk_cgrain_fig_mill_1989 2564.695990    59.0820 -97.70% [SHORTFALL]
+    sankar_2011_trt_fym_100npk_cgrain_fig_mill_1990 2416.224549    65.2766 -97.30% [SHORTFALL]
+    sankar_2011_trt_fym_100npk_cgrain_fig_mill_1991 1905.079181    54.2065 -97.15% [SHORTFALL]
+    sankar_2011_trt_fym_100npk_cgrain_fig_mill_1992 1991.311137    57.7025 -97.10% [SHORTFALL]
+    sankar_2011_trt_fym_100npk_cgrain_fig_mill_1993 1821.473903    50.0955 -97.25% [SHORTFALL]
+    sankar_2011_trt_fym_100npk_cgrain_fig_mill_1994 1416.965305    58.6777 -95.86% [SHORTFALL]
+    sankar_2011_trt_fym_100npk_cgrain_fig_mill_1995 1439.163947    61.4449 -95.73% [SHORTFALL]
+    sankar_2011_trt_fym_100npk_cgrain_fig_mill_1996  970.686100    40.5184 -95.83% [SHORTFALL]
+    sankar_2011_trt_fym_100npk_cgrain_fig_mill_1997 1440.861679    82.3792 -94.28% [SHORTFALL]
+    sankar_2011_trt_fym_100npk_cgrain_fig_mill_1998  929.748343    48.8375 -94.75% [SHORTFALL]
+    sankar_2011_trt_fym_100npk_cgrain_fig_mill_1999 1463.925204    59.1246 -95.96% [SHORTFALL]
+    sankar_2011_trt_fym_100npk_cgrain_fig_mill_2000 1080.750365    41.3206 -96.18% [SHORTFALL]
+    sankar_2011_trt_fym_100npk_cgrain_fig_mill_2001 1422.955415    55.3108 -96.11% [SHORTFALL]
+    sankar_2011_trt_fym_100npk_cgrain_fig_mill_2002  698.504475    59.3609 -91.50% [SHORTFALL]
+    sankar_2011_trt_fym_100npk_cgrain_fig_mill_2003 3344.723618    55.8061 -98.33% [SHORTFALL]
+    sankar_2011_trt_fym_100npk_cgrain_fig_mill_2004 2475.997517    61.0067 -97.54% [SHORTFALL]
+    sankar_2011_trt_fym_100npk_cgrain_fig_mill_2005  977.541092    43.4832 -95.55% [SHORTFALL]
+    sankar_2011_trt_fym_100npk_cgrain_fig_mill_2006 1127.742297   100.3714 -91.10% [SHORTFALL]
+    sankar_2011_trt_fym_100npk_cgrain_fig_mill_2007 1043.272138    53.8012 -94.84% [SHORTFALL]
+    sankar_2011_trt_fym_100npk_cgrain_fig_mill_2008 1278.744319    59.5439 -95.34% [SHORTFALL]
 
 Status: FLAG - At least one row failed the delta rule.
 Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_crop`, and `target_variable` in `observations/Sankar_2011_obs.csv`.
 
 --- Treatment fit (obs vs sim) ---
 R² cutoff (minimum for PASS): 0.50
-Paired points (n): 5
-R²: 0.4606
-RMSE: 3187.73 g C / m²
+Paired points (n): 125
+R²: 0.3020
+RMSE: 2380.71 g C / m²
 Status: FLAG - R² < 0.50 (poor obs–sim agreement).
 Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_crop`, and `target_variable` in `observations/Sankar_2011_obs.csv`.
 
@@ -47,146 +167,146 @@ Successfully processed: 'sankar_2011_trt_fym_control_cgrain_fig_mill_1984'
     [DEBUG] Checking Treatment Sch: TRT_FYM_CONTROL
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_CONTROL_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1985
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_control_cgrain_fig_mill_1985'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_CONTROL
+Successfully processed: 'sankar_2011_trt_fym_control_cgrain_fig_mill_1985'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_CONTROL
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_CONTROL_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1986
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_control_cgrain_fig_mill_1986'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_CONTROL
+Successfully processed: 'sankar_2011_trt_fym_control_cgrain_fig_mill_1986'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_CONTROL
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_CONTROL_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1987
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_control_cgrain_fig_mill_1987'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_CONTROL
+Successfully processed: 'sankar_2011_trt_fym_control_cgrain_fig_mill_1987'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_CONTROL
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_CONTROL_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1988
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_control_cgrain_fig_mill_1988'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_CONTROL
+Successfully processed: 'sankar_2011_trt_fym_control_cgrain_fig_mill_1988'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_CONTROL
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_CONTROL_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1989
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_control_cgrain_fig_mill_1989'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_CONTROL
+Successfully processed: 'sankar_2011_trt_fym_control_cgrain_fig_mill_1989'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_CONTROL
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_CONTROL_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1990
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_control_cgrain_fig_mill_1990'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_CONTROL
+Successfully processed: 'sankar_2011_trt_fym_control_cgrain_fig_mill_1990'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_CONTROL
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_CONTROL_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1991
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_control_cgrain_fig_mill_1991'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_CONTROL
+Successfully processed: 'sankar_2011_trt_fym_control_cgrain_fig_mill_1991'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_CONTROL
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_CONTROL_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1992
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_control_cgrain_fig_mill_1992'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_CONTROL
+Successfully processed: 'sankar_2011_trt_fym_control_cgrain_fig_mill_1992'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_CONTROL
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_CONTROL_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1993
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_control_cgrain_fig_mill_1993'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_CONTROL
+Successfully processed: 'sankar_2011_trt_fym_control_cgrain_fig_mill_1993'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_CONTROL
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_CONTROL_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1994
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_control_cgrain_fig_mill_1994'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_CONTROL
+Successfully processed: 'sankar_2011_trt_fym_control_cgrain_fig_mill_1994'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_CONTROL
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_CONTROL_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1995
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_control_cgrain_fig_mill_1995'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_CONTROL
+Successfully processed: 'sankar_2011_trt_fym_control_cgrain_fig_mill_1995'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_CONTROL
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_CONTROL_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1996
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_control_cgrain_fig_mill_1996'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_CONTROL
+Successfully processed: 'sankar_2011_trt_fym_control_cgrain_fig_mill_1996'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_CONTROL
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_CONTROL_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1997
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_control_cgrain_fig_mill_1997'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_CONTROL
+Successfully processed: 'sankar_2011_trt_fym_control_cgrain_fig_mill_1997'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_CONTROL
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_CONTROL_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1998
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_control_cgrain_fig_mill_1998'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_CONTROL
+Successfully processed: 'sankar_2011_trt_fym_control_cgrain_fig_mill_1998'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_CONTROL
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_CONTROL_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1999
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_control_cgrain_fig_mill_1999'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_CONTROL
+Successfully processed: 'sankar_2011_trt_fym_control_cgrain_fig_mill_1999'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_CONTROL
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_CONTROL_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2000
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_control_cgrain_fig_mill_2000'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_CONTROL
+Successfully processed: 'sankar_2011_trt_fym_control_cgrain_fig_mill_2000'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_CONTROL
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_CONTROL_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2001
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_control_cgrain_fig_mill_2001'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_CONTROL
+Successfully processed: 'sankar_2011_trt_fym_control_cgrain_fig_mill_2001'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_CONTROL
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_CONTROL_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2002
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_control_cgrain_fig_mill_2002'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_CONTROL
+Successfully processed: 'sankar_2011_trt_fym_control_cgrain_fig_mill_2002'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_CONTROL
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_CONTROL_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2003
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_control_cgrain_fig_mill_2003'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_CONTROL
+Successfully processed: 'sankar_2011_trt_fym_control_cgrain_fig_mill_2003'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_CONTROL
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_CONTROL_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2004
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_control_cgrain_fig_mill_2004'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_CONTROL
+Successfully processed: 'sankar_2011_trt_fym_control_cgrain_fig_mill_2004'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_CONTROL
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_CONTROL_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2005
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_control_cgrain_fig_mill_2005'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_CONTROL
+Successfully processed: 'sankar_2011_trt_fym_control_cgrain_fig_mill_2005'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_CONTROL
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_CONTROL_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2006
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_control_cgrain_fig_mill_2006'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_CONTROL
+Successfully processed: 'sankar_2011_trt_fym_control_cgrain_fig_mill_2006'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_CONTROL
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_CONTROL_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2007
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_control_cgrain_fig_mill_2007'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_CONTROL
+Successfully processed: 'sankar_2011_trt_fym_control_cgrain_fig_mill_2007'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_CONTROL
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_CONTROL_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2008
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_control_cgrain_fig_mill_2008'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_CONTROL
+Successfully processed: 'sankar_2011_trt_fym_control_cgrain_fig_mill_2008'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_output
@@ -197,146 +317,146 @@ Successfully processed: 'sankar_2011_trt_fym_10t_cgrain_fig_mill_1984'
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1985
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_cgrain_fig_mill_1985'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T
+Successfully processed: 'sankar_2011_trt_fym_10t_cgrain_fig_mill_1985'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1986
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_cgrain_fig_mill_1986'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T
+Successfully processed: 'sankar_2011_trt_fym_10t_cgrain_fig_mill_1986'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1987
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_cgrain_fig_mill_1987'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T
+Successfully processed: 'sankar_2011_trt_fym_10t_cgrain_fig_mill_1987'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1988
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_cgrain_fig_mill_1988'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T
+Successfully processed: 'sankar_2011_trt_fym_10t_cgrain_fig_mill_1988'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1989
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_cgrain_fig_mill_1989'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T
+Successfully processed: 'sankar_2011_trt_fym_10t_cgrain_fig_mill_1989'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1990
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_cgrain_fig_mill_1990'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T
+Successfully processed: 'sankar_2011_trt_fym_10t_cgrain_fig_mill_1990'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1991
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_cgrain_fig_mill_1991'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T
+Successfully processed: 'sankar_2011_trt_fym_10t_cgrain_fig_mill_1991'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1992
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_cgrain_fig_mill_1992'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T
+Successfully processed: 'sankar_2011_trt_fym_10t_cgrain_fig_mill_1992'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1993
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_cgrain_fig_mill_1993'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T
+Successfully processed: 'sankar_2011_trt_fym_10t_cgrain_fig_mill_1993'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1994
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_cgrain_fig_mill_1994'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T
+Successfully processed: 'sankar_2011_trt_fym_10t_cgrain_fig_mill_1994'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1995
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_cgrain_fig_mill_1995'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T
+Successfully processed: 'sankar_2011_trt_fym_10t_cgrain_fig_mill_1995'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1996
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_cgrain_fig_mill_1996'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T
+Successfully processed: 'sankar_2011_trt_fym_10t_cgrain_fig_mill_1996'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1997
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_cgrain_fig_mill_1997'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T
+Successfully processed: 'sankar_2011_trt_fym_10t_cgrain_fig_mill_1997'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1998
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_cgrain_fig_mill_1998'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T
+Successfully processed: 'sankar_2011_trt_fym_10t_cgrain_fig_mill_1998'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1999
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_cgrain_fig_mill_1999'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T
+Successfully processed: 'sankar_2011_trt_fym_10t_cgrain_fig_mill_1999'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2000
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_cgrain_fig_mill_2000'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T
+Successfully processed: 'sankar_2011_trt_fym_10t_cgrain_fig_mill_2000'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2001
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_cgrain_fig_mill_2001'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T
+Successfully processed: 'sankar_2011_trt_fym_10t_cgrain_fig_mill_2001'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2002
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_cgrain_fig_mill_2002'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T
+Successfully processed: 'sankar_2011_trt_fym_10t_cgrain_fig_mill_2002'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2003
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_cgrain_fig_mill_2003'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T
+Successfully processed: 'sankar_2011_trt_fym_10t_cgrain_fig_mill_2003'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2004
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_cgrain_fig_mill_2004'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T
+Successfully processed: 'sankar_2011_trt_fym_10t_cgrain_fig_mill_2004'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2005
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_cgrain_fig_mill_2005'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T
+Successfully processed: 'sankar_2011_trt_fym_10t_cgrain_fig_mill_2005'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2006
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_cgrain_fig_mill_2006'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T
+Successfully processed: 'sankar_2011_trt_fym_10t_cgrain_fig_mill_2006'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2007
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_cgrain_fig_mill_2007'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T
+Successfully processed: 'sankar_2011_trt_fym_10t_cgrain_fig_mill_2007'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2008
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_cgrain_fig_mill_2008'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T
+Successfully processed: 'sankar_2011_trt_fym_10t_cgrain_fig_mill_2008'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T_50NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_50NPK_output
@@ -347,146 +467,146 @@ Successfully processed: 'sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_1984'
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T_50NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_50NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1985
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_1985'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T_50NPK
+Successfully processed: 'sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_1985'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T_50NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_50NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1986
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_1986'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T_50NPK
+Successfully processed: 'sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_1986'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T_50NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_50NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1987
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_1987'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T_50NPK
+Successfully processed: 'sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_1987'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T_50NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_50NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1988
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_1988'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T_50NPK
+Successfully processed: 'sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_1988'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T_50NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_50NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1989
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_1989'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T_50NPK
+Successfully processed: 'sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_1989'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T_50NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_50NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1990
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_1990'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T_50NPK
+Successfully processed: 'sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_1990'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T_50NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_50NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1991
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_1991'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T_50NPK
+Successfully processed: 'sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_1991'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T_50NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_50NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1992
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_1992'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T_50NPK
+Successfully processed: 'sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_1992'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T_50NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_50NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1993
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_1993'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T_50NPK
+Successfully processed: 'sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_1993'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T_50NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_50NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1994
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_1994'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T_50NPK
+Successfully processed: 'sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_1994'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T_50NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_50NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1995
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_1995'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T_50NPK
+Successfully processed: 'sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_1995'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T_50NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_50NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1996
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_1996'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T_50NPK
+Successfully processed: 'sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_1996'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T_50NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_50NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1997
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_1997'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T_50NPK
+Successfully processed: 'sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_1997'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T_50NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_50NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1998
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_1998'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T_50NPK
+Successfully processed: 'sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_1998'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T_50NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_50NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1999
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_1999'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T_50NPK
+Successfully processed: 'sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_1999'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T_50NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_50NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2000
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_2000'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T_50NPK
+Successfully processed: 'sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_2000'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T_50NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_50NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2001
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_2001'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T_50NPK
+Successfully processed: 'sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_2001'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T_50NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_50NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2002
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_2002'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T_50NPK
+Successfully processed: 'sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_2002'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T_50NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_50NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2003
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_2003'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T_50NPK
+Successfully processed: 'sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_2003'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T_50NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_50NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2004
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_2004'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T_50NPK
+Successfully processed: 'sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_2004'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T_50NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_50NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2005
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_2005'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T_50NPK
+Successfully processed: 'sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_2005'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T_50NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_50NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2006
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_2006'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T_50NPK
+Successfully processed: 'sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_2006'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T_50NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_50NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2007
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_2007'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T_50NPK
+Successfully processed: 'sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_2007'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T_50NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_50NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2008
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_2008'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T_50NPK
+Successfully processed: 'sankar_2011_trt_fym_10t_50npk_cgrain_fig_mill_2008'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T_100NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_100NPK_output
@@ -497,146 +617,146 @@ Successfully processed: 'sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_1984'
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T_100NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_100NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1985
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_1985'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T_100NPK
+Successfully processed: 'sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_1985'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T_100NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_100NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1986
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_1986'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T_100NPK
+Successfully processed: 'sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_1986'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T_100NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_100NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1987
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_1987'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T_100NPK
+Successfully processed: 'sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_1987'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T_100NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_100NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1988
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_1988'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T_100NPK
+Successfully processed: 'sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_1988'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T_100NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_100NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1989
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_1989'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T_100NPK
+Successfully processed: 'sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_1989'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T_100NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_100NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1990
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_1990'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T_100NPK
+Successfully processed: 'sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_1990'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T_100NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_100NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1991
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_1991'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T_100NPK
+Successfully processed: 'sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_1991'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T_100NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_100NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1992
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_1992'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T_100NPK
+Successfully processed: 'sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_1992'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T_100NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_100NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1993
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_1993'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T_100NPK
+Successfully processed: 'sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_1993'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T_100NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_100NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1994
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_1994'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T_100NPK
+Successfully processed: 'sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_1994'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T_100NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_100NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1995
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_1995'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T_100NPK
+Successfully processed: 'sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_1995'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T_100NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_100NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1996
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_1996'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T_100NPK
+Successfully processed: 'sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_1996'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T_100NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_100NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1997
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_1997'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T_100NPK
+Successfully processed: 'sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_1997'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T_100NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_100NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1998
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_1998'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T_100NPK
+Successfully processed: 'sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_1998'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T_100NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_100NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1999
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_1999'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T_100NPK
+Successfully processed: 'sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_1999'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T_100NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_100NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2000
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_2000'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T_100NPK
+Successfully processed: 'sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_2000'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T_100NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_100NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2001
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_2001'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T_100NPK
+Successfully processed: 'sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_2001'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T_100NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_100NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2002
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_2002'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T_100NPK
+Successfully processed: 'sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_2002'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T_100NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_100NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2003
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_2003'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T_100NPK
+Successfully processed: 'sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_2003'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T_100NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_100NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2004
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_2004'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T_100NPK
+Successfully processed: 'sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_2004'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T_100NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_100NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2005
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_2005'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T_100NPK
+Successfully processed: 'sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_2005'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T_100NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_100NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2006
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_2006'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T_100NPK
+Successfully processed: 'sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_2006'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T_100NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_100NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2007
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_2007'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T_100NPK
+Successfully processed: 'sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_2007'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_10T_100NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_10T_100NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2008
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_2008'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_10T_100NPK
+Successfully processed: 'sankar_2011_trt_fym_10t_100npk_cgrain_fig_mill_2008'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_100NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_100NPK_output
@@ -647,146 +767,146 @@ Successfully processed: 'sankar_2011_trt_fym_100npk_cgrain_fig_mill_1984'
     [DEBUG] Checking Treatment Sch: TRT_FYM_100NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_100NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1985
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_100npk_cgrain_fig_mill_1985'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_100NPK
+Successfully processed: 'sankar_2011_trt_fym_100npk_cgrain_fig_mill_1985'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_100NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_100NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1986
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_100npk_cgrain_fig_mill_1986'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_100NPK
+Successfully processed: 'sankar_2011_trt_fym_100npk_cgrain_fig_mill_1986'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_100NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_100NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1987
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_100npk_cgrain_fig_mill_1987'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_100NPK
+Successfully processed: 'sankar_2011_trt_fym_100npk_cgrain_fig_mill_1987'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_100NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_100NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1988
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_100npk_cgrain_fig_mill_1988'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_100NPK
+Successfully processed: 'sankar_2011_trt_fym_100npk_cgrain_fig_mill_1988'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_100NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_100NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1989
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_100npk_cgrain_fig_mill_1989'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_100NPK
+Successfully processed: 'sankar_2011_trt_fym_100npk_cgrain_fig_mill_1989'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_100NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_100NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1990
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_100npk_cgrain_fig_mill_1990'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_100NPK
+Successfully processed: 'sankar_2011_trt_fym_100npk_cgrain_fig_mill_1990'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_100NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_100NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1991
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_100npk_cgrain_fig_mill_1991'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_100NPK
+Successfully processed: 'sankar_2011_trt_fym_100npk_cgrain_fig_mill_1991'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_100NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_100NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1992
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_100npk_cgrain_fig_mill_1992'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_100NPK
+Successfully processed: 'sankar_2011_trt_fym_100npk_cgrain_fig_mill_1992'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_100NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_100NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1993
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_100npk_cgrain_fig_mill_1993'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_100NPK
+Successfully processed: 'sankar_2011_trt_fym_100npk_cgrain_fig_mill_1993'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_100NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_100NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1994
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_100npk_cgrain_fig_mill_1994'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_100NPK
+Successfully processed: 'sankar_2011_trt_fym_100npk_cgrain_fig_mill_1994'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_100NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_100NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1995
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_100npk_cgrain_fig_mill_1995'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_100NPK
+Successfully processed: 'sankar_2011_trt_fym_100npk_cgrain_fig_mill_1995'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_100NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_100NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1996
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_100npk_cgrain_fig_mill_1996'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_100NPK
+Successfully processed: 'sankar_2011_trt_fym_100npk_cgrain_fig_mill_1996'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_100NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_100NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1997
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_100npk_cgrain_fig_mill_1997'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_100NPK
+Successfully processed: 'sankar_2011_trt_fym_100npk_cgrain_fig_mill_1997'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_100NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_100NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1998
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_100npk_cgrain_fig_mill_1998'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_100NPK
+Successfully processed: 'sankar_2011_trt_fym_100npk_cgrain_fig_mill_1998'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_100NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_100NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 1999
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_100npk_cgrain_fig_mill_1999'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_100NPK
+Successfully processed: 'sankar_2011_trt_fym_100npk_cgrain_fig_mill_1999'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_100NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_100NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2000
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_100npk_cgrain_fig_mill_2000'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_100NPK
+Successfully processed: 'sankar_2011_trt_fym_100npk_cgrain_fig_mill_2000'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_100NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_100NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2001
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_100npk_cgrain_fig_mill_2001'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_100NPK
+Successfully processed: 'sankar_2011_trt_fym_100npk_cgrain_fig_mill_2001'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_100NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_100NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2002
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_100npk_cgrain_fig_mill_2002'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_100NPK
+Successfully processed: 'sankar_2011_trt_fym_100npk_cgrain_fig_mill_2002'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_100NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_100NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2003
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_100npk_cgrain_fig_mill_2003'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_100NPK
+Successfully processed: 'sankar_2011_trt_fym_100npk_cgrain_fig_mill_2003'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_100NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_100NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2004
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_100npk_cgrain_fig_mill_2004'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_100NPK
+Successfully processed: 'sankar_2011_trt_fym_100npk_cgrain_fig_mill_2004'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_100NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_100NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2005
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_100npk_cgrain_fig_mill_2005'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_100NPK
+Successfully processed: 'sankar_2011_trt_fym_100npk_cgrain_fig_mill_2005'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_100NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_100NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2006
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_100npk_cgrain_fig_mill_2006'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_100NPK
+Successfully processed: 'sankar_2011_trt_fym_100npk_cgrain_fig_mill_2006'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_100NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_100NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2007
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_100npk_cgrain_fig_mill_2007'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_100NPK
+Successfully processed: 'sankar_2011_trt_fym_100npk_cgrain_fig_mill_2007'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM_100NPK
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_FYM_100NPK_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2008
--! WARNING: Calculation failed for 'sankar_2011_trt_fym_100npk_cgrain_fig_mill_2008'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM_100NPK
+Successfully processed: 'sankar_2011_trt_fym_100npk_cgrain_fig_mill_2008'
     [WARN] Non-numeric target_crop_num 'FIG_MILL' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_MR_CONTROL
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sankar_2011/Sankar_2011_out/Sankar_2011_TRT_MR_CONTROL_output

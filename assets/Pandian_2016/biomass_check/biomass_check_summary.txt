@@ -13,8 +13,8 @@ Rows with invalid/missing observed (cannot compute %): 0
 
                           Observation  Observed  Simulated          Difference
       pandian_2016_c_cgrain_gnut_2013     51.24    13.2259 -74.19% [SHORTFALL]
-    pandian_2016_ccp_cgrain_gnut_2013     63.96    13.0648 -79.57% [SHORTFALL]
-   pandian_2016_efym_cgrain_gnut_2013     57.00    13.0668 -77.08% [SHORTFALL]
+    pandian_2016_ccp_cgrain_gnut_2013     63.96    13.0691 -79.57% [SHORTFALL]
+   pandian_2016_efym_cgrain_gnut_2013     57.00    13.0733 -77.06% [SHORTFALL]
 pandian_2016_msb_2.5_cgrain_gnut_2013     61.12    13.2259 -78.36% [SHORTFALL]
   pandian_2016_msb_5_cgrain_gnut_2013     65.76    13.2259 -79.89% [SHORTFALL]
 pandian_2016_csb_2.5_cgrain_gnut_2013     61.44    13.2259 -78.47% [SHORTFALL]
@@ -28,7 +28,7 @@ Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_cro
 --- Treatment fit (obs vs sim) ---
 R² cutoff (minimum for PASS): 0.50
 Paired points (n): 9
-R²: 0.0013
+R²: 0.0011
 RMSE: 47.78 g C / m²
 Status: FLAG - R² < 0.50 (poor obs–sim agreement).
 Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_crop`, and `target_variable` in `observations/Pandian_2016_obs.csv`.

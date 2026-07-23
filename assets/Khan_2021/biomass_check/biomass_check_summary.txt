@@ -12,24 +12,24 @@ Rows with missing simulated: 0
 Rows with invalid/missing observed (cannot compute %): 0
 
                     Observation  Observed  Simulated          Difference
-khan_2021_ztsas_cgrain_cot_2012     64.64  89.208900             +38.01%
-khan_2021_ztsas_cgrain_cot_2013     89.60  97.896975              +9.26%
-khan_2021_ztsas_cgrain_cot_2014     72.04 102.674725             +42.52%
-khan_2021_ztsas_cgrain_cot_2015    101.88 107.550825              +5.57%
-khan_2021_ztsas_cgrain_cot_2016    123.40  98.997700 -19.77% [SHORTFALL]
- khan_2021_mtsi_cgrain_cot_2012     68.68  89.530250             +30.36%
- khan_2021_mtsi_cgrain_cot_2013     92.12  98.351625              +6.76%
- khan_2021_mtsi_cgrain_cot_2014     76.76 103.766800             +35.18%
- khan_2021_mtsi_cgrain_cot_2015     95.28 107.118575             +12.43%
- khan_2021_mtsi_cgrain_cot_2016    103.16  98.552625  -4.47% [SHORTFALL]
-  khan_2021_ztsas_f1_cgrain_cot     73.60  97.728640             +32.78%
-  khan_2021_ztsas_f2_cgrain_cot     91.60  99.575940              +8.71%
-  khan_2021_ztsas_f3_cgrain_cot    104.28  99.851600  -4.25% [SHORTFALL]
-  khan_2021_ztsas_f4_cgrain_cot     93.20  99.907120              +7.20%
-   khan_2021_mtsi_f1_cgrain_cot     69.72  97.461740             +39.79%
-   khan_2021_mtsi_f2_cgrain_cot     85.72 100.098140             +16.77%
-   khan_2021_mtsi_f3_cgrain_cot    103.72 100.146080  -3.45% [SHORTFALL]
-   khan_2021_mtsi_f4_cgrain_cot     89.64 100.149940             +11.72%
+khan_2021_ztsas_cgrain_cot_2012     64.64  88.346500             +36.67%
+khan_2021_ztsas_cgrain_cot_2013     89.60  98.358475              +9.78%
+khan_2021_ztsas_cgrain_cot_2014     72.04 102.458375             +42.22%
+khan_2021_ztsas_cgrain_cot_2015    101.88 107.535875              +5.55%
+khan_2021_ztsas_cgrain_cot_2016    123.40  98.923125 -19.84% [SHORTFALL]
+ khan_2021_mtsi_cgrain_cot_2012     68.68  88.344500             +28.63%
+ khan_2021_mtsi_cgrain_cot_2013     92.12  98.685225              +7.13%
+ khan_2021_mtsi_cgrain_cot_2014     76.76 103.735825             +35.14%
+ khan_2021_mtsi_cgrain_cot_2015     95.28 107.246825             +12.56%
+ khan_2021_mtsi_cgrain_cot_2016    103.16  98.661950  -4.36% [SHORTFALL]
+  khan_2021_ztsas_f1_cgrain_cot     73.60  98.004480             +33.16%
+  khan_2021_ztsas_f2_cgrain_cot     91.60  99.327360              +8.44%
+  khan_2021_ztsas_f3_cgrain_cot    104.28  99.550700  -4.54% [SHORTFALL]
+  khan_2021_ztsas_f4_cgrain_cot     93.20  99.615340              +6.88%
+   khan_2021_mtsi_f1_cgrain_cot     69.72  97.775920             +40.24%
+   khan_2021_mtsi_f2_cgrain_cot     85.72  99.834140             +16.47%
+   khan_2021_mtsi_f3_cgrain_cot    103.72  99.861860  -3.72% [SHORTFALL]
+   khan_2021_mtsi_f4_cgrain_cot     89.64  99.867540             +11.41%
 
 Status: FLAG - At least one row failed the delta rule.
 Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_crop`, and `target_variable` in `observations/Khan_2021_obs.csv`.
@@ -37,8 +37,8 @@ Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_cro
 --- Treatment fit (obs vs sim) ---
 R² cutoff (minimum for PASS): 0.50
 Paired points (n): 18
-R²: 0.1940
-RMSE: 17.34 g C / m²
+R²: 0.1957
+RMSE: 17.23 g C / m²
 Status: FLAG - R² < 0.50 (poor obs–sim agreement).
 Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_crop`, and `target_variable` in `observations/Khan_2021_obs.csv`.
 

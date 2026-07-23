@@ -12,10 +12,10 @@ Rows with missing simulated: 0
 Rows with invalid/missing observed (cannot compute %): 0
 
                Observation  Observed  Simulated          Difference
-banerjee_2018_t1_cgrain_sc   770.985 230.843500 -70.06% [SHORTFALL]
-banerjee_2018_t2_cgrain_sc   888.165 401.601333 -54.78% [SHORTFALL]
-banerjee_2018_t3_cgrain_sc   974.025 383.298900 -60.65% [SHORTFALL]
-banerjee_2018_t4_cgrain_sc  1069.470 358.304367 -66.50% [SHORTFALL]
+banerjee_2018_t1_cgrain_sc   770.985 216.234533 -71.95% [SHORTFALL]
+banerjee_2018_t2_cgrain_sc   888.165 359.506667 -59.52% [SHORTFALL]
+banerjee_2018_t3_cgrain_sc   974.025 348.836367 -64.19% [SHORTFALL]
+banerjee_2018_t4_cgrain_sc  1069.470 335.278200 -68.65% [SHORTFALL]
 
 Status: FLAG - At least one row failed the delta rule.
 Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_crop`, and `target_variable` in `observations/Banerjee_2018_obs.csv`.
@@ -23,10 +23,9 @@ Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_cro
 --- Treatment fit (obs vs sim) ---
 R² cutoff (minimum for PASS): 0.50
 Paired points (n): 4
-R²: 0.4311
-RMSE: 588.05 g C / m²
-Status: FLAG - R² < 0.50 (poor obs–sim agreement).
-Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_crop`, and `target_variable` in `observations/Banerjee_2018_obs.csv`.
+R²: 0.5132
+RMSE: 615.86 g C / m²
+Status: PASS - R² >= 0.50 with n >= 2.
 
 
 --- Biomass Extraction Script ---

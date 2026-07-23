@@ -1,86 +1,86 @@
 SOMSC Check Summary for Site: Behera_2021
 
-RESULT: OK for Calibration - Base SOMSC meets or exceeds SoilGrids observation.
+RESULT: Model NEEDS INVESTIGATION - Base SOMSC is below SoilGrids observation (-83.74%).
 
 --- Spinup Analysis ---
-Initial SOMSC (Year 0): 1,877.10 g C / m²
-Change during Equilibrium Phase: +368.12 g C / m²
-Change during Base Phase: +982.07 g C / m²
-Final SOMSC at end of Base Phase: 3,278.64 g C / m²
+Initial SOMSC (Year 0): 1,866.17 g C / m²
+Change during Equilibrium Phase: +420.05 g C / m²
+Change during Base Phase: -1,834.18 g C / m²
+Final SOMSC at end of Base Phase: 504.39 g C / m²
 
 --- SoilGrids Comparison ---
 SoilGrids Observed Value: 3,102.76 g C / m²
-Model is 5.67% higher than observation.
-(Difference: +175.88 g C / m²)
+Model is 83.74% lower than observation.
+(Difference: -2,598.37 g C / m²)
 
 Rule: FAIL if model < observation; PASS if model >= observation. Any positive gap passes (no upper limit).
 
 --- Treatment SOMSC Change Summary ---
 Source: soilc.out (som1c(2) + som2c(2) + som3c)
 Treatments assessed (n): 20
-Experiments with SOMSC increase: 5, SOMSC decrease: 15
+Experiments with SOMSC increase: 16, SOMSC decrease: 4
 
 SOMSC Increase (g C / m²):
-  + CT_R_CW (+43.93)
-  + CT_R_MW (+80.76)
-  + ZT_R_CW (+179.33)
-  + ZT_R_MW (+201.55)
-  + ZT_R_PW (+10.16)
+  + CT_MW (+4.20)
+  + CT_R_CW (+502.52)
+  + CT_R_GW (+277.27)
+  + CT_R_MW (+543.25)
+  + CT_R_PW (+296.54)
+  + CT_R_SW (+266.02)
+  + ZT_CW (+52.80)
+  + ZT_GW (+0.55)
+  + ZT_MW (+85.20)
+  + ZT_PW (+9.70)
+  + ZT_R_CW (+321.28)
+  + ZT_R_GW (+158.56)
+  + ZT_R_MW (+348.68)
+  + ZT_R_PW (+170.68)
+  + ZT_R_SW (+155.42)
+  + ZT_SW (+4.79)
 
 SOMSC Decrease (g C / m²):
-  - CT_CW (-482.93)
-  - CT_GW (-544.69)
-  - CT_MW (-460.65)
-  - CT_PW (-527.34)
-  - CT_R_GW (-205.62)
-  - CT_R_PW (-177.28)
-  - CT_R_SW (-211.96)
-  - CT_SW (-536.55)
-  - ZT_CW (-89.41)
-  - ZT_GW (-175.26)
-  - ZT_MW (-61.93)
-  - ZT_PW (-150.86)
-  - ZT_R_GW (-17.72)
-  - ZT_R_SW (-11.31)
-  - ZT_SW (-162.12)
+  - CT_CW (-22.22)
+  - CT_GW (-61.65)
+  - CT_PW (-53.26)
+  - CT_SW (-58.32)
 
 --- Experimental Analysis ---
-'behera_2021_ct_cw_somsc' Change: -482.93 g C / m² (End value: 2,619.91)
-'behera_2021_ct_gw_somsc' Change: -544.69 g C / m² (End value: 2,558.15)
-'behera_2021_ct_mw_somsc' Change: -460.65 g C / m² (End value: 2,642.20)
-'behera_2021_ct_pw_somsc' Change: -527.34 g C / m² (End value: 2,575.50)
-'behera_2021_ct_r_cw_somsc' Change: +43.93 g C / m² (End value: 3,146.77)
-'behera_2021_ct_r_gw_somsc' Change: -205.62 g C / m² (End value: 2,897.22)
-'behera_2021_ct_r_mw_somsc' Change: +80.76 g C / m² (End value: 3,183.61)
-'behera_2021_ct_r_pw_somsc' Change: -177.28 g C / m² (End value: 2,925.56)
-'behera_2021_ct_r_sw_somsc' Change: -211.96 g C / m² (End value: 2,890.89)
-'behera_2021_ct_sw_somsc' Change: -536.55 g C / m² (End value: 2,566.29)
-'behera_2021_zt_cw_somsc' Change: -89.41 g C / m² (End value: 3,013.44)
-'behera_2021_zt_gw_somsc' Change: -175.26 g C / m² (End value: 2,927.58)
-'behera_2021_zt_mw_somsc' Change: -61.93 g C / m² (End value: 3,040.91)
-'behera_2021_zt_pw_somsc' Change: -150.86 g C / m² (End value: 2,951.98)
-'behera_2021_zt_r_cw_somsc' Change: +179.33 g C / m² (End value: 3,282.17)
-'behera_2021_zt_r_gw_somsc' Change: -17.72 g C / m² (End value: 3,085.13)
-'behera_2021_zt_r_mw_somsc' Change: +201.55 g C / m² (End value: 3,304.40)
-'behera_2021_zt_r_pw_somsc' Change: +10.16 g C / m² (End value: 3,113.01)
-'behera_2021_zt_r_sw_somsc' Change: -11.31 g C / m² (End value: 3,091.53)
-'behera_2021_zt_sw_somsc' Change: -162.12 g C / m² (End value: 2,940.72)
+'behera_2021_ct_cw_somsc' Change: -22.22 g C / m² (End value: 3,080.65)
+'behera_2021_ct_gw_somsc' Change: -61.65 g C / m² (End value: 3,041.22)
+'behera_2021_ct_mw_somsc' Change: +4.20 g C / m² (End value: 3,107.07)
+'behera_2021_ct_pw_somsc' Change: -53.26 g C / m² (End value: 3,049.60)
+'behera_2021_ct_r_cw_somsc' Change: +502.52 g C / m² (End value: 3,605.39)
+'behera_2021_ct_r_gw_somsc' Change: +277.27 g C / m² (End value: 3,380.14)
+'behera_2021_ct_r_mw_somsc' Change: +543.25 g C / m² (End value: 3,646.11)
+'behera_2021_ct_r_pw_somsc' Change: +296.54 g C / m² (End value: 3,399.41)
+'behera_2021_ct_r_sw_somsc' Change: +266.02 g C / m² (End value: 3,368.89)
+'behera_2021_ct_sw_somsc' Change: -58.32 g C / m² (End value: 3,044.55)
+'behera_2021_zt_cw_somsc' Change: +52.80 g C / m² (End value: 3,155.66)
+'behera_2021_zt_gw_somsc' Change: +0.55 g C / m² (End value: 3,103.42)
+'behera_2021_zt_mw_somsc' Change: +85.20 g C / m² (End value: 3,188.07)
+'behera_2021_zt_pw_somsc' Change: +9.70 g C / m² (End value: 3,112.56)
+'behera_2021_zt_r_cw_somsc' Change: +321.28 g C / m² (End value: 3,424.15)
+'behera_2021_zt_r_gw_somsc' Change: +158.56 g C / m² (End value: 3,261.43)
+'behera_2021_zt_r_mw_somsc' Change: +348.68 g C / m² (End value: 3,451.55)
+'behera_2021_zt_r_pw_somsc' Change: +170.68 g C / m² (End value: 3,273.55)
+'behera_2021_zt_r_sw_somsc' Change: +155.42 g C / m² (End value: 3,258.29)
+'behera_2021_zt_sw_somsc' Change: +4.79 g C / m² (End value: 3,107.66)
 
-Average SOMSC at end of all experimental phases: 2,937.85 g C / m²
+Average SOMSC at end of all experimental phases: 3,252.97 g C / m²
 
 --- Calibration Script Test ---
 Status: Successful Run
 
 --- Output ---
--> Checking cw (Years: 2014, Day: 110)... FAILED: No matching data found.
- -> Checking pw (Years: 2014, Day: 110)... FAILED: No matching data found.
- -> Checking gw (Years: 2014, Day: 110)... FAILED: No matching data found.
- -> Checking mw (Years: 2014, Day: 110)... FAILED: No matching data found.
- -> Checking sw (Years: 2014, Day: 110)... FAILED: No matching data found.
- -> Checking ct (Years: 2014, Day: 110)... FAILED: No matching data found.
- -> Checking ct_r (Years: 2014, Day: 110)... FAILED: No matching data found.
- -> Checking zt (Years: 2014, Day: 110)... FAILED: No matching data found.
- -> Checking zt_r (Years: 2014, Day: 110)... FAILED: No matching data found.
+-> Checking cw (Years: 2014, Days: 110)... FAILED: No matching data found.
+ -> Checking pw (Years: 2014, Days: 110)... FAILED: No matching data found.
+ -> Checking gw (Years: 2014, Days: 110)... FAILED: No matching data found.
+ -> Checking mw (Years: 2014, Days: 110)... FAILED: No matching data found.
+ -> Checking sw (Years: 2014, Days: 110)... FAILED: No matching data found.
+ -> Checking ct (Years: 2014, Days: 110)... FAILED: No matching data found.
+ -> Checking ct_r (Years: 2014, Days: 110)... FAILED: No matching data found.
+ -> Checking zt (Years: 2014, Days: 110)... FAILED: No matching data found.
+ -> Checking zt_r (Years: 2014, Days: 110)... FAILED: No matching data found.
 
 Standard PEST++ output file written to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Behera_2021/output_somsc.txt'
 

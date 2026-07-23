@@ -54,17 +54,17 @@ Average SOMSC at end of all experimental phases: 3,760.67 g C / m²
 Status: Successful Run
 
 --- Output ---
--> Checking trt_pn_nr (Years: 2012, Day: 300)... SUCCESS: 3736.16
- -> Checking trt_pn_gm_se (Years: 2012, Day: 300)... SUCCESS: 3729.64
- -> Checking trt_pn_gm_gg (Years: 2012, Day: 300)... SUCCESS: 3729.89
- -> Checking trt_pw_ct_nr (Years: 2013, Day: 70)... SUCCESS: 3751.93
- -> Checking trt_pw_ct_gm_se (Years: 2013, Day: 70)... SUCCESS: 3745.28
- -> Checking trt_pw_ct_gm_gg (Years: 2013, Day: 70)... SUCCESS: 3745.28
- -> Checking trt_pw_ct_wsi (Years: 2013, Day: 70)... SUCCESS: 3806.41
- -> Checking trt_pw_zt_nr (Years: 2013, Day: 70)... SUCCESS: 3757.93
- -> Checking trt_pw_zt_gm_se (Years: 2013, Day: 70)... SUCCESS: 3750.22
- -> Checking trt_pw_zt_gm_gg (Years: 2013, Day: 70)... SUCCESS: 3750.22
- -> Checking trt_pw_zt_wsi (Years: 2013, Day: 70)... SUCCESS: 3810.22
+-> Checking trt_pn_nr (Years: 2012, Days: 300)... SUCCESS: 3736.16
+ -> Checking trt_pn_gm_se (Years: 2012, Days: 300)... SUCCESS: 3729.64
+ -> Checking trt_pn_gm_gg (Years: 2012, Days: 300)... SUCCESS: 3729.89
+ -> Checking trt_pw_ct_nr (Years: 2013, Days: 70)... SUCCESS: 3751.93
+ -> Checking trt_pw_ct_gm_se (Years: 2013, Days: 70)... SUCCESS: 3745.28
+ -> Checking trt_pw_ct_gm_gg (Years: 2013, Days: 70)... SUCCESS: 3745.28
+ -> Checking trt_pw_ct_wsi (Years: 2013, Days: 70)... SUCCESS: 3806.41
+ -> Checking trt_pw_zt_nr (Years: 2013, Days: 70)... SUCCESS: 3757.93
+ -> Checking trt_pw_zt_gm_se (Years: 2013, Days: 70)... SUCCESS: 3750.22
+ -> Checking trt_pw_zt_gm_gg (Years: 2013, Days: 70)... SUCCESS: 3750.22
+ -> Checking trt_pw_zt_wsi (Years: 2013, Days: 70)... SUCCESS: 3810.22
 
 Standard PEST++ output file written to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Jain_2018/output_somsc.txt'
 Averaged comparison data saved to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Jain_2018/averaged_somsc_comparison.csv'

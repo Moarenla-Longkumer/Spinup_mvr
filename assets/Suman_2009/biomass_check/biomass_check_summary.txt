@@ -12,22 +12,22 @@ Rows with missing simulated: 0
 Rows with invalid/missing observed (cannot compute %): 0
 
                           Observation  Observed  Simulated          Difference
-suman_2009_trt_control_cgrain_sc_2004    569.53     0.4237 -99.93% [SHORTFALL]
+suman_2009_trt_control_cgrain_sc_2004    569.53     0.3732 -99.93% [SHORTFALL]
     suman_2009_trt_npk_cgrain_sc_2004   1031.22     0.4237 -99.96% [SHORTFALL]
-     suman_2009_trt_vc_cgrain_sc_2004   1027.85     0.4237 -99.96% [SHORTFALL]
-    suman_2009_trt_fym_cgrain_sc_2004    933.49     0.4237 -99.95% [SHORTFALL]
-    suman_2009_trt_bgs_cgrain_sc_2004    930.12     0.4237 -99.95% [SHORTFALL]
-   suman_2009_trt_spmc_cgrain_sc_2004   1031.22     0.4237 -99.96% [SHORTFALL]
-     suman_2009_trt_vc_cgrain_sc_2006    862.72     0.1269 -99.99% [SHORTFALL]
-    suman_2009_trt_fym_cgrain_sc_2006    852.61     0.1269 -99.99% [SHORTFALL]
-    suman_2009_trt_bgs_cgrain_sc_2006    859.35     0.1269 -99.99% [SHORTFALL]
-   suman_2009_trt_spmc_cgrain_sc_2006    893.05     0.1269 -99.99% [SHORTFALL]
-suman_2009_trt_control_cgrain_sc_2007    498.76   336.1172 -32.61% [SHORTFALL]
-    suman_2009_trt_npk_cgrain_sc_2007    882.94   444.9379 -49.61% [SHORTFALL]
-     suman_2009_trt_vc_cgrain_sc_2007    835.76   357.5694 -57.22% [SHORTFALL]
-    suman_2009_trt_fym_cgrain_sc_2007    842.50   358.8618 -57.41% [SHORTFALL]
-    suman_2009_trt_bgs_cgrain_sc_2007    829.02   354.1769 -57.28% [SHORTFALL]
-   suman_2009_trt_spmc_cgrain_sc_2007    879.57   359.7599 -59.10% [SHORTFALL]
+     suman_2009_trt_vc_cgrain_sc_2004   1027.85     0.3903 -99.96% [SHORTFALL]
+    suman_2009_trt_fym_cgrain_sc_2004    933.49     0.3928 -99.96% [SHORTFALL]
+    suman_2009_trt_bgs_cgrain_sc_2004    930.12     0.3867 -99.96% [SHORTFALL]
+   suman_2009_trt_spmc_cgrain_sc_2004   1031.22     0.3935 -99.96% [SHORTFALL]
+     suman_2009_trt_vc_cgrain_sc_2006    862.72     0.0608 -99.99% [SHORTFALL]
+    suman_2009_trt_fym_cgrain_sc_2006    852.61     0.0631 -99.99% [SHORTFALL]
+    suman_2009_trt_bgs_cgrain_sc_2006    859.35     0.0573 -99.99% [SHORTFALL]
+   suman_2009_trt_spmc_cgrain_sc_2006    893.05     0.0640 -99.99% [SHORTFALL]
+suman_2009_trt_control_cgrain_sc_2007    498.76   222.5184 -55.39% [SHORTFALL]
+    suman_2009_trt_npk_cgrain_sc_2007    882.94   415.0782 -52.99% [SHORTFALL]
+     suman_2009_trt_vc_cgrain_sc_2007    835.76   253.2743 -69.70% [SHORTFALL]
+    suman_2009_trt_fym_cgrain_sc_2007    842.50   256.2927 -69.58% [SHORTFALL]
+    suman_2009_trt_bgs_cgrain_sc_2007    829.02   245.8568 -70.34% [SHORTFALL]
+   suman_2009_trt_spmc_cgrain_sc_2007    879.57   258.0775 -70.66% [SHORTFALL]
 
 Status: FLAG - At least one row failed the delta rule.
 Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_crop`, and `target_variable` in `observations/Suman_2009_obs.csv`.
@@ -35,8 +35,8 @@ Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_cro
 --- Treatment fit (obs vs sim) ---
 R² cutoff (minimum for PASS): 0.50
 Paired points (n): 16
-R²: 0.1035
-RMSE: 767.40 g C / m²
+R²: 0.0723
+RMSE: 788.63 g C / m²
 Status: FLAG - R² < 0.50 (poor obs–sim agreement).
 Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_crop`, and `target_variable` in `observations/Suman_2009_obs.csv`.
 

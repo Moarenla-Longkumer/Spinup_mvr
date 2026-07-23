@@ -12,97 +12,97 @@ Rows with missing simulated: 0
 Rows with invalid/missing observed (cannot compute %): 0
 
                         Observation  Observed  Simulated          Difference
-     hati_2015_nt_cgrain_sbean_2000     57.28  26.193300 -54.27% [SHORTFALL]
-     hati_2015_rt_cgrain_sbean_2000     59.16  26.212700 -55.69% [SHORTFALL]
-     hati_2015_mb_cgrain_sbean_2000     61.12  26.412800 -56.79% [SHORTFALL]
-     hati_2015_ct_cgrain_sbean_2000     59.52  26.353000 -55.72% [SHORTFALL]
- hati_2015_n50per_cgrain_sbean_2000     55.16  26.292950 -52.33% [SHORTFALL]
-hati_2015_n100per_cgrain_sbean_2000     58.92  26.312750 -55.34% [SHORTFALL]
-hati_2015_n150per_cgrain_sbean_2000     63.72  26.292950 -58.74% [SHORTFALL]
-     hati_2015_nt_cgrain_sbean_2001     42.48  20.982200 -50.61% [SHORTFALL]
-     hati_2015_rt_cgrain_sbean_2001     42.64  20.903500 -50.98% [SHORTFALL]
-     hati_2015_mb_cgrain_sbean_2001     42.48  21.262300 -49.95% [SHORTFALL]
-     hati_2015_ct_cgrain_sbean_2001     44.04  21.278000 -51.68% [SHORTFALL]
- hati_2015_n50per_cgrain_sbean_2001     39.04  21.097725 -45.96% [SHORTFALL]
-hati_2015_n100per_cgrain_sbean_2001     43.56  21.085100 -51.60% [SHORTFALL]
-hati_2015_n150per_cgrain_sbean_2001     46.12  21.114175 -54.22% [SHORTFALL]
-     hati_2015_nt_cgrain_sbean_2002     42.72  24.011150 -43.79% [SHORTFALL]
-     hati_2015_rt_cgrain_sbean_2002     42.84  24.434600 -42.96% [SHORTFALL]
-     hati_2015_mb_cgrain_sbean_2002     43.72  24.331633 -44.35% [SHORTFALL]
-     hati_2015_ct_cgrain_sbean_2002     45.64  24.341850 -46.67% [SHORTFALL]
- hati_2015_n50per_cgrain_sbean_2002     39.40  24.384075 -38.11% [SHORTFALL]
-hati_2015_n100per_cgrain_sbean_2002     44.68  24.390250 -45.41% [SHORTFALL]
-hati_2015_n150per_cgrain_sbean_2002     47.08  24.171975 -48.66% [SHORTFALL]
-     hati_2015_nt_cgrain_sbean_2003     57.52  32.936050 -42.74% [SHORTFALL]
-     hati_2015_rt_cgrain_sbean_2003     57.20  32.896967 -42.49% [SHORTFALL]
-     hati_2015_mb_cgrain_sbean_2003     55.24  32.868767 -40.50% [SHORTFALL]
+     hati_2015_nt_cgrain_sbean_2000     57.28  26.196200 -54.27% [SHORTFALL]
+     hati_2015_rt_cgrain_sbean_2000     59.16  26.215900 -55.69% [SHORTFALL]
+     hati_2015_mb_cgrain_sbean_2000     61.12  26.406300 -56.80% [SHORTFALL]
+     hati_2015_ct_cgrain_sbean_2000     59.52  26.355300 -55.72% [SHORTFALL]
+ hati_2015_n50per_cgrain_sbean_2000     55.16  26.293425 -52.33% [SHORTFALL]
+hati_2015_n100per_cgrain_sbean_2000     58.92  26.311100 -55.34% [SHORTFALL]
+hati_2015_n150per_cgrain_sbean_2000     63.72  26.293425 -58.74% [SHORTFALL]
+     hati_2015_nt_cgrain_sbean_2001     42.48  20.968250 -50.64% [SHORTFALL]
+     hati_2015_rt_cgrain_sbean_2001     42.64  20.899167 -50.99% [SHORTFALL]
+     hati_2015_mb_cgrain_sbean_2001     42.48  21.264767 -49.94% [SHORTFALL]
+     hati_2015_ct_cgrain_sbean_2001     44.04  21.278600 -51.68% [SHORTFALL]
+ hati_2015_n50per_cgrain_sbean_2001     39.04  21.090975 -45.98% [SHORTFALL]
+hati_2015_n100per_cgrain_sbean_2001     43.56  21.083800 -51.60% [SHORTFALL]
+hati_2015_n150per_cgrain_sbean_2001     46.12  21.113500 -54.22% [SHORTFALL]
+     hati_2015_nt_cgrain_sbean_2002     42.72  24.004600 -43.81% [SHORTFALL]
+     hati_2015_rt_cgrain_sbean_2002     42.84  24.420200 -43.00% [SHORTFALL]
+     hati_2015_mb_cgrain_sbean_2002     43.72  24.334733 -44.34% [SHORTFALL]
+     hati_2015_ct_cgrain_sbean_2002     45.64  24.343100 -46.66% [SHORTFALL]
+ hati_2015_n50per_cgrain_sbean_2002     39.40  24.377000 -38.13% [SHORTFALL]
+hati_2015_n100per_cgrain_sbean_2002     44.68  24.382400 -45.43% [SHORTFALL]
+hati_2015_n150per_cgrain_sbean_2002     47.08  24.171850 -48.66% [SHORTFALL]
+     hati_2015_nt_cgrain_sbean_2003     57.52  32.933250 -42.74% [SHORTFALL]
+     hati_2015_rt_cgrain_sbean_2003     57.20  32.895900 -42.49% [SHORTFALL]
+     hati_2015_mb_cgrain_sbean_2003     55.24  32.868700 -40.50% [SHORTFALL]
      hati_2015_ct_cgrain_sbean_2003     58.84  32.868150 -44.14% [SHORTFALL]
- hati_2015_n50per_cgrain_sbean_2003     46.04  32.882675 -28.58% [SHORTFALL]
-hati_2015_n100per_cgrain_sbean_2003     60.56  32.884550 -45.70% [SHORTFALL]
-hati_2015_n150per_cgrain_sbean_2003     64.96  32.901450 -49.35% [SHORTFALL]
-     hati_2015_nt_cgrain_sbean_2004     26.36  24.489700  -7.10% [SHORTFALL]
-     hati_2015_rt_cgrain_sbean_2004     26.52  24.191800  -8.78% [SHORTFALL]
-     hati_2015_mb_cgrain_sbean_2004     27.12  24.194533 -10.79% [SHORTFALL]
-     hati_2015_ct_cgrain_sbean_2004     24.36  24.191900  -0.69% [SHORTFALL]
- hati_2015_n50per_cgrain_sbean_2004     24.04  24.193375              +0.64%
-hati_2015_n100per_cgrain_sbean_2004     27.48  24.192400 -11.96% [SHORTFALL]
-hati_2015_n150per_cgrain_sbean_2004     29.76  24.340975 -18.21% [SHORTFALL]
-     hati_2015_nt_cgrain_sbean_2005     50.04  29.657650 -40.73% [SHORTFALL]
-     hati_2015_rt_cgrain_sbean_2005     52.24  28.961233 -44.56% [SHORTFALL]
-     hati_2015_mb_cgrain_sbean_2005     50.24  29.323367 -41.63% [SHORTFALL]
-     hati_2015_ct_cgrain_sbean_2005     55.44  29.333150 -47.09% [SHORTFALL]
- hati_2015_n50per_cgrain_sbean_2005     47.72  29.149700 -38.92% [SHORTFALL]
-hati_2015_n100per_cgrain_sbean_2005     52.04  29.133350 -44.02% [SHORTFALL]
+ hati_2015_n50per_cgrain_sbean_2003     46.04  32.881350 -28.58% [SHORTFALL]
+hati_2015_n100per_cgrain_sbean_2003     60.56  32.882750 -45.70% [SHORTFALL]
+hati_2015_n150per_cgrain_sbean_2003     64.96  32.901425 -49.35% [SHORTFALL]
+     hati_2015_nt_cgrain_sbean_2004     26.36  24.487350  -7.10% [SHORTFALL]
+     hati_2015_rt_cgrain_sbean_2004     26.52  24.190033  -8.79% [SHORTFALL]
+     hati_2015_mb_cgrain_sbean_2004     27.12  24.192567 -10.79% [SHORTFALL]
+     hati_2015_ct_cgrain_sbean_2004     24.36  24.192350  -0.69% [SHORTFALL]
+ hati_2015_n50per_cgrain_sbean_2004     24.04  24.190800              +0.63%
+hati_2015_n100per_cgrain_sbean_2004     27.48  24.190100 -11.97% [SHORTFALL]
+hati_2015_n150per_cgrain_sbean_2004     29.76  24.340950 -18.21% [SHORTFALL]
+     hati_2015_nt_cgrain_sbean_2005     50.04  29.656900 -40.73% [SHORTFALL]
+     hati_2015_rt_cgrain_sbean_2005     52.24  28.966133 -44.55% [SHORTFALL]
+     hati_2015_mb_cgrain_sbean_2005     50.24  29.324433 -41.63% [SHORTFALL]
+     hati_2015_ct_cgrain_sbean_2005     55.44  29.333550 -47.09% [SHORTFALL]
+ hati_2015_n50per_cgrain_sbean_2005     47.72  29.152975 -38.91% [SHORTFALL]
+hati_2015_n100per_cgrain_sbean_2005     52.04  29.135400 -44.01% [SHORTFALL]
 hati_2015_n150per_cgrain_sbean_2005     56.20  29.492475 -47.52% [SHORTFALL]
-     hati_2015_nt_cgrain_sbean_2006     44.12  28.166450 -36.16% [SHORTFALL]
-     hati_2015_rt_cgrain_sbean_2006     45.32  28.083800 -38.03% [SHORTFALL]
-     hati_2015_mb_cgrain_sbean_2006     47.52  28.077433 -40.91% [SHORTFALL]
-     hati_2015_ct_cgrain_sbean_2006     48.40  28.078750 -41.99% [SHORTFALL]
- hati_2015_n50per_cgrain_sbean_2006     40.12  28.082225 -30.00% [SHORTFALL]
-hati_2015_n100per_cgrain_sbean_2006     48.36  28.079850 -41.94% [SHORTFALL]
-hati_2015_n150per_cgrain_sbean_2006     50.60  28.121375 -44.42% [SHORTFALL]
-     hati_2015_nt_cgrain_sw3eg_2001     95.56 119.082550             +24.62%
-     hati_2015_rt_cgrain_sw3eg_2001     94.72 126.772567             +33.84%
-     hati_2015_mb_cgrain_sw3eg_2001     95.08 124.550267             +31.00%
-     hati_2015_ct_cgrain_sw3eg_2001     97.32 127.948700             +31.47%
- hati_2015_n50per_cgrain_sw3eg_2001     80.08 105.723975             +32.02%
-hati_2015_n100per_cgrain_sw3eg_2001    100.92 137.522050             +36.27%
-hati_2015_n150per_cgrain_sw3eg_2001    106.00 137.522750             +29.74%
-     hati_2015_nt_cgrain_sw3eg_2002    118.48 107.453500  -9.31% [SHORTFALL]
-     hati_2015_rt_cgrain_sw3eg_2002    117.44 111.028533  -5.46% [SHORTFALL]
-     hati_2015_mb_cgrain_sw3eg_2002    117.88 126.513600              +7.32%
-     hati_2015_ct_cgrain_sw3eg_2002    120.68 118.444450  -1.85% [SHORTFALL]
- hati_2015_n50per_cgrain_sw3eg_2002     99.28  76.598425 -22.85% [SHORTFALL]
-hati_2015_n100per_cgrain_sw3eg_2002    125.16 132.619150              +5.96%
-hati_2015_n150per_cgrain_sw3eg_2002    131.44 148.197575             +12.75%
-     hati_2015_nt_cgrain_sw3eg_2004    142.40  89.839500 -36.91% [SHORTFALL]
-     hati_2015_rt_cgrain_sw3eg_2004    143.16  91.411300 -36.15% [SHORTFALL]
-     hati_2015_mb_cgrain_sw3eg_2004    143.96 109.302367 -24.07% [SHORTFALL]
-     hati_2015_ct_cgrain_sw3eg_2004    139.24 100.665550 -27.70% [SHORTFALL]
- hati_2015_n50per_cgrain_sw3eg_2004    126.76  57.243575 -54.84% [SHORTFALL]
-hati_2015_n100per_cgrain_sw3eg_2004    147.00 113.225400 -22.98% [SHORTFALL]
-hati_2015_n150per_cgrain_sw3eg_2004    152.80 131.931500 -13.66% [SHORTFALL]
-     hati_2015_nt_cgrain_sw3eg_2005     89.52 104.516350             +16.75%
-     hati_2015_rt_cgrain_sw3eg_2005     85.96 107.666567             +25.25%
-     hati_2015_mb_cgrain_sw3eg_2005     89.80 123.880500             +37.95%
-     hati_2015_ct_cgrain_sw3eg_2005     92.44 113.012400             +22.25%
- hati_2015_n50per_cgrain_sw3eg_2005     78.88  69.282075 -12.17% [SHORTFALL]
-hati_2015_n100per_cgrain_sw3eg_2005     92.36 130.484000             +41.28%
+     hati_2015_nt_cgrain_sbean_2006     44.12  28.161000 -36.17% [SHORTFALL]
+     hati_2015_rt_cgrain_sbean_2006     45.32  28.082467 -38.04% [SHORTFALL]
+     hati_2015_mb_cgrain_sbean_2006     47.52  28.077567 -40.91% [SHORTFALL]
+     hati_2015_ct_cgrain_sbean_2006     48.40  28.078850 -41.99% [SHORTFALL]
+ hati_2015_n50per_cgrain_sbean_2006     40.12  28.081000 -30.01% [SHORTFALL]
+hati_2015_n100per_cgrain_sbean_2006     48.36  28.078250 -41.94% [SHORTFALL]
+hati_2015_n150per_cgrain_sbean_2006     50.60  28.119825 -44.43% [SHORTFALL]
+     hati_2015_nt_cgrain_sw3eg_2001     95.56 109.204300             +14.28%
+     hati_2015_rt_cgrain_sw3eg_2001     94.72 117.278500             +23.82%
+     hati_2015_mb_cgrain_sw3eg_2001     95.08 115.695267             +21.68%
+     hati_2015_ct_cgrain_sw3eg_2001     97.32 111.366950             +14.43%
+ hati_2015_n50per_cgrain_sw3eg_2001     80.08  80.333575              +0.32%
+hati_2015_n100per_cgrain_sw3eg_2001    100.92 134.319050             +33.09%
+hati_2015_n150per_cgrain_sw3eg_2001    106.00 137.522850             +29.74%
+     hati_2015_nt_cgrain_sw3eg_2002    118.48 103.063800 -13.01% [SHORTFALL]
+     hati_2015_rt_cgrain_sw3eg_2002    117.44 104.078000 -11.38% [SHORTFALL]
+     hati_2015_mb_cgrain_sw3eg_2002    117.88 121.118967              +2.75%
+     hati_2015_ct_cgrain_sw3eg_2002    120.68 110.099050  -8.77% [SHORTFALL]
+ hati_2015_n50per_cgrain_sw3eg_2002     99.28  63.818900 -35.72% [SHORTFALL]
+hati_2015_n100per_cgrain_sw3eg_2002    125.16 126.917650              +1.40%
+hati_2015_n150per_cgrain_sw3eg_2002    131.44 148.201425             +12.75%
+     hati_2015_nt_cgrain_sw3eg_2004    142.40  88.312400 -37.98% [SHORTFALL]
+     hati_2015_rt_cgrain_sw3eg_2004    143.16  88.688567 -38.05% [SHORTFALL]
+     hati_2015_mb_cgrain_sw3eg_2004    143.96 106.223067 -26.21% [SHORTFALL]
+     hati_2015_ct_cgrain_sw3eg_2004    139.24  95.020100 -31.76% [SHORTFALL]
+ hati_2015_n50per_cgrain_sw3eg_2004    126.76  50.490825 -60.17% [SHORTFALL]
+hati_2015_n100per_cgrain_sw3eg_2004    147.00 110.855500 -24.59% [SHORTFALL]
+hati_2015_n150per_cgrain_sw3eg_2004    152.80 131.931400 -13.66% [SHORTFALL]
+     hati_2015_nt_cgrain_sw3eg_2005     89.52 102.640800             +14.66%
+     hati_2015_rt_cgrain_sw3eg_2005     85.96 104.368167             +21.41%
+     hati_2015_mb_cgrain_sw3eg_2005     89.80 120.092533             +33.73%
+     hati_2015_ct_cgrain_sw3eg_2005     92.44 107.145400             +15.91%
+ hati_2015_n50per_cgrain_sw3eg_2005     78.88  61.471800 -22.07% [SHORTFALL]
+hati_2015_n100per_cgrain_sw3eg_2005     92.36 127.732450             +38.30%
 hati_2015_n150per_cgrain_sw3eg_2005     97.04 147.900600             +52.41%
-     hati_2015_nt_cgrain_sw3eg_2006     74.64 122.374300             +63.95%
-     hati_2015_rt_cgrain_sw3eg_2006     76.76 125.219933             +63.13%
-     hati_2015_mb_cgrain_sw3eg_2006     74.56 142.707800             +91.40%
-     hati_2015_ct_cgrain_sw3eg_2006     78.40 132.294750             +68.74%
- hati_2015_n50per_cgrain_sw3eg_2006     68.56  84.104450             +22.67%
-hati_2015_n100per_cgrain_sw3eg_2006     77.80 151.140850             +94.27%
-hati_2015_n150per_cgrain_sw3eg_2006     82.00 168.605450            +105.62%
-     hati_2015_nt_cgrain_sw3eg_2007     95.56 101.503650              +6.22%
-     hati_2015_rt_cgrain_sw3eg_2007     94.72 104.489367             +10.31%
-     hati_2015_mb_cgrain_sw3eg_2007     95.08 122.490300             +28.83%
-     hati_2015_ct_cgrain_sw3eg_2007     97.32 109.573200             +12.59%
- hati_2015_n50per_cgrain_sw3eg_2007    116.92  63.182725 -45.96% [SHORTFALL]
-hati_2015_n100per_cgrain_sw3eg_2007    133.80 128.661000  -3.84% [SHORTFALL]
-hati_2015_n150per_cgrain_sw3eg_2007    139.76 148.259950              +6.08%
+     hati_2015_nt_cgrain_sw3eg_2006     74.64 119.438950             +60.02%
+     hati_2015_rt_cgrain_sw3eg_2006     76.76 121.890267             +58.79%
+     hati_2015_mb_cgrain_sw3eg_2006     74.56 138.784900             +86.14%
+     hati_2015_ct_cgrain_sw3eg_2006     78.40 125.327600             +59.86%
+ hati_2015_n50per_cgrain_sw3eg_2006     68.56  75.694600             +10.41%
+hati_2015_n100per_cgrain_sw3eg_2006     77.80 148.324500             +90.65%
+hati_2015_n150per_cgrain_sw3eg_2006     82.00 168.032800            +104.92%
+     hati_2015_nt_cgrain_sw3eg_2007     95.56  99.907900              +4.55%
+     hati_2015_rt_cgrain_sw3eg_2007     94.72 101.439400              +7.09%
+     hati_2015_mb_cgrain_sw3eg_2007     95.08 119.337267             +25.51%
+     hati_2015_ct_cgrain_sw3eg_2007     97.32 104.970550              +7.86%
+ hati_2015_n50per_cgrain_sw3eg_2007    116.92  56.910650 -51.33% [SHORTFALL]
+hati_2015_n100per_cgrain_sw3eg_2007    133.80 125.843900  -5.95% [SHORTFALL]
+hati_2015_n150per_cgrain_sw3eg_2007    139.76 148.189125              +6.03%
 
 Status: FLAG - At least one row failed the delta rule.
 Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_crop`, and `target_variable` in `observations/Hati_2015_obs.csv`.
@@ -110,8 +110,8 @@ Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_cro
 --- Treatment fit (obs vs sim) ---
 R² cutoff (minimum for PASS): 0.50
 Paired points (n): 91
-R²: 0.6256
-RMSE: 30.00 g C / m²
+R²: 0.6173
+RMSE: 29.56 g C / m²
 Status: PASS - R² >= 0.50 with n >= 2.
 
 

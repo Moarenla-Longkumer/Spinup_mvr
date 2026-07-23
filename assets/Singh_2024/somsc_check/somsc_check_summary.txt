@@ -1,86 +1,85 @@
 SOMSC Check Summary for Site: Singh_2024
 
-RESULT: Model NEEDS INVESTIGATION - Base SOMSC is below SoilGrids observation (-57.14%).
+RESULT: Model NEEDS INVESTIGATION - Base SOMSC is below SoilGrids observation (-54.84%).
 
 --- Spinup Analysis ---
-Initial SOMSC (Year 0): 1,934.86 g C / m²
-Change during Equilibrium Phase: +856.09 g C / m²
-Change during Base Phase: -1,271.72 g C / m²
-Final SOMSC at end of Base Phase: 1,534.36 g C / m²
+Initial SOMSC (Year 0): 1,934.79 g C / m²
+Change during Equilibrium Phase: +933.26 g C / m²
+Change during Base Phase: -1,265.55 g C / m²
+Final SOMSC at end of Base Phase: 1,616.78 g C / m²
 
 --- SoilGrids Comparison ---
 SoilGrids Observed Value: 3,580.28 g C / m²
-Model is 57.14% lower than observation.
-(Difference: -2,045.92 g C / m²)
+Model is 54.84% lower than observation.
+(Difference: -1,963.50 g C / m²)
 
 Rule: FAIL if model < observation; PASS if model >= observation. Any positive gap passes (no upper limit).
 
 --- Treatment SOMSC Change Summary ---
 Source: soilc.out (som1c(2) + som2c(2) + som3c)
 Treatments assessed (n): 16
-Experiments with SOMSC increase: 0, SOMSC decrease: 16
+Experiments with SOMSC increase: 8, SOMSC decrease: 8
 
 SOMSC Increase (g C / m²):
-  (none)
+  + TRT_M1_S3 (+43.19)
+  + TRT_M1_S4 (+0.27)
+  + TRT_M2_S3 (+52.90)
+  + TRT_M2_S4 (+10.27)
+  + TRT_M3_S3 (+63.54)
+  + TRT_M3_S4 (+20.70)
+  + TRT_M4_S3 (+72.64)
+  + TRT_M4_S4 (+29.90)
 
 SOMSC Decrease (g C / m²):
-  - TRT_M1_S1 (-38.72)
-  - TRT_M1_S2 (-38.72)
-  - TRT_M1_S3 (-8.39)
-  - TRT_M1_S4 (-23.55)
-  - TRT_M2_S1 (-37.99)
-  - TRT_M2_S2 (-37.99)
-  - TRT_M2_S3 (-7.82)
-  - TRT_M2_S4 (-22.91)
-  - TRT_M3_S1 (-37.53)
-  - TRT_M3_S2 (-37.53)
-  - TRT_M3_S3 (-7.36)
-  - TRT_M3_S4 (-22.44)
-  - TRT_M4_S1 (-37.12)
-  - TRT_M4_S2 (-37.12)
-  - TRT_M4_S3 (-6.96)
-  - TRT_M4_S4 (-22.04)
+  - TRT_M1_S1 (-42.66)
+  - TRT_M1_S2 (-42.66)
+  - TRT_M2_S1 (-32.39)
+  - TRT_M2_S2 (-32.39)
+  - TRT_M3_S1 (-22.13)
+  - TRT_M3_S2 (-22.13)
+  - TRT_M4_S1 (-12.84)
+  - TRT_M4_S2 (-12.84)
 
 --- Experimental Analysis ---
-'singh_2024_trt_m1_s1_somsc' Change: -38.72 g C / m² (End value: 3,541.54)
-'singh_2024_trt_m1_s2_somsc' Change: -38.72 g C / m² (End value: 3,541.54)
-'singh_2024_trt_m1_s3_somsc' Change: -8.39 g C / m² (End value: 3,571.87)
-'singh_2024_trt_m1_s4_somsc' Change: -23.55 g C / m² (End value: 3,556.71)
-'singh_2024_trt_m2_s1_somsc' Change: -37.99 g C / m² (End value: 3,542.26)
-'singh_2024_trt_m2_s2_somsc' Change: -37.99 g C / m² (End value: 3,542.26)
-'singh_2024_trt_m2_s3_somsc' Change: -7.82 g C / m² (End value: 3,572.44)
-'singh_2024_trt_m2_s4_somsc' Change: -22.91 g C / m² (End value: 3,557.35)
-'singh_2024_trt_m3_s1_somsc' Change: -37.53 g C / m² (End value: 3,542.73)
-'singh_2024_trt_m3_s2_somsc' Change: -37.53 g C / m² (End value: 3,542.73)
-'singh_2024_trt_m3_s3_somsc' Change: -7.36 g C / m² (End value: 3,572.89)
-'singh_2024_trt_m3_s4_somsc' Change: -22.44 g C / m² (End value: 3,557.81)
-'singh_2024_trt_m4_s1_somsc' Change: -37.12 g C / m² (End value: 3,543.14)
-'singh_2024_trt_m4_s2_somsc' Change: -37.12 g C / m² (End value: 3,543.14)
-'singh_2024_trt_m4_s3_somsc' Change: -6.96 g C / m² (End value: 3,573.30)
-'singh_2024_trt_m4_s4_somsc' Change: -22.04 g C / m² (End value: 3,558.22)
+'singh_2024_trt_m1_s1_somsc' Change: -42.66 g C / m² (End value: 3,537.61)
+'singh_2024_trt_m1_s2_somsc' Change: -42.66 g C / m² (End value: 3,537.61)
+'singh_2024_trt_m1_s3_somsc' Change: +43.19 g C / m² (End value: 3,623.46)
+'singh_2024_trt_m1_s4_somsc' Change: +0.27 g C / m² (End value: 3,580.54)
+'singh_2024_trt_m2_s1_somsc' Change: -32.39 g C / m² (End value: 3,547.88)
+'singh_2024_trt_m2_s2_somsc' Change: -32.39 g C / m² (End value: 3,547.88)
+'singh_2024_trt_m2_s3_somsc' Change: +52.90 g C / m² (End value: 3,633.17)
+'singh_2024_trt_m2_s4_somsc' Change: +10.27 g C / m² (End value: 3,590.54)
+'singh_2024_trt_m3_s1_somsc' Change: -22.13 g C / m² (End value: 3,558.14)
+'singh_2024_trt_m3_s2_somsc' Change: -22.13 g C / m² (End value: 3,558.14)
+'singh_2024_trt_m3_s3_somsc' Change: +63.54 g C / m² (End value: 3,643.81)
+'singh_2024_trt_m3_s4_somsc' Change: +20.70 g C / m² (End value: 3,600.97)
+'singh_2024_trt_m4_s1_somsc' Change: -12.84 g C / m² (End value: 3,567.43)
+'singh_2024_trt_m4_s2_somsc' Change: -12.84 g C / m² (End value: 3,567.43)
+'singh_2024_trt_m4_s3_somsc' Change: +72.64 g C / m² (End value: 3,652.91)
+'singh_2024_trt_m4_s4_somsc' Change: +29.90 g C / m² (End value: 3,610.17)
 
-Average SOMSC at end of all experimental phases: 3,553.74 g C / m²
+Average SOMSC at end of all experimental phases: 3,584.86 g C / m²
 
 --- Calibration Script Test ---
 Status: Successful Run
 
 --- Output ---
--> Checking m₁ – 50% rnpks (Years: 2023, Day: 63)... SUCCESS: 3565.93
- -> Checking m₂ – 75% rnpks (Years: 2023, Day: 63)... SUCCESS: 3566.02
- -> Checking m₃ – 100% rnpks (Years: 2023, Day: 63)... SUCCESS: 3566.03
- -> Checking m₄ – 125% rnpks (Years: 2023, Day: 63)... SUCCESS: 3566.03
- -> Checking s₁ – 2.5 kg zn + 0.5 kg b (Years: 2023, Day: 63)... SUCCESS: 3565.62
- -> Checking s₂ – 5 kg zn + 1 kg b (Years: 2023, Day: 63)... SUCCESS: 3565.62
- -> Checking s₃ – 2.5 kg zn + 0.5 kg b + 500 kg enriched vermicompost (Years: 2023, Day: 63)... SUCCESS: 3566.64
- -> Checking s₄ – 5 kg zn + 1 kg b + 250 kg enriched vermicompost (Years: 2023, Day: 63)... SUCCESS: 3566.12
- -> Checking m₁ – 50% rnpks (Years: 2024, Day: 63)... SUCCESS: 3558.50
- -> Checking m₂ – 75% rnpks (Years: 2024, Day: 63)... SUCCESS: 3558.94
- -> Checking m₃ – 100% rnpks (Years: 2024, Day: 63)... SUCCESS: 3559.19
- -> Checking m₄ – 125% rnpks (Years: 2024, Day: 63)... SUCCESS: 3559.40
- -> Checking s₁ – 2.5 kg zn + 0.5 kg b (Years: 2024, Day: 63)... SUCCESS: 3552.66
- -> Checking s₂ – 5 kg zn + 1 kg b (Years: 2024, Day: 63)... SUCCESS: 3552.66
- -> Checking s₃ – 2.5 kg zn + 0.5 kg b + 500 kg enriched vermicompost (Years: 2024, Day: 63)... SUCCESS: 3569.59
- -> Checking s₄ – 5 kg zn + 1 kg b + 250 kg enriched vermicompost (Years: 2024, Day: 63)... SUCCESS: 3561.00
+-> Checking m₁ – 50% rnpks (Years: 2023, Days: 63)... SUCCESS: 3564.75
+ -> Checking m₂ – 75% rnpks (Years: 2023, Days: 63)... SUCCESS: 3564.84
+ -> Checking m₃ – 100% rnpks (Years: 2023, Days: 63)... SUCCESS: 3564.85
+ -> Checking m₄ – 125% rnpks (Years: 2023, Days: 63)... SUCCESS: 3564.86
+ -> Checking s₁ – 2.5 kg zn + 0.5 kg b (Years: 2023, Days: 63)... SUCCESS: 3564.40
+ -> Checking s₂ – 5 kg zn + 1 kg b (Years: 2023, Days: 63)... SUCCESS: 3564.40
+ -> Checking s₃ – 2.5 kg zn + 0.5 kg b + 500 kg enriched vermicompost (Years: 2023, Days: 63)... SUCCESS: 3565.54
+ -> Checking s₄ – 5 kg zn + 1 kg b + 250 kg enriched vermicompost (Years: 2023, Days: 63)... SUCCESS: 3564.96
+ -> Checking m₁ – 50% rnpks (Years: 2024, Days: 63)... SUCCESS: 3563.35
+ -> Checking m₂ – 75% rnpks (Years: 2024, Days: 63)... SUCCESS: 3567.33
+ -> Checking m₃ – 100% rnpks (Years: 2024, Days: 63)... SUCCESS: 3571.47
+ -> Checking m₄ – 125% rnpks (Years: 2024, Days: 63)... SUCCESS: 3575.13
+ -> Checking s₁ – 2.5 kg zn + 0.5 kg b (Years: 2024, Days: 63)... SUCCESS: 3556.53
+ -> Checking s₂ – 5 kg zn + 1 kg b (Years: 2024, Days: 63)... SUCCESS: 3556.53
+ -> Checking s₃ – 2.5 kg zn + 0.5 kg b + 500 kg enriched vermicompost (Years: 2024, Days: 63)... SUCCESS: 3590.64
+ -> Checking s₄ – 5 kg zn + 1 kg b + 250 kg enriched vermicompost (Years: 2024, Days: 63)... SUCCESS: 3571.66
 
 Standard PEST++ output file written to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Singh_2024/output_somsc.txt'
 Averaged comparison data saved to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Singh_2024/averaged_somsc_comparison.csv'
@@ -100,22 +99,22 @@ Rows with missing simulated: 0
 Rows with invalid/missing observed (cannot compute %): 16
 
                                                               Observation  Observed   Simulated         Difference
-                                          singh_2024_m₁ – 50% rnpks_somsc       0.0 3565.931175 FLAG (invalid obs)
-                                          singh_2024_m₂ – 75% rnpks_somsc       0.0 3566.024050 FLAG (invalid obs)
-                                         singh_2024_m₃ – 100% rnpks_somsc       0.0 3566.028725 FLAG (invalid obs)
-                                         singh_2024_m₄ – 125% rnpks_somsc       0.0 3566.028750 FLAG (invalid obs)
-                               singh_2024_s₁ – 2.5 kg zn + 0.5 kg b_somsc       0.0 3565.619275 FLAG (invalid obs)
-                                   singh_2024_s₂ – 5 kg zn + 1 kg b_somsc       0.0 3565.619275 FLAG (invalid obs)
-singh_2024_s₃ – 2.5 kg zn + 0.5 kg b + 500 kg enriched vermicompost_somsc       0.0 3566.643050 FLAG (invalid obs)
-    singh_2024_s₄ – 5 kg zn + 1 kg b + 250 kg enriched vermicompost_somsc       0.0 3566.122667 FLAG (invalid obs)
-                                          singh_2024_m₁ – 50% rnpks_somsc       0.0 3558.499250 FLAG (invalid obs)
-                                          singh_2024_m₂ – 75% rnpks_somsc       0.0 3558.942250 FLAG (invalid obs)
-                                         singh_2024_m₃ – 100% rnpks_somsc       0.0 3559.188125 FLAG (invalid obs)
-                                         singh_2024_m₄ – 125% rnpks_somsc       0.0 3559.396700 FLAG (invalid obs)
-                               singh_2024_s₁ – 2.5 kg zn + 0.5 kg b_somsc       0.0 3552.656400 FLAG (invalid obs)
-                                   singh_2024_s₂ – 5 kg zn + 1 kg b_somsc       0.0 3552.656400 FLAG (invalid obs)
-singh_2024_s₃ – 2.5 kg zn + 0.5 kg b + 500 kg enriched vermicompost_somsc       0.0 3569.589850 FLAG (invalid obs)
-    singh_2024_s₄ – 5 kg zn + 1 kg b + 250 kg enriched vermicompost_somsc       0.0 3560.996100 FLAG (invalid obs)
+                                          singh_2024_m₁ – 50% rnpks_somsc       0.0 3564.747975 FLAG (invalid obs)
+                                          singh_2024_m₂ – 75% rnpks_somsc       0.0 3564.840650 FLAG (invalid obs)
+                                         singh_2024_m₃ – 100% rnpks_somsc       0.0 3564.850725 FLAG (invalid obs)
+                                         singh_2024_m₄ – 125% rnpks_somsc       0.0 3564.856250 FLAG (invalid obs)
+                               singh_2024_s₁ – 2.5 kg zn + 0.5 kg b_somsc       0.0 3564.395850 FLAG (invalid obs)
+                                   singh_2024_s₂ – 5 kg zn + 1 kg b_somsc       0.0 3564.395850 FLAG (invalid obs)
+singh_2024_s₃ – 2.5 kg zn + 0.5 kg b + 500 kg enriched vermicompost_somsc       0.0 3565.537325 FLAG (invalid obs)
+    singh_2024_s₄ – 5 kg zn + 1 kg b + 250 kg enriched vermicompost_somsc       0.0 3564.955967 FLAG (invalid obs)
+                                          singh_2024_m₁ – 50% rnpks_somsc       0.0 3563.347725 FLAG (invalid obs)
+                                          singh_2024_m₂ – 75% rnpks_somsc       0.0 3567.332300 FLAG (invalid obs)
+                                         singh_2024_m₃ – 100% rnpks_somsc       0.0 3571.473950 FLAG (invalid obs)
+                                         singh_2024_m₄ – 125% rnpks_somsc       0.0 3575.134075 FLAG (invalid obs)
+                               singh_2024_s₁ – 2.5 kg zn + 0.5 kg b_somsc       0.0 3556.531725 FLAG (invalid obs)
+                                   singh_2024_s₂ – 5 kg zn + 1 kg b_somsc       0.0 3556.531725 FLAG (invalid obs)
+singh_2024_s₃ – 2.5 kg zn + 0.5 kg b + 500 kg enriched vermicompost_somsc       0.0 3590.639300 FLAG (invalid obs)
+    singh_2024_s₄ – 5 kg zn + 1 kg b + 250 kg enriched vermicompost_somsc       0.0 3571.656533 FLAG (invalid obs)
 
 Status: FLAG - At least one row failed the delta rule.
 Action: Review treatment `.sch` files, `target_year` / `target_day`, and `target_variable` in `observations/Singh_2024_obs.csv`.
@@ -124,24 +123,24 @@ Action: Review treatment `.sch` files, `target_year` / `target_day`, and `target
 R² cutoff (minimum for PASS): 0.50
 Paired points (n): 16
 R²: 0.0000 (flat observations or flat model)
-RMSE: 3562.50 g C / m²
+RMSE: 3566.96 g C / m²
 Status: FLAG - Near-zero variance in observed and/or simulated values.
 Action: Review `.sch` files and observation timing in `observations/Singh_2024_obs.csv`.
 
 observation_name,treatment_name,target_years,target_day,observed_value,simulated_value_avg
-singh_2024_m₁ – 50% rnpks_somsc,m₁ – 50% rnpks,2023,63,0.0,3565.9311749999997
-singh_2024_m₂ – 75% rnpks_somsc,m₂ – 75% rnpks,2023,63,0.0,3566.02405
-singh_2024_m₃ – 100% rnpks_somsc,m₃ – 100% rnpks,2023,63,0.0,3566.028725
-singh_2024_m₄ – 125% rnpks_somsc,m₄ – 125% rnpks,2023,63,0.0,3566.02875
-singh_2024_s₁ – 2.5 kg zn + 0.5 kg b_somsc,s₁ – 2.5 kg zn + 0.5 kg b,2023,63,0.0,3565.619275
-singh_2024_s₂ – 5 kg zn + 1 kg b_somsc,s₂ – 5 kg zn + 1 kg b,2023,63,0.0,3565.619275
-singh_2024_s₃ – 2.5 kg zn + 0.5 kg b + 500 kg enriched vermicompost_somsc,s₃ – 2.5 kg zn + 0.5 kg b + 500 kg enriched vermicompost,2023,63,0.0,3566.6430499999997
-singh_2024_s₄ – 5 kg zn + 1 kg b + 250 kg enriched vermicompost_somsc,s₄ – 5 kg zn + 1 kg b + 250 kg enriched vermicompost,2023,63,0.0,3566.122666666666
-singh_2024_m₁ – 50% rnpks_somsc,m₁ – 50% rnpks,2024,63,0.0,3558.4992500000003
-singh_2024_m₂ – 75% rnpks_somsc,m₂ – 75% rnpks,2024,63,0.0,3558.94225
-singh_2024_m₃ – 100% rnpks_somsc,m₃ – 100% rnpks,2024,63,0.0,3559.188125
-singh_2024_m₄ – 125% rnpks_somsc,m₄ – 125% rnpks,2024,63,0.0,3559.3967000000002
-singh_2024_s₁ – 2.5 kg zn + 0.5 kg b_somsc,s₁ – 2.5 kg zn + 0.5 kg b,2024,63,0.0,3552.6564000000003
-singh_2024_s₂ – 5 kg zn + 1 kg b_somsc,s₂ – 5 kg zn + 1 kg b,2024,63,0.0,3552.6564000000003
-singh_2024_s₃ – 2.5 kg zn + 0.5 kg b + 500 kg enriched vermicompost_somsc,s₃ – 2.5 kg zn + 0.5 kg b + 500 kg enriched vermicompost,2024,63,0.0,3569.5898500000003
-singh_2024_s₄ – 5 kg zn + 1 kg b + 250 kg enriched vermicompost_somsc,s₄ – 5 kg zn + 1 kg b + 250 kg enriched vermicompost,2024,63,0.0,3560.9961000000003
+singh_2024_m₁ – 50% rnpks_somsc,m₁ – 50% rnpks,2023,63,0.0,3564.7479749999998
+singh_2024_m₂ – 75% rnpks_somsc,m₂ – 75% rnpks,2023,63,0.0,3564.84065
+singh_2024_m₃ – 100% rnpks_somsc,m₃ – 100% rnpks,2023,63,0.0,3564.850725
+singh_2024_m₄ – 125% rnpks_somsc,m₄ – 125% rnpks,2023,63,0.0,3564.85625
+singh_2024_s₁ – 2.5 kg zn + 0.5 kg b_somsc,s₁ – 2.5 kg zn + 0.5 kg b,2023,63,0.0,3564.39585
+singh_2024_s₂ – 5 kg zn + 1 kg b_somsc,s₂ – 5 kg zn + 1 kg b,2023,63,0.0,3564.39585
+singh_2024_s₃ – 2.5 kg zn + 0.5 kg b + 500 kg enriched vermicompost_somsc,s₃ – 2.5 kg zn + 0.5 kg b + 500 kg enriched vermicompost,2023,63,0.0,3565.5373250000002
+singh_2024_s₄ – 5 kg zn + 1 kg b + 250 kg enriched vermicompost_somsc,s₄ – 5 kg zn + 1 kg b + 250 kg enriched vermicompost,2023,63,0.0,3564.9559666666664
+singh_2024_m₁ – 50% rnpks_somsc,m₁ – 50% rnpks,2024,63,0.0,3563.3477249999996
+singh_2024_m₂ – 75% rnpks_somsc,m₂ – 75% rnpks,2024,63,0.0,3567.3323
+singh_2024_m₃ – 100% rnpks_somsc,m₃ – 100% rnpks,2024,63,0.0,3571.47395
+singh_2024_m₄ – 125% rnpks_somsc,m₄ – 125% rnpks,2024,63,0.0,3575.1340750000004
+singh_2024_s₁ – 2.5 kg zn + 0.5 kg b_somsc,s₁ – 2.5 kg zn + 0.5 kg b,2024,63,0.0,3556.531725
+singh_2024_s₂ – 5 kg zn + 1 kg b_somsc,s₂ – 5 kg zn + 1 kg b,2024,63,0.0,3556.531725
+singh_2024_s₃ – 2.5 kg zn + 0.5 kg b + 500 kg enriched vermicompost_somsc,s₃ – 2.5 kg zn + 0.5 kg b + 500 kg enriched vermicompost,2024,63,0.0,3590.6393
+singh_2024_s₄ – 5 kg zn + 1 kg b + 250 kg enriched vermicompost_somsc,s₄ – 5 kg zn + 1 kg b + 250 kg enriched vermicompost,2024,63,0.0,3571.6565333333333

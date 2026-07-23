@@ -5,24 +5,24 @@ RESULT: NEEDS INVESTIGATION - Model below observation and/or invalid comparison 
 --- Point-wise delta (obs vs sim) ---
 Rule: FAIL if simulated < observed (percent_diff < 0); PASS if simulated >= observed. Any positive gap passes (no upper limit).
 Rows in comparison file (n): 11
-Rows passing delta rule (sim >= obs): 4
-Rows with shortfall (sim < obs): 7
+Rows passing delta rule (sim >= obs): 2
+Rows with shortfall (sim < obs): 9
 Rows with zero simulated: 0
 Rows with missing simulated: 0
 Rows with invalid/missing observed (cannot compute %): 0
 
                            Observation  Observed  Simulated          Difference
-         ghosh_2006_wheat_cgrain_sw3eg    83.160  95.776785             +15.17%
-          ghosh_2006_mustard_cgrain_ms    41.580  49.306321             +18.58%
-       ghosh_2006_chickpea_cgrain_cpea    44.600  38.633146 -13.38% [SHORTFALL]
-       ghosh_2006_sunflower_cgrain_sun    31.360  57.048917             +81.92%
-ghosh_2006_summergroundnut_cgrain_gnut    53.560  33.350971 -37.73% [SHORTFALL]
+         ghosh_2006_wheat_cgrain_sw3eg    83.160  86.116706              +3.56%
+          ghosh_2006_mustard_cgrain_ms    41.580  32.430429 -22.00% [SHORTFALL]
+       ghosh_2006_chickpea_cgrain_cpea    44.600  38.777083 -13.06% [SHORTFALL]
+       ghosh_2006_sunflower_cgrain_sun    31.360  36.535967             +16.50%
+ghosh_2006_summergroundnut_cgrain_gnut    53.560  33.350308 -37.73% [SHORTFALL]
   ghosh_2006_trt_groundnut_cgrain_gnut    77.456  33.351100 -56.94% [SHORTFALL]
-          ghosh_2006_wheat_cgrain_gnut    49.440  61.065308             +23.51%
-        ghosh_2006_mustard_cgrain_gnut    51.912   0.072571 -99.86% [SHORTFALL]
-       ghosh_2006_chickpea_cgrain_gnut    51.912   0.035575 -99.93% [SHORTFALL]
-      ghosh_2006_sunflower_cgrain_gnut    54.384   0.038687 -99.93% [SHORTFALL]
-ghosh_2006_summergroundnut_cgrain_gnut    48.204  19.477550 -59.59% [SHORTFALL]
+          ghosh_2006_wheat_cgrain_gnut    49.440  37.471700 -24.21% [SHORTFALL]
+        ghosh_2006_mustard_cgrain_gnut    51.912   0.027333 -99.95% [SHORTFALL]
+       ghosh_2006_chickpea_cgrain_gnut    51.912   0.035479 -99.93% [SHORTFALL]
+      ghosh_2006_sunflower_cgrain_gnut    54.384   0.007633 -99.99% [SHORTFALL]
+ghosh_2006_summergroundnut_cgrain_gnut    48.204  19.519400 -59.51% [SHORTFALL]
 
 Status: FLAG - At least one row failed the delta rule.
 Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_crop`, and `target_variable` in `observations/Ghosh_2006_obs.csv`.
@@ -30,8 +30,8 @@ Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_cro
 --- Treatment fit (obs vs sim) ---
 R² cutoff (minimum for PASS): 0.50
 Paired points (n): 11
-R²: 0.0640
-RMSE: 33.79 g C / m²
+R²: 0.1848
+RMSE: 32.77 g C / m²
 Status: FLAG - R² < 0.50 (poor obs–sim agreement).
 Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_crop`, and `target_variable` in `observations/Ghosh_2006_obs.csv`.
 

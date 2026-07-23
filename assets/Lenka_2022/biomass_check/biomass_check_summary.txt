@@ -12,18 +12,18 @@ Rows with missing simulated: 0
 Rows with invalid/missing observed (cannot compute %): 12
 
                        Observation  Observed  Simulated         Difference
-lenka_2022_rt-t1_cgrain_sbean_2012       NaN    22.2846 FLAG (invalid obs)
-lenka_2022_rt-t2_cgrain_sbean_2012       NaN    22.2855 FLAG (invalid obs)
-lenka_2022_rt-t3_cgrain_sbean_2012       NaN    22.2862 FLAG (invalid obs)
-lenka_2022_nt-t1_cgrain_sbean_2012       NaN    22.2414 FLAG (invalid obs)
-lenka_2022_nt-t2_cgrain_sbean_2012       NaN    22.2417 FLAG (invalid obs)
-lenka_2022_nt-t3_cgrain_sbean_2012       NaN    22.2419 FLAG (invalid obs)
-lenka_2022_rt-t1_cgrain_sw3eg_2013       NaN   112.1006 FLAG (invalid obs)
-lenka_2022_rt-t2_cgrain_sw3eg_2013       NaN   105.9445 FLAG (invalid obs)
-lenka_2022_rt-t3_cgrain_sw3eg_2013       NaN   101.5025 FLAG (invalid obs)
-lenka_2022_nt-t1_cgrain_sw3eg_2013       NaN   108.4903 FLAG (invalid obs)
-lenka_2022_nt-t2_cgrain_sw3eg_2013       NaN   106.6975 FLAG (invalid obs)
-lenka_2022_nt-t3_cgrain_sw3eg_2013       NaN   105.1425 FLAG (invalid obs)
+lenka_2022_rt-t1_cgrain_sbean_2012       NaN    22.2850 FLAG (invalid obs)
+lenka_2022_rt-t2_cgrain_sbean_2012       NaN    22.2858 FLAG (invalid obs)
+lenka_2022_rt-t3_cgrain_sbean_2012       NaN    22.2865 FLAG (invalid obs)
+lenka_2022_nt-t1_cgrain_sbean_2012       NaN    22.2418 FLAG (invalid obs)
+lenka_2022_nt-t2_cgrain_sbean_2012       NaN    22.2421 FLAG (invalid obs)
+lenka_2022_nt-t3_cgrain_sbean_2012       NaN    22.2424 FLAG (invalid obs)
+lenka_2022_rt-t1_cgrain_sw3eg_2013       NaN   108.4660 FLAG (invalid obs)
+lenka_2022_rt-t2_cgrain_sw3eg_2013       NaN   103.1420 FLAG (invalid obs)
+lenka_2022_rt-t3_cgrain_sw3eg_2013       NaN    98.8024 FLAG (invalid obs)
+lenka_2022_nt-t1_cgrain_sw3eg_2013       NaN   105.2530 FLAG (invalid obs)
+lenka_2022_nt-t2_cgrain_sw3eg_2013       NaN   103.7535 FLAG (invalid obs)
+lenka_2022_nt-t3_cgrain_sw3eg_2013       NaN   102.2588 FLAG (invalid obs)
 
 Status: FLAG - At least one row failed the delta rule.
 Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_crop`, and `target_variable` in `observations/Lenka_2022_obs.csv`.

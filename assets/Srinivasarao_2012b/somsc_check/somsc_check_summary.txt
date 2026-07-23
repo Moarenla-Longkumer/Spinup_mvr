@@ -1,17 +1,17 @@
 SOMSC Check Summary for Site: Srinivasarao_2012b
 
-RESULT: Model NEEDS INVESTIGATION - Base SOMSC is below SoilGrids observation (-92.95%).
+RESULT: Model NEEDS INVESTIGATION - Base SOMSC is below SoilGrids observation (-93.37%).
 
 --- Spinup Analysis ---
-Initial SOMSC (Year 0): 1,872.21 g C / m²
-Change during Equilibrium Phase: +412.89 g C / m²
-Change during Base Phase: -1,967.00 g C / m²
-Final SOMSC at end of Base Phase: 353.12 g C / m²
+Initial SOMSC (Year 0): 1,840.96 g C / m²
+Change during Equilibrium Phase: +401.15 g C / m²
+Change during Base Phase: -1,946.35 g C / m²
+Final SOMSC at end of Base Phase: 331.81 g C / m²
 
 --- SoilGrids Comparison ---
 SoilGrids Observed Value: 5,007.71 g C / m²
-Model is 92.95% lower than observation.
-(Difference: -4,654.59 g C / m²)
+Model is 93.37% lower than observation.
+(Difference: -4,675.90 g C / m²)
 
 Rule: FAIL if model < observation; PASS if model >= observation. Any positive gap passes (no upper limit).
 
@@ -21,32 +21,32 @@ Treatments assessed (n): 5
 Experiments with SOMSC increase: 3, SOMSC decrease: 2
 
 SOMSC Increase (g C / m²):
-  + T2 (+535.97)
-  + T3 (+559.02)
-  + T4 (+570.78)
+  + T2 (+544.72)
+  + T3 (+564.65)
+  + T4 (+574.96)
 
 SOMSC Decrease (g C / m²):
-  - T1 (-262.33)
-  - T5 (-202.64)
+  - T1 (-259.90)
+  - T5 (-208.67)
 
 --- Experimental Analysis ---
-'srinivasarao_2012b_t1_somsc' Change: -262.33 g C / m² (End value: 4,745.37)
-'srinivasarao_2012b_t2_somsc' Change: +535.97 g C / m² (End value: 5,543.67)
-'srinivasarao_2012b_t3_somsc' Change: +559.02 g C / m² (End value: 5,566.73)
-'srinivasarao_2012b_t4_somsc' Change: +570.78 g C / m² (End value: 5,578.48)
-'srinivasarao_2012b_t5_somsc' Change: -202.64 g C / m² (End value: 4,805.07)
+'srinivasarao_2012b_t1_somsc' Change: -259.90 g C / m² (End value: 4,747.81)
+'srinivasarao_2012b_t2_somsc' Change: +544.72 g C / m² (End value: 5,552.44)
+'srinivasarao_2012b_t3_somsc' Change: +564.65 g C / m² (End value: 5,572.37)
+'srinivasarao_2012b_t4_somsc' Change: +574.96 g C / m² (End value: 5,582.68)
+'srinivasarao_2012b_t5_somsc' Change: -208.67 g C / m² (End value: 4,799.04)
 
-Average SOMSC at end of all experimental phases: 5,247.86 g C / m²
+Average SOMSC at end of all experimental phases: 5,250.87 g C / m²
 
 --- Calibration Script Test ---
 Status: Successful Run
 
 --- Output ---
--> Checking t1 (Years: 2005, Day: 307)... SUCCESS: 4748.78
- -> Checking t2 (Years: 2005, Day: 307)... SUCCESS: 5551.29
- -> Checking t3 (Years: 2005, Day: 307)... SUCCESS: 5574.52
- -> Checking t4 (Years: 2005, Day: 307)... SUCCESS: 5586.39
- -> Checking t5 (Years: 2005, Day: 307)... SUCCESS: 4808.81
+-> Checking t1 (Years: 2005, Days: 307)... SUCCESS: 4751.15
+ -> Checking t2 (Years: 2005, Days: 307)... SUCCESS: 5559.95
+ -> Checking t3 (Years: 2005, Days: 307)... SUCCESS: 5579.91
+ -> Checking t4 (Years: 2005, Days: 307)... SUCCESS: 5590.29
+ -> Checking t5 (Years: 2005, Days: 307)... SUCCESS: 4802.64
 
 Standard PEST++ output file written to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Srinivasarao_2012b/output_somsc.txt'
 Averaged comparison data saved to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Srinivasarao_2012b/averaged_somsc_comparison.csv'
@@ -66,24 +66,24 @@ Rows with missing simulated: 0
 Rows with invalid/missing observed (cannot compute %): 0
 
                 Observation  Observed  Simulated Difference
-srinivasarao_2012b_t1_somsc    1496.4  4748.7807   +217.35%
-srinivasarao_2012b_t2_somsc    2410.0  5551.2858   +130.34%
-srinivasarao_2012b_t3_somsc    2654.4  5574.5238   +110.01%
-srinivasarao_2012b_t4_somsc    2727.6  5586.3859   +104.81%
-srinivasarao_2012b_t5_somsc    2106.2  4808.8075   +128.32%
+srinivasarao_2012b_t1_somsc    1496.4  4751.1474   +217.51%
+srinivasarao_2012b_t2_somsc    2410.0  5559.9503   +130.70%
+srinivasarao_2012b_t3_somsc    2654.4  5579.9132   +110.21%
+srinivasarao_2012b_t4_somsc    2727.6  5590.2936   +104.95%
+srinivasarao_2012b_t5_somsc    2106.2  4802.6393   +128.02%
 
 Status: PASS - No shortfalls; simulated meets or exceeds observed.
 
 --- Treatment fit (obs vs sim) ---
 R² cutoff (minimum for PASS): 0.50
 Paired points (n): 5
-R²: 0.8059
-RMSE: 2981.59 g C / m²
+R²: 0.7992
+RMSE: 2984.63 g C / m²
 Status: PASS - R² >= 0.50 with n >= 2.
 
 observation_name,treatment_name,target_years,target_day,observed_value,simulated_value_avg
-srinivasarao_2012b_t1_somsc,t1,2005,307,1496.4,4748.7807
-srinivasarao_2012b_t2_somsc,t2,2005,307,2410.0,5551.2858
-srinivasarao_2012b_t3_somsc,t3,2005,307,2654.4,5574.5238
-srinivasarao_2012b_t4_somsc,t4,2005,307,2727.6,5586.385899999999
-srinivasarao_2012b_t5_somsc,t5,2005,307,2106.2,4808.8075
+srinivasarao_2012b_t1_somsc,t1,2005,307,1496.4,4751.147400000001
+srinivasarao_2012b_t2_somsc,t2,2005,307,2410.0,5559.9503
+srinivasarao_2012b_t3_somsc,t3,2005,307,2654.4,5579.9132
+srinivasarao_2012b_t4_somsc,t4,2005,307,2727.6,5590.2936
+srinivasarao_2012b_t5_somsc,t5,2005,307,2106.2,4802.6393

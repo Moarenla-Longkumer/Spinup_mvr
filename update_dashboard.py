@@ -52,9 +52,18 @@ PATH_COLS = [
     "n2o_scatter_png",
 ]
 
-# Columns that hold semicolon-separated lists of paths (e.g. livec_out plots).
+# Columns that hold semicolon-separated lists of paths (e.g. livec_out / lis_plots).
 PATH_LIST_COLS = [
     "biomass_livec_pngs",
+    "lis_pngs",
+]
+
+# Extra columns ensured in the written inventory (discovered from site folders).
+ENSURE_COLS = [
+    "biomass_livec_pngs",
+    "biomass_livec_plot_count",
+    "lis_pngs",
+    "lis_plot_count",
 ]
 
 
@@ -107,6 +116,33 @@ def copy_path(value: str):
     return rel_path, 0, 1
 
 
+def _png_list_from_folder(folder: Path) -> list[str]:
+    if not folder.is_dir():
+        return []
+    return [str(p.resolve()) for p in sorted(folder.glob("*.png"))]
+
+
+def enrich_plot_lists_from_site(row: dict) -> None:
+    """Fill livec / lis plot path lists from the absolute site_dir when missing."""
+    site_dir = Path((row.get("site_dir") or "").strip())
+    if not site_dir.is_dir():
+        return
+
+    if not (row.get("biomass_livec_pngs") or "").strip():
+        livec = _png_list_from_folder(site_dir / "biomass_check" / "livec_out")
+        row["biomass_livec_pngs"] = ";".join(livec)
+        row["biomass_livec_plot_count"] = str(len(livec))
+
+    if not (row.get("lis_pngs") or "").strip():
+        lis = _png_list_from_folder(site_dir / "lis_plots")
+        row["lis_pngs"] = ";".join(lis)
+        row["lis_plot_count"] = str(len(lis))
+    elif "lis_plot_count" not in row or not str(row.get("lis_plot_count") or "").strip():
+        row["lis_plot_count"] = str(
+            len([p for p in (row.get("lis_pngs") or "").split(";") if p.strip()])
+        )
+
+
 def resolve_input_inventory() -> Path:
     """Pick an inventory CSV that still has absolute daycent_sites2 paths."""
     candidates = [INV, SOURCE_INV]
@@ -138,8 +174,14 @@ def main():
     rows = []
     with input_inv.open(newline="") as f:
         reader = csv.DictReader(f)
-        fieldnames = reader.fieldnames
+        fieldnames = list(reader.fieldnames or [])
+        for col in ENSURE_COLS:
+            if col not in fieldnames:
+                fieldnames.append(col)
+
         for row in reader:
+            enrich_plot_lists_from_site(row)
+
             for col in PATH_COLS:
                 if col not in row:
                     continue
@@ -156,6 +198,7 @@ def main():
                     continue
                 path_values = [p.strip() for p in (row[col] or "").split(";") if p.strip()]
                 if not path_values:
+                    row[col] = ""
                     continue
                 rel_paths = []
                 for path_value in path_values:
@@ -171,7 +214,7 @@ def main():
             rows.append(row)
 
     with INV.open("w", newline="") as f:
-        writer = csv.DictWriter(f, fieldnames=fieldnames)
+        writer = csv.DictWriter(f, fieldnames=fieldnames, extrasaction="ignore")
         writer.writeheader()
         writer.writerows(rows)
 

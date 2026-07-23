@@ -1,17 +1,17 @@
 SOMSC Check Summary for Site: Khokhar_2022
 
-RESULT: Model NEEDS INVESTIGATION - Base SOMSC is below SoilGrids observation (-88.17%).
+RESULT: Model NEEDS INVESTIGATION - Base SOMSC is below SoilGrids observation (-93.80%).
 
 --- Spinup Analysis ---
-Initial SOMSC (Year 0): 1,906.37 g C / m²
-Change during Equilibrium Phase: +756.73 g C / m²
-Change during Base Phase: -2,028.55 g C / m²
-Final SOMSC at end of Base Phase: 669.45 g C / m²
+Initial SOMSC (Year 0): 1,843.60 g C / m²
+Change during Equilibrium Phase: -170.26 g C / m²
+Change during Base Phase: -1,345.87 g C / m²
+Final SOMSC at end of Base Phase: 350.66 g C / m²
 
 --- SoilGrids Comparison ---
 SoilGrids Observed Value: 5,659.41 g C / m²
-Model is 88.17% lower than observation.
-(Difference: -4,989.96 g C / m²)
+Model is 93.80% lower than observation.
+(Difference: -5,308.75 g C / m²)
 
 Rule: FAIL if model < observation; PASS if model >= observation. Any positive gap passes (no upper limit).
 
@@ -21,34 +21,34 @@ Treatments assessed (n): 6
 Experiments with SOMSC increase: 4, SOMSC decrease: 2
 
 SOMSC Increase (g C / m²):
-  + CT_N1 (+554.83)
-  + CT_N2 (+555.23)
-  + RT1_N1 (+554.83)
-  + RT1_N2 (+555.23)
+  + CT_N1 (+4720.67)
+  + CT_N2 (+4720.76)
+  + RT1_N1 (+4720.67)
+  + RT1_N2 (+4720.76)
 
 SOMSC Decrease (g C / m²):
-  - CT_N3 (-79.96)
-  - RT1_N3 (-79.96)
+  - CT_N3 (-189.00)
+  - RT1_N3 (-189.00)
 
 --- Experimental Analysis ---
-'khokhar_2022_ct_n1_somsc' Change: +554.83 g C / m² (End value: 6,214.24)
-'khokhar_2022_ct_n2_somsc' Change: +555.23 g C / m² (End value: 6,214.64)
-'khokhar_2022_ct_n3_somsc' Change: -79.96 g C / m² (End value: 5,579.45)
-'khokhar_2022_rt1_n1_somsc' Change: +554.83 g C / m² (End value: 6,214.24)
-'khokhar_2022_rt1_n2_somsc' Change: +555.23 g C / m² (End value: 6,214.64)
-'khokhar_2022_rt1_n3_somsc' Change: -79.96 g C / m² (End value: 5,579.45)
+'khokhar_2022_ct_n1_somsc' Change: +4,720.67 g C / m² (End value: 10,380.08)
+'khokhar_2022_ct_n2_somsc' Change: +4,720.76 g C / m² (End value: 10,380.17)
+'khokhar_2022_ct_n3_somsc' Change: -189.00 g C / m² (End value: 5,470.41)
+'khokhar_2022_rt1_n1_somsc' Change: +4,720.67 g C / m² (End value: 10,380.08)
+'khokhar_2022_rt1_n2_somsc' Change: +4,720.76 g C / m² (End value: 10,380.17)
+'khokhar_2022_rt1_n3_somsc' Change: -189.00 g C / m² (End value: 5,470.41)
 
-Average SOMSC at end of all experimental phases: 6,002.78 g C / m²
+Average SOMSC at end of all experimental phases: 8,743.56 g C / m²
 
 --- Calibration Script Test ---
 Status: Successful Run
 
 --- Output ---
--> Checking ct (Years: 2017, Day: 108)... SUCCESS: 6003.02
- -> Checking rt1 (Years: 2017, Day: 108)... SUCCESS: 6003.02
- -> Checking n1 (Years: 2017, Day: 108)... SUCCESS: 6213.14
- -> Checking n2 (Years: 2017, Day: 108)... SUCCESS: 6213.54
- -> Checking n3 (Years: 2017, Day: 108)... SUCCESS: 5582.37
+-> Checking ct (Years: 2017, Days: 108)... SUCCESS: 8657.58
+ -> Checking rt1 (Years: 2017, Days: 108)... SUCCESS: 8657.58
+ -> Checking n1 (Years: 2017, Days: 108)... SUCCESS: 10244.15
+ -> Checking n2 (Years: 2017, Days: 108)... SUCCESS: 10244.25
+ -> Checking n3 (Years: 2017, Days: 108)... SUCCESS: 5484.33
 
 Standard PEST++ output file written to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Khokhar_2022/output_somsc.txt'
 Averaged comparison data saved to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Khokhar_2022/averaged_somsc_comparison.csv'
@@ -67,12 +67,12 @@ Rows with zero simulated: 0
 Rows with missing simulated: 0
 Rows with invalid/missing observed (cannot compute %): 0
 
-           Observation  Observed   Simulated Difference
- khokhar_2022_ct_somsc  1226.100 6003.018867   +389.60%
-khokhar_2022_rt1_somsc  1302.000 6003.018867   +361.06%
- khokhar_2022_n1_somsc  1352.610 6213.139700   +359.34%
- khokhar_2022_n2_somsc  1353.165 6213.542000   +359.19%
- khokhar_2022_n3_somsc  1237.665 5582.374900   +351.04%
+           Observation  Observed    Simulated Difference
+ khokhar_2022_ct_somsc  1226.100  8657.575867   +606.11%
+khokhar_2022_rt1_somsc  1302.000  8657.575867   +564.94%
+ khokhar_2022_n1_somsc  1352.610 10244.153400   +657.36%
+ khokhar_2022_n2_somsc  1353.165 10244.246900   +657.06%
+ khokhar_2022_n3_somsc  1237.665  5484.327300   +343.12%
 
 Status: PASS - No shortfalls; simulated meets or exceeds observed.
 
@@ -80,12 +80,12 @@ Status: PASS - No shortfalls; simulated meets or exceeds observed.
 R² cutoff (minimum for PASS): 0.50
 Paired points (n): 5
 R²: 0.5987
-RMSE: 4712.60 g C / m²
+RMSE: 7556.14 g C / m²
 Status: PASS - R² >= 0.50 with n >= 2.
 
 observation_name,treatment_name,target_years,target_day,observed_value,simulated_value_avg
-khokhar_2022_ct_somsc,ct,2017,108,1226.1,6003.018866666666
-khokhar_2022_rt1_somsc,rt1,2017,108,1302.0,6003.018866666666
-khokhar_2022_n1_somsc,n1,2017,108,1352.61,6213.1397
-khokhar_2022_n2_somsc,n2,2017,108,1353.165,6213.542
-khokhar_2022_n3_somsc,n3,2017,108,1237.665,5582.3749
+khokhar_2022_ct_somsc,ct,2017,108,1226.1,8657.575866666668
+khokhar_2022_rt1_somsc,rt1,2017,108,1302.0,8657.575866666668
+khokhar_2022_n1_somsc,n1,2017,108,1352.61,10244.1534
+khokhar_2022_n2_somsc,n2,2017,108,1353.165,10244.2469
+khokhar_2022_n3_somsc,n3,2017,108,1237.665,5484.3273

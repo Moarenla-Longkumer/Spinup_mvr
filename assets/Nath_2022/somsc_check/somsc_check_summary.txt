@@ -1,73 +1,49 @@
 SOMSC Check Summary for Site: Nath_2022
 
-RESULT: Model NEEDS INVESTIGATION - Base SOMSC is below SoilGrids observation (-68.80%).
+RESULT: Model NEEDS INVESTIGATION - Base SOMSC is below SoilGrids observation (-90.16%).
 
 --- Spinup Analysis ---
-Initial SOMSC (Year 0): 1,877.77 g C / m²
-Change during Equilibrium Phase: +411.94 g C / m²
-Change during Base Phase: -1,294.95 g C / m²
-Final SOMSC at end of Base Phase: 1,038.44 g C / m²
+Initial SOMSC (Year 0): 1,837.01 g C / m²
+Change during Equilibrium Phase: +136.19 g C / m²
+Change during Base Phase: -1,658.52 g C / m²
+Final SOMSC at end of Base Phase: 327.33 g C / m²
 
 --- SoilGrids Comparison ---
 SoilGrids Observed Value: 3,327.95 g C / m²
-Model is 68.80% lower than observation.
-(Difference: -2,289.51 g C / m²)
+Model is 90.16% lower than observation.
+(Difference: -3,000.62 g C / m²)
 
 Rule: FAIL if model < observation; PASS if model >= observation. Any positive gap passes (no upper limit).
 
 --- Treatment SOMSC Change Summary ---
 Source: soilc.out (som1c(2) + som2c(2) + som3c)
 Treatments assessed (n): 4
-Experiments with SOMSC increase: 2, SOMSC decrease: 2
+Experiments with SOMSC increase: 3, SOMSC decrease: 1
 
 SOMSC Increase (g C / m²):
-  + CT + R + 100 N (+121.86)
-  + ZT + R + 100 N (+81.78)
+  + CT + R + 100 N (+137.32)
+  + ZT + R + 100 N (+86.66)
+  + ZT – R + 100 N (+8.10)
 
 SOMSC Decrease (g C / m²):
-  - CT – R + 100 N (-36.29)
-  - ZT – R + 100 N (-5.31)
+  - CT – R + 100 N (-1.16)
 
 --- Experimental Analysis ---
-'nath_2022_ct + r + 100 n_somsc' Change: +121.86 g C / m² (End value: 3,449.89)
-'nath_2022_ct – r + 100 n_somsc' Change: -36.29 g C / m² (End value: 3,291.74)
-'nath_2022_zt + r + 100 n_somsc' Change: +81.78 g C / m² (End value: 3,409.81)
-'nath_2022_zt – r + 100 n_somsc' Change: -5.31 g C / m² (End value: 3,322.72)
+'nath_2022_ct + r + 100 n_somsc' Change: +137.32 g C / m² (End value: 3,465.26)
+'nath_2022_ct – r + 100 n_somsc' Change: -1.16 g C / m² (End value: 3,326.78)
+'nath_2022_zt + r + 100 n_somsc' Change: +86.66 g C / m² (End value: 3,414.60)
+'nath_2022_zt – r + 100 n_somsc' Change: +8.10 g C / m² (End value: 3,336.04)
 
-Average SOMSC at end of all experimental phases: 3,368.54 g C / m²
+Average SOMSC at end of all experimental phases: 3,385.67 g C / m²
 
 --- Calibration Script Test ---
 Status: Successful Run
 
 --- Output ---
--> Checking ct – r + 100 n (Years: 2015, Day: 77)... 
-    [WARN] File missing: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_CT_output/soilc.out 
-    [WARN] File missing: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_–_output/soilc.out 
-    [WARN] File missing: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_R_output/soilc.out 
-    [WARN] File missing: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_+_output/soilc.out 
-    [WARN] File missing: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_100_output/soilc.out 
-    [WARN] File missing: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_N_output/soilc.out FAILED: No matching data found.
- -> Checking ct + r + 100 n (Years: 2015, Day: 77)... 
-    [WARN] File missing: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_CT_output/soilc.out 
-    [WARN] File missing: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_+_output/soilc.out 
-    [WARN] File missing: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_R_output/soilc.out 
-    [WARN] File missing: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_+_output/soilc.out 
-    [WARN] File missing: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_100_output/soilc.out 
-    [WARN] File missing: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_N_output/soilc.out FAILED: No matching data found.
- -> Checking zt – r + 100 n (Years: 2015, Day: 77)... 
-    [WARN] File missing: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_ZT_output/soilc.out 
-    [WARN] File missing: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_–_output/soilc.out 
-    [WARN] File missing: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_R_output/soilc.out 
-    [WARN] File missing: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_+_output/soilc.out 
-    [WARN] File missing: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_100_output/soilc.out 
-    [WARN] File missing: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_N_output/soilc.out FAILED: No matching data found.
- -> Checking zt + r + 100 n (Years: 2015, Day: 77)... 
-    [WARN] File missing: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_ZT_output/soilc.out 
-    [WARN] File missing: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_+_output/soilc.out 
-    [WARN] File missing: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_R_output/soilc.out 
-    [WARN] File missing: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_+_output/soilc.out 
-    [WARN] File missing: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_100_output/soilc.out 
-    [WARN] File missing: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_N_output/soilc.out FAILED: No matching data found.
+-> Checking ct – r + 100 n (Years: 2015, Days: 77)... SUCCESS: 3329.39
+ -> Checking ct + r + 100 n (Years: 2015, Days: 77)... SUCCESS: 3461.51
+ -> Checking zt – r + 100 n (Years: 2015, Days: 77)... SUCCESS: 3336.53
+ -> Checking zt + r + 100 n (Years: 2015, Days: 77)... SUCCESS: 3380.26
 
 Standard PEST++ output file written to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/output_somsc.txt'
 

@@ -4,77 +4,83 @@ RESULT: NEEDS INVESTIGATION - Model below observation and/or invalid comparison 
 
 --- Point-wise delta (obs vs sim) ---
 Rule: FAIL if simulated < observed (percent_diff < 0); PASS if simulated >= observed. Any positive gap passes (no upper limit).
-Rows in comparison file (n): 54
+Rows in comparison file (n): 60
 Rows passing delta rule (sim >= obs): 0
-Rows with shortfall (sim < obs): 54
+Rows with shortfall (sim < obs): 60
 Rows with zero simulated: 0
 Rows with missing simulated: 0
 Rows with invalid/missing observed (cannot compute %): 0
 
-                               Observation  Observed  Simulated           Difference
-srivastava_2018_trt_control_cgrain_sc_2004   1786.10   528.3666  -70.42% [SHORTFALL]
-    srivastava_2018_trt_rdf_cgrain_sc_2004   2564.57   560.1609  -78.16% [SHORTFALL]
-     srivastava_2018_trt_vc_cgrain_sc_2004   2584.79   528.3254  -79.56% [SHORTFALL]
-    srivastava_2018_trt_fym_cgrain_sc_2004   2389.33   528.3193  -77.89% [SHORTFALL]
-     srivastava_2018_trt_bs_cgrain_sc_2004   2423.03   528.0764  -78.21% [SHORTFALL]
-   srivastava_2018_trt_spmc_cgrain_sc_2004   2537.61   528.4023  -79.18% [SHORTFALL]
-srivastava_2018_trt_control_cgrain_sc_2005   1560.31     8.0023  -99.49% [SHORTFALL]
-    srivastava_2018_trt_rdf_cgrain_sc_2005   2631.97     8.5383  -99.68% [SHORTFALL]
-     srivastava_2018_trt_vc_cgrain_sc_2005   2618.49     8.0415  -99.69% [SHORTFALL]
-    srivastava_2018_trt_fym_cgrain_sc_2005   2382.59     8.0467  -99.66% [SHORTFALL]
-     srivastava_2018_trt_bs_cgrain_sc_2005   2372.48     8.0171  -99.66% [SHORTFALL]
-   srivastava_2018_trt_spmc_cgrain_sc_2005   2625.23     8.0543  -99.69% [SHORTFALL]
-srivastava_2018_trt_control_cgrain_sc_2006   1408.66     0.1765  -99.99% [SHORTFALL]
-    srivastava_2018_trt_rdf_cgrain_sc_2006   2412.92     0.1764  -99.99% [SHORTFALL]
-     srivastava_2018_trt_vc_cgrain_sc_2006   2372.48     0.1765  -99.99% [SHORTFALL]
-    srivastava_2018_trt_fym_cgrain_sc_2006   2301.71     0.1765  -99.99% [SHORTFALL]
-     srivastava_2018_trt_bs_cgrain_sc_2006   2318.56     0.1765  -99.99% [SHORTFALL]
-   srivastava_2018_trt_spmc_cgrain_sc_2006   2443.25     0.1765  -99.99% [SHORTFALL]
-srivastava_2018_trt_control_cgrain_sc_2007   1267.12     0.0866  -99.99% [SHORTFALL]
-    srivastava_2018_trt_rdf_cgrain_sc_2007   2241.05     0.0866 -100.00% [SHORTFALL]
-     srivastava_2018_trt_vc_cgrain_sc_2007   2177.02     0.0866 -100.00% [SHORTFALL]
-    srivastava_2018_trt_fym_cgrain_sc_2007   2133.21     0.0866 -100.00% [SHORTFALL]
-     srivastava_2018_trt_bs_cgrain_sc_2007   2139.95     0.0866 -100.00% [SHORTFALL]
-   srivastava_2018_trt_spmc_cgrain_sc_2007   2271.38     0.0866 -100.00% [SHORTFALL]
-srivastava_2018_trt_control_cgrain_sc_2008   1179.50     0.1253  -99.99% [SHORTFALL]
-    srivastava_2018_trt_rdf_cgrain_sc_2008   2166.91     0.1253  -99.99% [SHORTFALL]
-     srivastava_2018_trt_vc_cgrain_sc_2008   2166.91     0.1253  -99.99% [SHORTFALL]
-    srivastava_2018_trt_fym_cgrain_sc_2008   2123.10     0.1253  -99.99% [SHORTFALL]
-     srivastava_2018_trt_bs_cgrain_sc_2008   2129.84     0.1253  -99.99% [SHORTFALL]
-   srivastava_2018_trt_spmc_cgrain_sc_2008   2268.01     0.1253  -99.99% [SHORTFALL]
-srivastava_2018_trt_control_cgrain_sc_2009    835.76     0.1209  -99.99% [SHORTFALL]
-    srivastava_2018_trt_rdf_cgrain_sc_2009   1813.06     0.1209  -99.99% [SHORTFALL]
-     srivastava_2018_trt_vc_cgrain_sc_2009   1836.65     0.1209  -99.99% [SHORTFALL]
-    srivastava_2018_trt_fym_cgrain_sc_2009   1853.50     0.1209  -99.99% [SHORTFALL]
-     srivastava_2018_trt_bs_cgrain_sc_2009   1846.76     0.1209  -99.99% [SHORTFALL]
-   srivastava_2018_trt_spmc_cgrain_sc_2009   1951.23     0.1209  -99.99% [SHORTFALL]
-srivastava_2018_trt_control_cgrain_sc_2010    623.45     0.0980  -99.98% [SHORTFALL]
-    srivastava_2018_trt_rdf_cgrain_sc_2010   1718.70     0.0980  -99.99% [SHORTFALL]
-     srivastava_2018_trt_vc_cgrain_sc_2010   1819.80     0.0980  -99.99% [SHORTFALL]
-    srivastava_2018_trt_fym_cgrain_sc_2010   1850.13     0.0980  -99.99% [SHORTFALL]
-     srivastava_2018_trt_bs_cgrain_sc_2010   1833.28     0.0980  -99.99% [SHORTFALL]
-   srivastava_2018_trt_spmc_cgrain_sc_2010   1937.75     0.0980  -99.99% [SHORTFALL]
-srivastava_2018_trt_control_cgrain_sc_2011    630.19     0.1006  -99.98% [SHORTFALL]
-    srivastava_2018_trt_rdf_cgrain_sc_2011   1718.70     0.1006  -99.99% [SHORTFALL]
-     srivastava_2018_trt_vc_cgrain_sc_2011   1816.43     0.1006  -99.99% [SHORTFALL]
-    srivastava_2018_trt_fym_cgrain_sc_2011   1802.95     0.1006  -99.99% [SHORTFALL]
-     srivastava_2018_trt_bs_cgrain_sc_2011   1792.84     0.1006  -99.99% [SHORTFALL]
-   srivastava_2018_trt_spmc_cgrain_sc_2011   1846.76     0.1006  -99.99% [SHORTFALL]
-srivastava_2018_trt_control_cgrain_sc_2012    640.30     0.1042  -99.98% [SHORTFALL]
-    srivastava_2018_trt_rdf_cgrain_sc_2012   1678.26     0.1042  -99.99% [SHORTFALL]
-     srivastava_2018_trt_vc_cgrain_sc_2012   1718.70     0.1042  -99.99% [SHORTFALL]
-    srivastava_2018_trt_fym_cgrain_sc_2012   1735.55     0.1042  -99.99% [SHORTFALL]
-     srivastava_2018_trt_bs_cgrain_sc_2012   1718.70     0.1042  -99.99% [SHORTFALL]
-   srivastava_2018_trt_spmc_cgrain_sc_2012   1806.32     0.1042  -99.99% [SHORTFALL]
+                               Observation  Observed  Simulated          Difference
+srivastava_2018_trt_control_cgrain_sc_2004   1786.10   433.4259 -75.73% [SHORTFALL]
+    srivastava_2018_trt_rdf_cgrain_sc_2004   2564.57   519.5585 -79.74% [SHORTFALL]
+     srivastava_2018_trt_vc_cgrain_sc_2004   2584.79   434.2101 -83.20% [SHORTFALL]
+    srivastava_2018_trt_fym_cgrain_sc_2004   2389.33   434.3259 -81.82% [SHORTFALL]
+     srivastava_2018_trt_bs_cgrain_sc_2004   2423.03   433.4651 -82.11% [SHORTFALL]
+   srivastava_2018_trt_spmc_cgrain_sc_2004   2537.61   434.5519 -82.88% [SHORTFALL]
+srivastava_2018_trt_control_cgrain_sc_2005   1560.31   384.2683 -75.37% [SHORTFALL]
+    srivastava_2018_trt_rdf_cgrain_sc_2005   2631.97   560.0557 -78.72% [SHORTFALL]
+     srivastava_2018_trt_vc_cgrain_sc_2005   2618.49   395.8194 -84.88% [SHORTFALL]
+    srivastava_2018_trt_fym_cgrain_sc_2005   2382.59   397.4831 -83.32% [SHORTFALL]
+     srivastava_2018_trt_bs_cgrain_sc_2005   2372.48   392.9907 -83.44% [SHORTFALL]
+   srivastava_2018_trt_spmc_cgrain_sc_2005   2625.23   398.1098 -84.84% [SHORTFALL]
+srivastava_2018_trt_control_cgrain_sc_2006   1408.66   284.4838 -79.80% [SHORTFALL]
+    srivastava_2018_trt_rdf_cgrain_sc_2006   2412.92   530.3813 -78.02% [SHORTFALL]
+     srivastava_2018_trt_vc_cgrain_sc_2006   2372.48   304.0806 -87.18% [SHORTFALL]
+    srivastava_2018_trt_fym_cgrain_sc_2006   2301.71   306.9648 -86.66% [SHORTFALL]
+     srivastava_2018_trt_bs_cgrain_sc_2006   2318.56   299.1961 -87.10% [SHORTFALL]
+   srivastava_2018_trt_spmc_cgrain_sc_2006   2443.25   308.0576 -87.39% [SHORTFALL]
+srivastava_2018_trt_control_cgrain_sc_2007   1267.12   276.0351 -78.22% [SHORTFALL]
+    srivastava_2018_trt_rdf_cgrain_sc_2007   2241.05   541.5325 -75.84% [SHORTFALL]
+     srivastava_2018_trt_vc_cgrain_sc_2007   2177.02   304.8930 -85.99% [SHORTFALL]
+    srivastava_2018_trt_fym_cgrain_sc_2007   2133.21   309.0068 -85.51% [SHORTFALL]
+     srivastava_2018_trt_bs_cgrain_sc_2007   2139.95   297.9831 -86.08% [SHORTFALL]
+   srivastava_2018_trt_spmc_cgrain_sc_2007   2271.38   310.5279 -86.33% [SHORTFALL]
+srivastava_2018_trt_control_cgrain_sc_2008   1179.50   276.7606 -76.54% [SHORTFALL]
+    srivastava_2018_trt_rdf_cgrain_sc_2008   2166.91   537.3541 -75.20% [SHORTFALL]
+     srivastava_2018_trt_vc_cgrain_sc_2008   2166.91   315.5372 -85.44% [SHORTFALL]
+    srivastava_2018_trt_fym_cgrain_sc_2008   2123.10   321.1207 -84.87% [SHORTFALL]
+     srivastava_2018_trt_bs_cgrain_sc_2008   2129.84   306.6742 -85.60% [SHORTFALL]
+   srivastava_2018_trt_spmc_cgrain_sc_2008   2268.01   322.9987 -85.76% [SHORTFALL]
+srivastava_2018_trt_control_cgrain_sc_2009    835.76   256.9229 -69.26% [SHORTFALL]
+    srivastava_2018_trt_rdf_cgrain_sc_2009   1813.06   515.7620 -71.55% [SHORTFALL]
+     srivastava_2018_trt_vc_cgrain_sc_2009   1836.65   301.4711 -83.59% [SHORTFALL]
+    srivastava_2018_trt_fym_cgrain_sc_2009   1853.50   307.7874 -83.39% [SHORTFALL]
+     srivastava_2018_trt_bs_cgrain_sc_2009   1846.76   291.7196 -84.20% [SHORTFALL]
+   srivastava_2018_trt_spmc_cgrain_sc_2009   1951.23   309.8082 -84.12% [SHORTFALL]
+srivastava_2018_trt_control_cgrain_sc_2010    623.45   251.1234 -59.72% [SHORTFALL]
+    srivastava_2018_trt_rdf_cgrain_sc_2010   1718.70   518.7524 -69.82% [SHORTFALL]
+     srivastava_2018_trt_vc_cgrain_sc_2010   1819.80   300.8072 -83.47% [SHORTFALL]
+    srivastava_2018_trt_fym_cgrain_sc_2010   1850.13   307.7885 -83.36% [SHORTFALL]
+     srivastava_2018_trt_bs_cgrain_sc_2010   1833.28   290.5592 -84.15% [SHORTFALL]
+   srivastava_2018_trt_spmc_cgrain_sc_2010   1937.75   309.8738 -84.01% [SHORTFALL]
+srivastava_2018_trt_control_cgrain_sc_2011    630.19   237.3115 -62.34% [SHORTFALL]
+    srivastava_2018_trt_rdf_cgrain_sc_2011   1718.70   505.1830 -70.61% [SHORTFALL]
+     srivastava_2018_trt_vc_cgrain_sc_2011   1816.43   292.4129 -83.90% [SHORTFALL]
+    srivastava_2018_trt_fym_cgrain_sc_2011   1802.95   299.8604 -83.37% [SHORTFALL]
+     srivastava_2018_trt_bs_cgrain_sc_2011   1792.84   281.2204 -84.31% [SHORTFALL]
+   srivastava_2018_trt_spmc_cgrain_sc_2011   1846.76   302.0785 -83.64% [SHORTFALL]
+srivastava_2018_trt_control_cgrain_sc_2012    640.30   235.6340 -63.20% [SHORTFALL]
+    srivastava_2018_trt_rdf_cgrain_sc_2012   1678.26   510.3387 -69.59% [SHORTFALL]
+     srivastava_2018_trt_vc_cgrain_sc_2012   1718.70   300.5347 -82.51% [SHORTFALL]
+    srivastava_2018_trt_fym_cgrain_sc_2012   1735.55   309.5898 -82.16% [SHORTFALL]
+     srivastava_2018_trt_bs_cgrain_sc_2012   1718.70   287.7483 -83.26% [SHORTFALL]
+   srivastava_2018_trt_spmc_cgrain_sc_2012   1806.32   312.1251 -82.72% [SHORTFALL]
+srivastava_2018_trt_control_cgrain_sc_2013    539.20   211.3737 -60.80% [SHORTFALL]
+    srivastava_2018_trt_rdf_cgrain_sc_2013   1661.41   480.8412 -71.06% [SHORTFALL]
+     srivastava_2018_trt_vc_cgrain_sc_2013   1708.59   276.5875 -83.81% [SHORTFALL]
+    srivastava_2018_trt_fym_cgrain_sc_2013   1718.70   285.5546 -83.39% [SHORTFALL]
+     srivastava_2018_trt_bs_cgrain_sc_2013   1711.96   263.8277 -84.59% [SHORTFALL]
+   srivastava_2018_trt_spmc_cgrain_sc_2013   1792.84   288.0209 -83.93% [SHORTFALL]
 
 Status: FLAG - At least one row failed the delta rule.
 Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_crop`, and `target_variable` in `observations/Srivastava_2018_obs.csv`.
 
 --- Treatment fit (obs vs sim) ---
 R² cutoff (minimum for PASS): 0.50
-Paired points (n): 54
-R²: 0.1026
-RMSE: 1938.56 g C / m²
+Paired points (n): 60
+R²: 0.2518
+RMSE: 1617.82 g C / m²
 Status: FLAG - R² < 0.50 (poor obs–sim agreement).
 Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_crop`, and `target_variable` in `observations/Srivastava_2018_obs.csv`.
 
@@ -650,38 +656,38 @@ Successfully processed: 'srivastava_2018_trt_spmc_cgrain_sc_2012'
     [DEBUG] Checking Treatment Sch: TRT_CONTROL
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Srivastava_2018/Srivastava_2018_out/Srivastava_2018_TRT_CONTROL_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2013
--! WARNING: Calculation failed for 'srivastava_2018_trt_control_cgrain_sc_2013'. No data found.
+    [DEBUG] Found 1 data points in TRT_CONTROL
+Successfully processed: 'srivastava_2018_trt_control_cgrain_sc_2013'
     [WARN] Non-numeric target_crop_num 'SC' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_RDF
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Srivastava_2018/Srivastava_2018_out/Srivastava_2018_TRT_RDF_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2013
--! WARNING: Calculation failed for 'srivastava_2018_trt_rdf_cgrain_sc_2013'. No data found.
+    [DEBUG] Found 1 data points in TRT_RDF
+Successfully processed: 'srivastava_2018_trt_rdf_cgrain_sc_2013'
     [WARN] Non-numeric target_crop_num 'SC' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_VC
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Srivastava_2018/Srivastava_2018_out/Srivastava_2018_TRT_VC_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2013
--! WARNING: Calculation failed for 'srivastava_2018_trt_vc_cgrain_sc_2013'. No data found.
+    [DEBUG] Found 1 data points in TRT_VC
+Successfully processed: 'srivastava_2018_trt_vc_cgrain_sc_2013'
     [WARN] Non-numeric target_crop_num 'SC' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_FYM
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Srivastava_2018/Srivastava_2018_out/Srivastava_2018_TRT_FYM_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2013
--! WARNING: Calculation failed for 'srivastava_2018_trt_fym_cgrain_sc_2013'. No data found.
+    [DEBUG] Found 1 data points in TRT_FYM
+Successfully processed: 'srivastava_2018_trt_fym_cgrain_sc_2013'
     [WARN] Non-numeric target_crop_num 'SC' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_BS
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Srivastava_2018/Srivastava_2018_out/Srivastava_2018_TRT_BS_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2013
--! WARNING: Calculation failed for 'srivastava_2018_trt_bs_cgrain_sc_2013'. No data found.
+    [DEBUG] Found 1 data points in TRT_BS
+Successfully processed: 'srivastava_2018_trt_bs_cgrain_sc_2013'
     [WARN] Non-numeric target_crop_num 'SC' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_SPMC
     [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Srivastava_2018/Srivastava_2018_out/Srivastava_2018_TRT_SPMC_output
     [DEBUG] Sch file exists: True
-    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2013
--! WARNING: Calculation failed for 'srivastava_2018_trt_spmc_cgrain_sc_2013'. No data found.
+    [DEBUG] Found 1 data points in TRT_SPMC
+Successfully processed: 'srivastava_2018_trt_spmc_cgrain_sc_2013'
     [WARN] Non-numeric target_crop_num 'SC' ignored (expected an integer crop index).
     [DEBUG] Checking Treatment Sch: TRT_VC_GD
     [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Srivastava_2018/Srivastava_2018_out/Srivastava_2018_TRT_VC_GD_output

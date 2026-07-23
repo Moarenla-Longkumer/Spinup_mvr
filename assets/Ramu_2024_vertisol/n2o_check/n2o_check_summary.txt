@@ -12,9 +12,9 @@ Rows with zero simulated: 0
 Rows with missing simulated: 0
 Rows with invalid/missing observed (cannot compute %): 0
 
-                                     Observation  Observed  Simulated              Difference
-ramu_2024_vertisol_t1_vertisol_n2oflux_2010_2010    0.0825   816.3097 +989366.30% [OVER >50%]
-ramu_2024_vertisol_t2_vertisol_n2oflux_2010_2010    0.4000  1719.5401 +429785.02% [OVER >50%]
+                                     Observation  Observed  Simulated           Difference
+ramu_2024_vertisol_t1_vertisol_n2oflux_2010_2010      82.5   859.4732 +941.79% [OVER >50%]
+ramu_2024_vertisol_t2_vertisol_n2oflux_2010_2010     400.0  1759.0725 +339.77% [OVER >50%]
 
 Status: FLAG - At least one row failed the delta rule.
 Action: Review treatment `.sch` files and period dates (start_target_year/day, target_year/day) in `observations/Ramu_2024_vertisol_obs.csv`.
@@ -23,7 +23,7 @@ Action: Review treatment `.sch` files and period dates (start_target_year/day, t
 R² cutoff (minimum for PASS): 0.50
 Paired points (n): 2
 R²: 1.0000
-RMSE: 1345.67
+RMSE: 1106.97
 Status: PASS - R² >= 0.50 with n >= 2.
 
 
@@ -32,8 +32,8 @@ Status: Successful Run
 
 --- Output ---
 [INFO] N2O observation rows: 2
- -> t1_vertisol period 2010-161 to 2010-283... SUCCESS: sim=816.3097
- -> t2_vertisol period 2010-161 to 2010-283... SUCCESS: sim=1719.5401
+ -> t1_vertisol period 2010-161 to 2010-283... SUCCESS: obs=82.5000 sim=859.4732 (g N ha-1)
+ -> t2_vertisol period 2010-161 to 2010-283... SUCCESS: obs=400.0000 sim=1759.0725 (g N ha-1)
 
 PEST++ output written to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Ramu_2024_vertisol/output_n2o.txt'
 Averaged comparison data saved to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Ramu_2024_vertisol/averaged_n2o_comparison.csv'

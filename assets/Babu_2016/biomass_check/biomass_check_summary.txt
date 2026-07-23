@@ -12,15 +12,15 @@ Rows with missing simulated: 0
 Rows with invalid/missing observed (cannot compute %): 0
 
                          Observation  Observed  Simulated          Difference
-   babu_2016_trt_control_cgrain_gnut     285.2  27.355795 -90.41% [SHORTFALL]
-    babu_2016_trt_rdf100_cgrain_gnut     368.0  27.305850 -92.58% [SHORTFALL]
-     babu_2016_trt_rdf50_cgrain_gnut     342.0  27.305570 -92.02% [SHORTFALL]
-      babu_2016_trt_gns4_cgrain_gnut     327.6  27.222740 -91.69% [SHORTFALL]
-      babu_2016_trt_fym4_cgrain_gnut     351.6  27.299370 -92.24% [SHORTFALL]
-babu_2016_trt_rdf50_gns4_cgrain_gnut     340.0  27.223025 -91.99% [SHORTFALL]
-babu_2016_trt_rdf50_fym4_cgrain_gnut     374.8  27.305685 -92.71% [SHORTFALL]
- babu_2016_trt_rdf100_zn_cgrain_gnut     358.4  27.300725 -92.38% [SHORTFALL]
-      babu_2016_trt_fym5_cgrain_gnut     349.6  27.300725 -92.19% [SHORTFALL]
+   babu_2016_trt_control_cgrain_gnut     285.2  27.355979 -90.41% [SHORTFALL]
+    babu_2016_trt_rdf100_cgrain_gnut     368.0  27.305790 -92.58% [SHORTFALL]
+     babu_2016_trt_rdf50_cgrain_gnut     342.0  27.305580 -92.02% [SHORTFALL]
+      babu_2016_trt_gns4_cgrain_gnut     327.6  27.222485 -91.69% [SHORTFALL]
+      babu_2016_trt_fym4_cgrain_gnut     351.6  27.299625 -92.24% [SHORTFALL]
+babu_2016_trt_rdf50_gns4_cgrain_gnut     340.0  27.222740 -91.99% [SHORTFALL]
+babu_2016_trt_rdf50_fym4_cgrain_gnut     374.8  27.305655 -92.71% [SHORTFALL]
+ babu_2016_trt_rdf100_zn_cgrain_gnut     358.4  27.300890 -92.38% [SHORTFALL]
+      babu_2016_trt_fym5_cgrain_gnut     349.6  27.300960 -92.19% [SHORTFALL]
 
 Status: FLAG - At least one row failed the delta rule.
 Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_crop`, and `target_variable` in `observations/Babu_2016_obs.csv`.
@@ -28,7 +28,7 @@ Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_cro
 --- Treatment fit (obs vs sim) ---
 R² cutoff (minimum for PASS): 0.50
 Paired points (n): 9
-R²: 0.0238
+R²: 0.0237
 RMSE: 317.82 g C / m²
 Status: FLAG - R² < 0.50 (poor obs–sim agreement).
 Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_crop`, and `target_variable` in `observations/Babu_2016_obs.csv`.

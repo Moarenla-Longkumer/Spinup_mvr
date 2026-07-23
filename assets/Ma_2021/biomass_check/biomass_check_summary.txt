@@ -12,12 +12,12 @@ Rows with missing simulated: 0
 Rows with invalid/missing observed (cannot compute %): 0
 
                Observation   Observed  Simulated          Difference
-ma_2021_ck_cgrain_cot_2017 159.024390    93.7884 -41.02% [SHORTFALL]
- ma_2021_s_cgrain_cot_2017 182.439024    91.1267 -50.05% [SHORTFALL]
-ma_2021_si_cgrain_cot_2017 173.658537    91.1267 -47.53% [SHORTFALL]
-ma_2021_sm_cgrain_cot_2017 175.609756    91.1267 -48.11% [SHORTFALL]
-ma_2021_sb_cgrain_cot_2017 166.829268    99.0591 -40.62% [SHORTFALL]
-ma_2021_sb_cgrain_cot_2018 147.317073    93.9283 -36.24% [SHORTFALL]
+ma_2021_ck_cgrain_cot_2017 159.024390    91.4970 -42.46% [SHORTFALL]
+ ma_2021_s_cgrain_cot_2017 182.439024    90.2333 -50.54% [SHORTFALL]
+ma_2021_si_cgrain_cot_2017 173.658537    90.2333 -48.04% [SHORTFALL]
+ma_2021_sm_cgrain_cot_2017 175.609756    90.2333 -48.62% [SHORTFALL]
+ma_2021_sb_cgrain_cot_2017 166.829268    98.4416 -40.99% [SHORTFALL]
+ma_2021_sb_cgrain_cot_2018 147.317073    93.9669 -36.21% [SHORTFALL]
 
 Status: FLAG - At least one row failed the delta rule.
 Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_crop`, and `target_variable` in `observations/Ma_2021_obs.csv`.
@@ -25,8 +25,8 @@ Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_cro
 --- Treatment fit (obs vs sim) ---
 R² cutoff (minimum for PASS): 0.50
 Paired points (n): 6
-R²: 0.1831
-RMSE: 75.26 g C / m²
+R²: 0.1920
+RMSE: 76.19 g C / m²
 Status: FLAG - R² < 0.50 (poor obs–sim agreement).
 Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_crop`, and `target_variable` in `observations/Ma_2021_obs.csv`.
 

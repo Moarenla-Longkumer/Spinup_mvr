@@ -1,41 +1,40 @@
 SOMSC Check Summary for Site: Bhattacharya_2023
 
-RESULT: OK for Calibration - Base SOMSC meets or exceeds SoilGrids observation.
+RESULT: Model NEEDS INVESTIGATION - Base SOMSC is below SoilGrids observation (-84.44%).
 
 --- Spinup Analysis ---
-Initial SOMSC (Year 0): 1,877.77 g C / m²
-Change during Equilibrium Phase: +411.94 g C / m²
-Change during Base Phase: +1,271.38 g C / m²
-Final SOMSC at end of Base Phase: 3,601.26 g C / m²
+Initial SOMSC (Year 0): 1,836.98 g C / m²
+Change during Equilibrium Phase: +182.68 g C / m²
+Change during Base Phase: -1,538.62 g C / m²
+Final SOMSC at end of Base Phase: 517.93 g C / m²
 
 --- SoilGrids Comparison ---
 SoilGrids Observed Value: 3,327.95 g C / m²
-Model is 8.21% higher than observation.
-(Difference: +273.31 g C / m²)
+Model is 84.44% lower than observation.
+(Difference: -2,810.02 g C / m²)
 
 Rule: FAIL if model < observation; PASS if model >= observation. Any positive gap passes (no upper limit).
 
 --- Treatment SOMSC Change Summary ---
 Source: soilc.out (som1c(2) + som2c(2) + som3c)
 Treatments assessed (n): 4
-Experiments with SOMSC increase: 0, SOMSC decrease: 4
+Experiments with SOMSC increase: 3, SOMSC decrease: 1
 
 SOMSC Increase (g C / m²):
-  (none)
+  + CT R+ (+18.69)
+  + NT R+ (+29.74)
+  + NT R0 (+13.42)
 
 SOMSC Decrease (g C / m²):
-  - CT R+ (-183.13)
-  - CT R0 (-234.37)
-  - NT R+ (-28.69)
-  - NT R0 (-57.07)
+  - CT R0 (-12.71)
 
 --- Experimental Analysis ---
-'bhattacharya_2023_ct r+_somsc' Change: -183.13 g C / m² (End value: 3,144.79)
-'bhattacharya_2023_ct r0_somsc' Change: -234.37 g C / m² (End value: 3,093.54)
-'bhattacharya_2023_nt r+_somsc' Change: -28.69 g C / m² (End value: 3,299.22)
-'bhattacharya_2023_nt r0_somsc' Change: -57.07 g C / m² (End value: 3,270.84)
+'bhattacharya_2023_ct r+_somsc' Change: +18.69 g C / m² (End value: 3,346.64)
+'bhattacharya_2023_ct r0_somsc' Change: -12.71 g C / m² (End value: 3,315.25)
+'bhattacharya_2023_nt r+_somsc' Change: +29.74 g C / m² (End value: 3,357.70)
+'bhattacharya_2023_nt r0_somsc' Change: +13.42 g C / m² (End value: 3,341.38)
 
-Average SOMSC at end of all experimental phases: 3,202.10 g C / m²
+Average SOMSC at end of all experimental phases: 3,340.24 g C / m²
 
 --- Calibration Script Test ---
 Status: Successful Run

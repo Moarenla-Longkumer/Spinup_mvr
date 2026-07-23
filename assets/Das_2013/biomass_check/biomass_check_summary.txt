@@ -1,0 +1,643 @@
+Biomass Check Summary for Site: Das_2013
+
+RESULT: NEEDS INVESTIGATION - Model below observation and/or invalid comparison rows (see Point-wise delta).
+
+--- Point-wise delta (obs vs sim) ---
+Rule: FAIL if simulated < observed (percent_diff < 0); PASS if simulated >= observed. Any positive gap passes (no upper limit).
+Rows in comparison file (n): 32
+Rows passing delta rule (sim >= obs): 1
+Rows with shortfall (sim < obs): 31
+Rows with zero simulated: 0
+Rows with missing simulated: 0
+Rows with invalid/missing observed (cannot compute %): 0
+
+                      Observation  Observed  Simulated          Difference
+          das_2013_ctf_aglivc_cot     299.2 268.851717 -10.14% [SHORTFALL]
+          das_2013_ctb_aglivc_cot     314.8 268.851717 -14.60% [SHORTFALL]
+          das_2013_ztf_aglivc_cot     274.4 302.205792             +10.13%
+          das_2013_ztb_aglivc_cot     303.6 287.003358  -5.47% [SHORTFALL]
+         das_2013_nres_aglivc_cot     274.4 267.087267  -2.66% [SHORTFALL]
+        das_2013_cmres_aglivc_cot     293.2 271.464267  -7.41% [SHORTFALL]
+         das_2013_wres_aglivc_cot     302.4 287.633033  -4.88% [SHORTFALL]
+      das_2013_cm_wres_aglivc_cot     321.6 294.963508  -8.28% [SHORTFALL]
+      das_2013_ctf_aglivc_c6_2011     473.6 207.301500 -56.23% [SHORTFALL]
+      das_2013_ctb_aglivc_c6_2011     547.6 207.301500 -62.14% [SHORTFALL]
+      das_2013_ztf_aglivc_c6_2011     516.4 273.635475 -47.01% [SHORTFALL]
+      das_2013_ztb_aglivc_c6_2011     546.4 261.672850 -52.11% [SHORTFALL]
+     das_2013_nres_aglivc_c6_2011     501.2 199.829775 -60.13% [SHORTFALL]
+    das_2013_cmres_aglivc_c6_2011     490.4 213.283675 -56.51% [SHORTFALL]
+     das_2013_wres_aglivc_c6_2011     525.6 250.877767 -52.27% [SHORTFALL]
+  das_2013_cm_wres_aglivc_c6_2011     567.2 272.367825 -51.98% [SHORTFALL]
+        das_2013_ctf_aglivc_sw3eg     452.4 352.036500 -22.18% [SHORTFALL]
+        das_2013_ctb_aglivc_sw3eg     433.6 352.036500 -18.81% [SHORTFALL]
+        das_2013_ztf_aglivc_sw3eg     435.6 328.864669 -24.50% [SHORTFALL]
+        das_2013_ztb_aglivc_sw3eg     412.4 333.162638 -19.21% [SHORTFALL]
+       das_2013_nres_aglivc_sw3eg     403.2 348.393681 -13.59% [SHORTFALL]
+      das_2013_cmres_aglivc_sw3eg     436.0 331.291100 -24.02% [SHORTFALL]
+       das_2013_wres_aglivc_sw3eg     438.4 355.915217 -18.81% [SHORTFALL]
+    das_2013_cm_wres_aglivc_sw3eg     456.4 335.212625 -26.55% [SHORTFALL]
+    das_2013_ctf_aglivc_lent_2012      80.4   3.435100 -95.73% [SHORTFALL]
+    das_2013_ctb_aglivc_lent_2012      79.6   3.435100 -95.68% [SHORTFALL]
+    das_2013_ztf_aglivc_lent_2012      78.0   3.435100 -95.60% [SHORTFALL]
+    das_2013_ztb_aglivc_lent_2012      80.8   3.435100 -95.75% [SHORTFALL]
+   das_2013_nres_aglivc_lent_2012      64.8   3.435100 -94.70% [SHORTFALL]
+  das_2013_cmres_aglivc_lent_2012      85.2   3.435100 -95.97% [SHORTFALL]
+   das_2013_wres_aglivc_lent_2012      82.8   3.435100 -95.85% [SHORTFALL]
+das_2013_cm_wres_aglivc_lent_2012      86.0   3.435100 -96.01% [SHORTFALL]
+
+Status: FLAG - At least one row failed the delta rule.
+Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_crop`, and `target_variable` in `observations/Das_2013_obs.csv`.
+
+--- Treatment fit (obs vs sim) ---
+R² cutoff (minimum for PASS): 0.50
+Paired points (n): 32
+R²: 0.6248
+RMSE: 156.02 g C / m²
+Status: PASS - R² >= 0.50 with n >= 2.
+
+
+--- Biomass Extraction Script ---
+Status: Successful Run
+
+--- Output ---
+--- Script started (with upgraded functions). ---
+[DEBUG] Observation Columns Detected: ['site_name', 'treatment_name', 'treatment_sch_file_name', 'observation_name', 'observation_description', 'observation_type', 'target_variable', 'target_crop', 'target_crop_num', 'depth', 'target_year', 'target_day', 'value', 'units', 'start_target_year', 'start_target_day']
+[DEBUG] Rows remaining after filtering: 32
+    [WARN] Non-numeric target_crop_num 'COT' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: CTF_NRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTF_NRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 3 data points in CTF_NRES
+    [DEBUG] Checking Treatment Sch: CTF_CMRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTF_CMRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 3 data points in CTF_CMRES
+    [DEBUG] Checking Treatment Sch: CTF_WRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTF_WRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 3 data points in CTF_WRES
+    [DEBUG] Checking Treatment Sch: CTF_CM_WRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTF_CM_WRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 3 data points in CTF_CM_WRES
+Successfully processed: 'das_2013_ctf_aglivc_cot'
+    [WARN] Non-numeric target_crop_num 'COT' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: CTB_CM_WRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTB_CM_WRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 3 data points in CTB_CM_WRES
+    [DEBUG] Checking Treatment Sch: CTB_WRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTB_WRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 3 data points in CTB_WRES
+    [DEBUG] Checking Treatment Sch: CTB_CMRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTB_CMRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 3 data points in CTB_CMRES
+    [DEBUG] Checking Treatment Sch: CTB_NRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTB_NRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 3 data points in CTB_NRES
+Successfully processed: 'das_2013_ctb_aglivc_cot'
+    [WARN] Non-numeric target_crop_num 'COT' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: ZTF_NRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_ZTF_NRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 3 data points in ZTF_NRES
+    [DEBUG] Checking Treatment Sch: ZTF_CMRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_ZTF_CMRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 3 data points in ZTF_CMRES
+    [DEBUG] Checking Treatment Sch: ZTF_WRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_ZTF_WRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 3 data points in ZTF_WRES
+    [DEBUG] Checking Treatment Sch: ZTF_CM_WRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_ZTF_CM_WRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 3 data points in ZTF_CM_WRES
+Successfully processed: 'das_2013_ztf_aglivc_cot'
+    [WARN] Non-numeric target_crop_num 'COT' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: ZTB_NRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_ZTB_NRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 3 data points in ZTB_NRES
+    [DEBUG] Checking Treatment Sch: ZTB_CMRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_ZTB_CMRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 3 data points in ZTB_CMRES
+    [DEBUG] Checking Treatment Sch: ZTB_WRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_ZTB_WRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 3 data points in ZTB_WRES
+    [DEBUG] Checking Treatment Sch: ZTB_CM_WRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_ZTB_CM_WRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 3 data points in ZTB_CM_WRES
+Successfully processed: 'das_2013_ztb_aglivc_cot'
+    [WARN] Non-numeric target_crop_num 'COT' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: CTB_NRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTB_NRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 3 data points in CTB_NRES
+    [DEBUG] Checking Treatment Sch: CTF_NRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTF_NRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 3 data points in CTF_NRES
+    [DEBUG] Checking Treatment Sch: ZTB_NRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_ZTB_NRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 3 data points in ZTB_NRES
+    [DEBUG] Checking Treatment Sch: ZTF_NRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_ZTF_NRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 3 data points in ZTF_NRES
+Successfully processed: 'das_2013_nres_aglivc_cot'
+    [WARN] Non-numeric target_crop_num 'COT' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: CTF_CMRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTF_CMRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 3 data points in CTF_CMRES
+    [DEBUG] Checking Treatment Sch: ZTB_CMRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_ZTB_CMRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 3 data points in ZTB_CMRES
+    [DEBUG] Checking Treatment Sch: ZTF_CMRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_ZTF_CMRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 3 data points in ZTF_CMRES
+    [DEBUG] Checking Treatment Sch: CTB_CMRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTB_CMRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 3 data points in CTB_CMRES
+Successfully processed: 'das_2013_cmres_aglivc_cot'
+    [WARN] Non-numeric target_crop_num 'COT' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: CM_WRES
+    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CM_WRES_output
+    [DEBUG] Sch file exists: False
+    [DEBUG] Checking Treatment Sch: CTB_WRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTB_WRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 3 data points in CTB_WRES
+    [DEBUG] Checking Treatment Sch: CTF_WRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTF_WRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 3 data points in CTF_WRES
+    [DEBUG] Checking Treatment Sch: ZTB_WRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_ZTB_WRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 3 data points in ZTB_WRES
+Successfully processed: 'das_2013_wres_aglivc_cot'
+    [WARN] Non-numeric target_crop_num 'COT' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: CTB_CM_WRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTB_CM_WRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 3 data points in CTB_CM_WRES
+    [DEBUG] Checking Treatment Sch: CTF_CM_WRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTF_CM_WRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 3 data points in CTF_CM_WRES
+    [DEBUG] Checking Treatment Sch: ZTB_CM_WRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_ZTB_CM_WRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 3 data points in ZTB_CM_WRES
+    [DEBUG] Checking Treatment Sch: ZTF_CM_WRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_ZTF_CM_WRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 3 data points in ZTF_CM_WRES
+Successfully processed: 'das_2013_cm_wres_aglivc_cot'
+    [WARN] Non-numeric target_crop_num 'C6' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: CTF_NRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTF_NRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in CTF_NRES
+    [DEBUG] Checking Treatment Sch: CTF_CMRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTF_CMRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in CTF_CMRES
+    [DEBUG] Checking Treatment Sch: CTF_WRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTF_WRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in CTF_WRES
+    [DEBUG] Checking Treatment Sch: CTF_CM_WRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTF_CM_WRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in CTF_CM_WRES
+Successfully processed: 'das_2013_ctf_aglivc_c6_2011'
+    [WARN] Non-numeric target_crop_num 'C6' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: CTB_CM_WRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTB_CM_WRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in CTB_CM_WRES
+    [DEBUG] Checking Treatment Sch: CTB_WRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTB_WRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in CTB_WRES
+    [DEBUG] Checking Treatment Sch: CTB_CMRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTB_CMRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in CTB_CMRES
+    [DEBUG] Checking Treatment Sch: CTB_NRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTB_NRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in CTB_NRES
+Successfully processed: 'das_2013_ctb_aglivc_c6_2011'
+    [WARN] Non-numeric target_crop_num 'C6' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: ZTF_NRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_ZTF_NRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in ZTF_NRES
+    [DEBUG] Checking Treatment Sch: ZTF_CMRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_ZTF_CMRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in ZTF_CMRES
+    [DEBUG] Checking Treatment Sch: ZTF_WRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_ZTF_WRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in ZTF_WRES
+    [DEBUG] Checking Treatment Sch: ZTF_CM_WRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_ZTF_CM_WRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in ZTF_CM_WRES
+Successfully processed: 'das_2013_ztf_aglivc_c6_2011'
+    [WARN] Non-numeric target_crop_num 'C6' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: ZTB_NRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_ZTB_NRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in ZTB_NRES
+    [DEBUG] Checking Treatment Sch: ZTB_CMRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_ZTB_CMRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in ZTB_CMRES
+    [DEBUG] Checking Treatment Sch: ZTB_WRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_ZTB_WRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in ZTB_WRES
+    [DEBUG] Checking Treatment Sch: ZTB_CM_WRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_ZTB_CM_WRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in ZTB_CM_WRES
+Successfully processed: 'das_2013_ztb_aglivc_c6_2011'
+    [WARN] Non-numeric target_crop_num 'C6' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: CTB_NRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTB_NRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in CTB_NRES
+    [DEBUG] Checking Treatment Sch: CTF_NRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTF_NRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in CTF_NRES
+    [DEBUG] Checking Treatment Sch: ZTB_NRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_ZTB_NRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in ZTB_NRES
+    [DEBUG] Checking Treatment Sch: ZTF_NRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_ZTF_NRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in ZTF_NRES
+Successfully processed: 'das_2013_nres_aglivc_c6_2011'
+    [WARN] Non-numeric target_crop_num 'C6' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: CTF_CMRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTF_CMRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in CTF_CMRES
+    [DEBUG] Checking Treatment Sch: ZTB_CMRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_ZTB_CMRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in ZTB_CMRES
+    [DEBUG] Checking Treatment Sch: ZTF_CMRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_ZTF_CMRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in ZTF_CMRES
+    [DEBUG] Checking Treatment Sch: CTB_CMRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTB_CMRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in CTB_CMRES
+Successfully processed: 'das_2013_cmres_aglivc_c6_2011'
+    [WARN] Non-numeric target_crop_num 'C6' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: CM_WRES
+    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CM_WRES_output
+    [DEBUG] Sch file exists: False
+    [DEBUG] Checking Treatment Sch: CTB_WRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTB_WRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in CTB_WRES
+    [DEBUG] Checking Treatment Sch: CTF_WRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTF_WRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in CTF_WRES
+    [DEBUG] Checking Treatment Sch: ZTB_WRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_ZTB_WRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in ZTB_WRES
+Successfully processed: 'das_2013_wres_aglivc_c6_2011'
+    [WARN] Non-numeric target_crop_num 'C6' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: CTB_CM_WRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTB_CM_WRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in CTB_CM_WRES
+    [DEBUG] Checking Treatment Sch: CTF_CM_WRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTF_CM_WRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in CTF_CM_WRES
+    [DEBUG] Checking Treatment Sch: ZTB_CM_WRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_ZTB_CM_WRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in ZTB_CM_WRES
+    [DEBUG] Checking Treatment Sch: ZTF_CM_WRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_ZTF_CM_WRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in ZTF_CM_WRES
+Successfully processed: 'das_2013_cm_wres_aglivc_c6_2011'
+    [WARN] Non-numeric target_crop_num 'SW3EG' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: CTF_NRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTF_NRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 4 data points in CTF_NRES
+    [DEBUG] Checking Treatment Sch: CTF_CMRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTF_CMRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 4 data points in CTF_CMRES
+    [DEBUG] Checking Treatment Sch: CTF_WRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTF_WRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 4 data points in CTF_WRES
+    [DEBUG] Checking Treatment Sch: CTF_CM_WRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTF_CM_WRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 4 data points in CTF_CM_WRES
+Successfully processed: 'das_2013_ctf_aglivc_sw3eg'
+    [WARN] Non-numeric target_crop_num 'SW3EG' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: CTB_CM_WRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTB_CM_WRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 4 data points in CTB_CM_WRES
+    [DEBUG] Checking Treatment Sch: CTB_WRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTB_WRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 4 data points in CTB_WRES
+    [DEBUG] Checking Treatment Sch: CTB_CMRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTB_CMRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 4 data points in CTB_CMRES
+    [DEBUG] Checking Treatment Sch: CTB_NRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTB_NRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 4 data points in CTB_NRES
+Successfully processed: 'das_2013_ctb_aglivc_sw3eg'
+    [WARN] Non-numeric target_crop_num 'SW3EG' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: ZTF_NRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_ZTF_NRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 4 data points in ZTF_NRES
+    [DEBUG] Checking Treatment Sch: ZTF_CMRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_ZTF_CMRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 4 data points in ZTF_CMRES
+    [DEBUG] Checking Treatment Sch: ZTF_WRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_ZTF_WRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 4 data points in ZTF_WRES
+    [DEBUG] Checking Treatment Sch: ZTF_CM_WRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_ZTF_CM_WRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 4 data points in ZTF_CM_WRES
+Successfully processed: 'das_2013_ztf_aglivc_sw3eg'
+    [WARN] Non-numeric target_crop_num 'SW3EG' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: ZTB_NRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_ZTB_NRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 4 data points in ZTB_NRES
+    [DEBUG] Checking Treatment Sch: ZTB_CMRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_ZTB_CMRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 4 data points in ZTB_CMRES
+    [DEBUG] Checking Treatment Sch: ZTB_WRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_ZTB_WRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 4 data points in ZTB_WRES
+    [DEBUG] Checking Treatment Sch: ZTB_CM_WRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_ZTB_CM_WRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 4 data points in ZTB_CM_WRES
+Successfully processed: 'das_2013_ztb_aglivc_sw3eg'
+    [WARN] Non-numeric target_crop_num 'SW3EG' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: CTB_NRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTB_NRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 4 data points in CTB_NRES
+    [DEBUG] Checking Treatment Sch: CTF_NRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTF_NRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 4 data points in CTF_NRES
+    [DEBUG] Checking Treatment Sch: ZTB_NRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_ZTB_NRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 4 data points in ZTB_NRES
+    [DEBUG] Checking Treatment Sch: ZTF_NRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_ZTF_NRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 4 data points in ZTF_NRES
+Successfully processed: 'das_2013_nres_aglivc_sw3eg'
+    [WARN] Non-numeric target_crop_num 'SW3EG' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: CTF_CMRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTF_CMRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 4 data points in CTF_CMRES
+    [DEBUG] Checking Treatment Sch: ZTB_CMRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_ZTB_CMRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 4 data points in ZTB_CMRES
+    [DEBUG] Checking Treatment Sch: ZTF_CMRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_ZTF_CMRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 4 data points in ZTF_CMRES
+    [DEBUG] Checking Treatment Sch: CTB_CMRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTB_CMRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 4 data points in CTB_CMRES
+Successfully processed: 'das_2013_cmres_aglivc_sw3eg'
+    [WARN] Non-numeric target_crop_num 'SW3EG' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: CM_WRES
+    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CM_WRES_output
+    [DEBUG] Sch file exists: False
+    [DEBUG] Checking Treatment Sch: CTB_WRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTB_WRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 4 data points in CTB_WRES
+    [DEBUG] Checking Treatment Sch: CTF_WRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTF_WRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 4 data points in CTF_WRES
+    [DEBUG] Checking Treatment Sch: ZTB_WRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_ZTB_WRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 4 data points in ZTB_WRES
+Successfully processed: 'das_2013_wres_aglivc_sw3eg'
+    [WARN] Non-numeric target_crop_num 'SW3EG' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: CTB_CM_WRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTB_CM_WRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 4 data points in CTB_CM_WRES
+    [DEBUG] Checking Treatment Sch: CTF_CM_WRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTF_CM_WRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 4 data points in CTF_CM_WRES
+    [DEBUG] Checking Treatment Sch: ZTB_CM_WRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_ZTB_CM_WRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 4 data points in ZTB_CM_WRES
+    [DEBUG] Checking Treatment Sch: ZTF_CM_WRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_ZTF_CM_WRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 4 data points in ZTF_CM_WRES
+Successfully processed: 'das_2013_cm_wres_aglivc_sw3eg'
+    [WARN] Non-numeric target_crop_num 'LENT' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: CTF_NRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTF_NRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in CTF_NRES
+    [DEBUG] Checking Treatment Sch: CTF_CMRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTF_CMRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in CTF_CMRES
+    [DEBUG] Checking Treatment Sch: CTF_WRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTF_WRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in CTF_WRES
+    [DEBUG] Checking Treatment Sch: CTF_CM_WRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTF_CM_WRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in CTF_CM_WRES
+Successfully processed: 'das_2013_ctf_aglivc_lent_2012'
+    [WARN] Non-numeric target_crop_num 'LENT' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: CTB_CM_WRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTB_CM_WRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in CTB_CM_WRES
+    [DEBUG] Checking Treatment Sch: CTB_WRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTB_WRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in CTB_WRES
+    [DEBUG] Checking Treatment Sch: CTB_CMRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTB_CMRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in CTB_CMRES
+    [DEBUG] Checking Treatment Sch: CTB_NRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTB_NRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in CTB_NRES
+Successfully processed: 'das_2013_ctb_aglivc_lent_2012'
+    [WARN] Non-numeric target_crop_num 'LENT' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: ZTF_NRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_ZTF_NRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in ZTF_NRES
+    [DEBUG] Checking Treatment Sch: ZTF_CMRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_ZTF_CMRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in ZTF_CMRES
+    [DEBUG] Checking Treatment Sch: ZTF_WRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_ZTF_WRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in ZTF_WRES
+    [DEBUG] Checking Treatment Sch: ZTF_CM_WRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_ZTF_CM_WRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in ZTF_CM_WRES
+Successfully processed: 'das_2013_ztf_aglivc_lent_2012'
+    [WARN] Non-numeric target_crop_num 'LENT' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: ZTB_NRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_ZTB_NRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in ZTB_NRES
+    [DEBUG] Checking Treatment Sch: ZTB_CMRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_ZTB_CMRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in ZTB_CMRES
+    [DEBUG] Checking Treatment Sch: ZTB_WRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_ZTB_WRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in ZTB_WRES
+    [DEBUG] Checking Treatment Sch: ZTB_CM_WRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_ZTB_CM_WRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in ZTB_CM_WRES
+Successfully processed: 'das_2013_ztb_aglivc_lent_2012'
+    [WARN] Non-numeric target_crop_num 'LENT' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: CTB_NRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTB_NRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in CTB_NRES
+    [DEBUG] Checking Treatment Sch: CTF_NRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTF_NRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in CTF_NRES
+    [DEBUG] Checking Treatment Sch: ZTB_NRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_ZTB_NRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in ZTB_NRES
+    [DEBUG] Checking Treatment Sch: ZTF_NRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_ZTF_NRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in ZTF_NRES
+Successfully processed: 'das_2013_nres_aglivc_lent_2012'
+    [WARN] Non-numeric target_crop_num 'LENT' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: CTF_CMRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTF_CMRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in CTF_CMRES
+    [DEBUG] Checking Treatment Sch: ZTB_CMRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_ZTB_CMRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in ZTB_CMRES
+    [DEBUG] Checking Treatment Sch: ZTF_CMRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_ZTF_CMRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in ZTF_CMRES
+    [DEBUG] Checking Treatment Sch: CTB_CMRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTB_CMRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in CTB_CMRES
+Successfully processed: 'das_2013_cmres_aglivc_lent_2012'
+    [WARN] Non-numeric target_crop_num 'LENT' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: CM_WRES
+    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CM_WRES_output
+    [DEBUG] Sch file exists: False
+    [DEBUG] Checking Treatment Sch: CTB_WRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTB_WRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in CTB_WRES
+    [DEBUG] Checking Treatment Sch: CTF_WRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTF_WRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in CTF_WRES
+    [DEBUG] Checking Treatment Sch: ZTB_WRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_ZTB_WRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in ZTB_WRES
+Successfully processed: 'das_2013_wres_aglivc_lent_2012'
+    [WARN] Non-numeric target_crop_num 'LENT' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: CTB_CM_WRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTB_CM_WRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in CTB_CM_WRES
+    [DEBUG] Checking Treatment Sch: CTF_CM_WRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_CTF_CM_WRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in CTF_CM_WRES
+    [DEBUG] Checking Treatment Sch: ZTB_CM_WRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_ZTB_CM_WRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in ZTB_CM_WRES
+    [DEBUG] Checking Treatment Sch: ZTF_CM_WRES
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/Das_2013_out/Das_2013_ZTF_CM_WRES_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in ZTF_CM_WRES
+Successfully processed: 'das_2013_cm_wres_aglivc_lent_2012'
+
+PEST++ output file written to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/output_biomass.txt'
+Raw simulated data points saved to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/raw_simulated_points.csv'
+Averaged comparison data saved to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/averaged_biomass_comparison.csv'
+Plot saved to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Das_2013/observed_vs_modeled_biomass.png'
+--- Script finished. ---

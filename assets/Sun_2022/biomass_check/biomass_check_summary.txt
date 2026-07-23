@@ -12,20 +12,20 @@ Rows with missing simulated: 0
 Rows with invalid/missing observed (cannot compute %): 0
 
                    Observation  Observed  Simulated          Difference
-sun_2022_sc_n0_cgrain_cot_2018 161.00645    49.7558 -69.10% [SHORTFALL]
-sun_2022_sc_n1_cgrain_cot_2018 174.21800   104.3546 -40.10% [SHORTFALL]
-sun_2022_sc_n2_cgrain_cot_2018 176.81620   110.4675 -37.52% [SHORTFALL]
-sun_2022_sc_n3_cgrain_cot_2018 183.19840   115.3169 -37.05% [SHORTFALL]
-sun_2022_fo_n1_cgrain_cot_2018 184.83465   108.6561 -41.21% [SHORTFALL]
-sun_2022_fo_n2_cgrain_cot_2018 186.98625   113.5430 -39.28% [SHORTFALL]
-sun_2022_fo_n3_cgrain_cot_2018 185.56615   118.3376 -36.23% [SHORTFALL]
-sun_2022_sc_n0_cgrain_cot_2019 199.56970    44.9520 -77.48% [SHORTFALL]
-sun_2022_sc_n1_cgrain_cot_2019 219.24705   106.1883 -51.57% [SHORTFALL]
-sun_2022_sc_n2_cgrain_cot_2019 224.35050   112.3999 -49.90% [SHORTFALL]
-sun_2022_sc_n3_cgrain_cot_2019 237.42455   119.2522 -49.77% [SHORTFALL]
-sun_2022_fo_n1_cgrain_cot_2019 229.80375   106.4928 -53.66% [SHORTFALL]
-sun_2022_fo_n2_cgrain_cot_2019 239.18125   113.1008 -52.71% [SHORTFALL]
-sun_2022_fo_n3_cgrain_cot_2019 241.72555   120.0112 -50.35% [SHORTFALL]
+sun_2022_sc_n0_cgrain_cot_2018 161.00645    50.2542 -68.79% [SHORTFALL]
+sun_2022_sc_n1_cgrain_cot_2018 174.21800   108.4444 -37.75% [SHORTFALL]
+sun_2022_sc_n2_cgrain_cot_2018 176.81620   113.9746 -35.54% [SHORTFALL]
+sun_2022_sc_n3_cgrain_cot_2018 183.19840   118.4239 -35.36% [SHORTFALL]
+sun_2022_fo_n1_cgrain_cot_2018 184.83465   108.1348 -41.50% [SHORTFALL]
+sun_2022_fo_n2_cgrain_cot_2018 186.98625   114.6970 -38.66% [SHORTFALL]
+sun_2022_fo_n3_cgrain_cot_2018 185.56615   119.1916 -35.77% [SHORTFALL]
+sun_2022_sc_n0_cgrain_cot_2019 199.56970    46.0609 -76.92% [SHORTFALL]
+sun_2022_sc_n1_cgrain_cot_2019 219.24705   107.2840 -51.07% [SHORTFALL]
+sun_2022_sc_n2_cgrain_cot_2019 224.35050   113.0171 -49.62% [SHORTFALL]
+sun_2022_sc_n3_cgrain_cot_2019 237.42455   119.3491 -49.73% [SHORTFALL]
+sun_2022_fo_n1_cgrain_cot_2019 229.80375   107.4620 -53.24% [SHORTFALL]
+sun_2022_fo_n2_cgrain_cot_2019 239.18125   113.4417 -52.57% [SHORTFALL]
+sun_2022_fo_n3_cgrain_cot_2019 241.72555   119.8274 -50.43% [SHORTFALL]
 
 Status: FLAG - At least one row failed the delta rule.
 Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_crop`, and `target_variable` in `observations/Sun_2022_obs.csv`.
@@ -33,8 +33,8 @@ Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_cro
 --- Treatment fit (obs vs sim) ---
 R² cutoff (minimum for PASS): 0.50
 Paired points (n): 14
-R²: 0.1482
-RMSE: 103.88 g C / m²
+R²: 0.1254
+RMSE: 102.93 g C / m²
 Status: FLAG - R² < 0.50 (poor obs–sim agreement).
 Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_crop`, and `target_variable` in `observations/Sun_2022_obs.csv`.
 

@@ -13,13 +13,13 @@ Rows with missing simulated: 0
 Rows with invalid/missing observed (cannot compute %): 0
 
                          Observation  Observed   Simulated             Difference
-   parihar_2018_pb_n2oflux_2012_2013     28.27 2885.273325 +10106.13% [OVER >50%]
-   parihar_2018_zt_n2oflux_2012_2013     28.26 2616.364275  +9158.19% [OVER >50%]
-   parihar_2018_ct_n2oflux_2012_2013     22.08 3488.324950 +15698.57% [OVER >50%]
- parihar_2018_mwmb_n2oflux_2012_2013      4.07 3251.401900 +79787.02% [OVER >50%]
-  parihar_2018_mcs_n2oflux_2012_2013      4.28 2150.432333 +50143.75% [OVER >50%]
-parihar_2018_mmumb_n2oflux_2012_2013      4.28 3226.165133 +75277.69% [OVER >50%]
-  parihar_2018_mms_n2oflux_2012_2013      4.58 3358.617367 +73232.26% [OVER >50%]
+   parihar_2018_pb_n2oflux_2012_2013     28.27 2587.934625  +9054.35% [OVER >50%]
+   parihar_2018_zt_n2oflux_2012_2013     28.26 2452.863075  +8579.63% [OVER >50%]
+   parihar_2018_ct_n2oflux_2012_2013     22.08 2809.876625 +12625.89% [OVER >50%]
+ parihar_2018_mwmb_n2oflux_2012_2013      4.07 2833.841567 +69527.56% [OVER >50%]
+  parihar_2018_mcs_n2oflux_2012_2013      4.28 1894.652400 +44167.58% [OVER >50%]
+parihar_2018_mmumb_n2oflux_2012_2013      4.28 2783.046233 +64924.44% [OVER >50%]
+  parihar_2018_mms_n2oflux_2012_2013      4.58 2956.025567 +64442.04% [OVER >50%]
 
 Status: FLAG - At least one row failed the delta rule.
 Action: Review treatment `.sch` files and period dates (start_target_year/day, target_year/day) in `observations/Parihar_2018_obs.csv`.
@@ -27,8 +27,8 @@ Action: Review treatment `.sch` files and period dates (start_target_year/day, t
 --- Treatment fit (obs vs sim) ---
 R² cutoff (minimum for PASS): 0.50
 Paired points (n): 7
-R²: 0.0077
-RMSE: 3015.60
+R²: 0.0020
+RMSE: 2624.50
 Status: FLAG - R² < 0.50.
 Action: Review `.sch` files and period dates in `observations/Parihar_2018_obs.csv`.
 
@@ -38,13 +38,13 @@ Status: Successful Run
 
 --- Output ---
 [INFO] N2O observation rows: 7
- -> pb period 2012-188 to 2013-187... SUCCESS: sim=2885.2733
- -> zt period 2012-188 to 2013-187... SUCCESS: sim=2616.3643
- -> ct period 2012-188 to 2013-187... SUCCESS: sim=3488.3250
- -> mwmb period 2012-188 to 2013-187... SUCCESS: sim=3251.4019
- -> mcs period 2012-188 to 2013-187... SUCCESS: sim=2150.4323
- -> mmumb period 2012-188 to 2013-187... SUCCESS: sim=3226.1651
- -> mms period 2012-188 to 2013-187... SUCCESS: sim=3358.6174
+ -> pb period 2012-188 to 2013-187... SUCCESS: obs=28.2700 sim=2587.9346 (g N ha-1)
+ -> zt period 2012-188 to 2013-187... SUCCESS: obs=28.2600 sim=2452.8631 (g N ha-1)
+ -> ct period 2012-188 to 2013-187... SUCCESS: obs=22.0800 sim=2809.8766 (g N ha-1)
+ -> mwmb period 2012-188 to 2013-187... SUCCESS: obs=4.0700 sim=2833.8416 (g N ha-1)
+ -> mcs period 2012-188 to 2013-187... SUCCESS: obs=4.2800 sim=1894.6524 (g N ha-1)
+ -> mmumb period 2012-188 to 2013-187... SUCCESS: obs=4.2800 sim=2783.0462 (g N ha-1)
+ -> mms period 2012-188 to 2013-187... SUCCESS: obs=4.5800 sim=2956.0256 (g N ha-1)
 
 PEST++ output written to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Parihar_2018/output_n2o.txt'
 Averaged comparison data saved to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Parihar_2018/averaged_n2o_comparison.csv'

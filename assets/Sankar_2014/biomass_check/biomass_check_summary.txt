@@ -5,181 +5,181 @@ RESULT: NEEDS INVESTIGATION - Model below observation and/or invalid comparison 
 --- Point-wise delta (obs vs sim) ---
 Rule: FAIL if simulated < observed (percent_diff < 0); PASS if simulated >= observed. Any positive gap passes (no upper limit).
 Rows in comparison file (n): 168
-Rows passing delta rule (sim >= obs): 134
-Rows with shortfall (sim < obs): 34
+Rows passing delta rule (sim >= obs): 132
+Rows with shortfall (sim < obs): 36
 Rows with zero simulated: 0
 Rows with missing simulated: 0
 Rows with invalid/missing observed (cannot compute %): 0
 
                    Observation  Observed  Simulated          Difference
-sankar_2014_t1_cgrain_cot_1987     22.96    41.0219             +78.67%
-sankar_2014_t1_cgrain_cot_1989     22.40    20.9813  -6.33% [SHORTFALL]
-sankar_2014_t1_cgrain_cot_1989     36.40    17.0173 -53.25% [SHORTFALL]
-sankar_2014_t1_cgrain_cot_1990     21.20    27.3209             +28.87%
-sankar_2014_t1_cgrain_cot_1991     12.00    22.1593             +84.66%
-sankar_2014_t1_cgrain_cot_1993     17.20    16.9901  -1.22% [SHORTFALL]
-sankar_2014_t1_cgrain_cot_1993     40.64    23.1544 -43.03% [SHORTFALL]
-sankar_2014_t1_cgrain_cot_1995     14.96    22.6218             +51.22%
-sankar_2014_t1_cgrain_cot_1996     26.60    20.8075 -21.78% [SHORTFALL]
-sankar_2014_t1_cgrain_cot_1997      6.64    24.4011            +267.49%
-sankar_2014_t1_cgrain_cot_1998     18.76    24.7653             +32.01%
-sankar_2014_t1_cgrain_cot_1998      3.64    27.3192            +650.53%
-sankar_2014_t1_cgrain_cot_2000     22.20    20.2847  -8.63% [SHORTFALL]
-sankar_2014_t1_cgrain_cot_2000     24.12    17.6237 -26.93% [SHORTFALL]
-sankar_2014_t1_cgrain_cot_2001     11.92    23.3720             +96.07%
-sankar_2014_t1_cgrain_cot_2003     13.76    17.4469             +26.79%
-sankar_2014_t1_cgrain_cot_2003     10.00    16.9505             +69.51%
-sankar_2014_t1_cgrain_cot_2005      5.96    18.6219            +212.45%
-sankar_2014_t1_cgrain_cot_2006     25.40    16.5219 -34.95% [SHORTFALL]
-sankar_2014_t1_cgrain_cot_2007     36.76    15.9322 -56.66% [SHORTFALL]
-sankar_2014_t1_cgrain_cot_2008     19.60    16.5965 -15.32% [SHORTFALL]
-sankar_2014_t2_cgrain_cot_1987     33.36    95.0509            +184.92%
-sankar_2014_t2_cgrain_cot_1989     30.00    56.1447             +87.15%
-sankar_2014_t2_cgrain_cot_1989     51.60    53.7886              +4.24%
-sankar_2014_t2_cgrain_cot_1990     34.00    76.1306            +123.91%
-sankar_2014_t2_cgrain_cot_1991     18.40    65.5213            +256.09%
-sankar_2014_t2_cgrain_cot_1993     25.20    52.8325            +109.65%
-sankar_2014_t2_cgrain_cot_1993     65.48    66.4115              +1.42%
-sankar_2014_t2_cgrain_cot_1995     18.84    63.6160            +237.66%
-sankar_2014_t2_cgrain_cot_1996     34.12    63.6228             +86.47%
-sankar_2014_t2_cgrain_cot_1997     16.08    71.5571            +345.01%
-sankar_2014_t2_cgrain_cot_1998     25.68    70.4754            +174.44%
-sankar_2014_t2_cgrain_cot_1998      8.04    84.4822            +950.77%
-sankar_2014_t2_cgrain_cot_2000     27.24    57.6653            +111.69%
-sankar_2014_t2_cgrain_cot_2000     36.16    57.2164             +58.23%
-sankar_2014_t2_cgrain_cot_2001     13.00    71.8262            +452.51%
-sankar_2014_t2_cgrain_cot_2003     17.64    56.7761            +221.86%
-sankar_2014_t2_cgrain_cot_2003     11.88    53.9843            +354.41%
-sankar_2014_t2_cgrain_cot_2005      6.84    60.1970            +780.07%
-sankar_2014_t2_cgrain_cot_2006     42.84    54.2029             +26.52%
-sankar_2014_t2_cgrain_cot_2007     42.20    53.4651             +26.69%
-sankar_2014_t2_cgrain_cot_2008     28.28    52.3597             +85.15%
-sankar_2014_t3_cgrain_cot_1987     31.40    67.1071            +113.72%
-sankar_2014_t3_cgrain_cot_1989     28.40    37.2439             +31.14%
-sankar_2014_t3_cgrain_cot_1989     51.20    33.9855 -33.62% [SHORTFALL]
-sankar_2014_t3_cgrain_cot_1990     29.60    49.9679             +68.81%
-sankar_2014_t3_cgrain_cot_1991     14.80    42.0612            +184.20%
-sankar_2014_t3_cgrain_cot_1993     22.80    33.2893             +46.01%
-sankar_2014_t3_cgrain_cot_1993     53.52    43.0876 -19.49% [SHORTFALL]
-sankar_2014_t3_cgrain_cot_1995     19.96    42.0161            +110.50%
-sankar_2014_t3_cgrain_cot_1996     32.80    40.5755             +23.71%
-sankar_2014_t3_cgrain_cot_1997     12.88    45.8512            +255.99%
-sankar_2014_t3_cgrain_cot_1998     22.24    45.1176            +102.87%
-sankar_2014_t3_cgrain_cot_1998      6.48    54.5384            +741.64%
-sankar_2014_t3_cgrain_cot_2000     22.72    38.6526             +70.13%
-sankar_2014_t3_cgrain_cot_2000     29.04    35.9252             +23.71%
-sankar_2014_t3_cgrain_cot_2001     13.56    45.5945            +236.24%
-sankar_2014_t3_cgrain_cot_2003     15.72    35.5377            +126.07%
-sankar_2014_t3_cgrain_cot_2003     11.32    34.5873            +205.54%
-sankar_2014_t3_cgrain_cot_2005      6.08    37.7896            +521.54%
-sankar_2014_t3_cgrain_cot_2006     40.36    33.9221 -15.95% [SHORTFALL]
-sankar_2014_t3_cgrain_cot_2007     46.24    32.9834 -28.67% [SHORTFALL]
-sankar_2014_t3_cgrain_cot_2008     23.88    33.5201             +40.37%
-sankar_2014_t4_cgrain_cot_1987     30.44    62.3422            +104.80%
-sankar_2014_t4_cgrain_cot_1989     24.80    35.2570             +42.17%
-sankar_2014_t4_cgrain_cot_1989     45.20    31.0795 -31.24% [SHORTFALL]
-sankar_2014_t4_cgrain_cot_1990     28.80    47.4165             +64.64%
-sankar_2014_t4_cgrain_cot_1991     16.40    38.7406            +136.22%
-sankar_2014_t4_cgrain_cot_1993     25.20    32.1208             +27.46%
-sankar_2014_t4_cgrain_cot_1993     56.16    42.0455 -25.13% [SHORTFALL]
-sankar_2014_t4_cgrain_cot_1995     17.32    39.7868            +129.72%
-sankar_2014_t4_cgrain_cot_1996     31.80    38.5386             +21.19%
-sankar_2014_t4_cgrain_cot_1997     12.28    44.2846            +260.62%
-sankar_2014_t4_cgrain_cot_1998     23.20    44.4941             +91.78%
-sankar_2014_t4_cgrain_cot_1998      4.48    51.9923           +1060.54%
-sankar_2014_t4_cgrain_cot_2000     26.04    36.9988             +42.08%
-sankar_2014_t4_cgrain_cot_2000     35.20    33.6651  -4.36% [SHORTFALL]
-sankar_2014_t4_cgrain_cot_2001     15.68    43.9802            +180.49%
-sankar_2014_t4_cgrain_cot_2003     15.12    33.9059            +124.25%
-sankar_2014_t4_cgrain_cot_2003     11.28    32.5598            +188.65%
-sankar_2014_t4_cgrain_cot_2005      6.96    36.6242            +426.21%
-sankar_2014_t4_cgrain_cot_2006     32.12    32.4689              +1.09%
-sankar_2014_t4_cgrain_cot_2007     42.08    31.5889 -24.93% [SHORTFALL]
-sankar_2014_t4_cgrain_cot_2008     24.64    32.2281             +30.80%
-sankar_2014_t5_cgrain_cot_1987     27.36    41.7997             +52.78%
-sankar_2014_t5_cgrain_cot_1989     26.00    22.6533 -12.87% [SHORTFALL]
-sankar_2014_t5_cgrain_cot_1989     45.60    19.3414 -57.58% [SHORTFALL]
-sankar_2014_t5_cgrain_cot_1990     30.00    32.7335              +9.11%
-sankar_2014_t5_cgrain_cot_1991     18.80    27.1249             +44.28%
-sankar_2014_t5_cgrain_cot_1993     24.40    21.6437 -11.30% [SHORTFALL]
-sankar_2014_t5_cgrain_cot_1993     65.48    30.8473 -52.89% [SHORTFALL]
-sankar_2014_t5_cgrain_cot_1995     17.80    30.6844             +72.38%
-sankar_2014_t5_cgrain_cot_1996     31.44    29.0579  -7.58% [SHORTFALL]
-sankar_2014_t5_cgrain_cot_1997     17.24    34.6912            +101.23%
-sankar_2014_t5_cgrain_cot_1998     24.00    36.6595             +52.75%
-sankar_2014_t5_cgrain_cot_1998      4.04    41.0069            +915.02%
-sankar_2014_t5_cgrain_cot_2000     26.96    30.5326             +13.25%
-sankar_2014_t5_cgrain_cot_2000     36.44    27.1666 -25.45% [SHORTFALL]
-sankar_2014_t5_cgrain_cot_2001     15.08    36.6818            +143.25%
-sankar_2014_t5_cgrain_cot_2003     18.24    27.5744             +51.18%
-sankar_2014_t5_cgrain_cot_2003     12.32    27.4608            +122.90%
-sankar_2014_t5_cgrain_cot_2005      7.96    31.3481            +293.82%
-sankar_2014_t5_cgrain_cot_2006     34.64    28.0081 -19.15% [SHORTFALL]
-sankar_2014_t5_cgrain_cot_2007     57.20    26.5996 -53.50% [SHORTFALL]
-sankar_2014_t5_cgrain_cot_2008     28.52    27.9786  -1.90% [SHORTFALL]
-sankar_2014_t6_cgrain_cot_1987     29.20   100.9072            +245.57%
-sankar_2014_t6_cgrain_cot_1989     31.20    62.3487             +99.84%
-sankar_2014_t6_cgrain_cot_1989     56.00    59.6149              +6.46%
-sankar_2014_t6_cgrain_cot_1990     32.80    85.5647            +160.87%
-sankar_2014_t6_cgrain_cot_1991     20.40    72.7925            +256.83%
-sankar_2014_t6_cgrain_cot_1993     33.60    59.9144             +78.32%
-sankar_2014_t6_cgrain_cot_1993     71.80    75.5153              +5.17%
-sankar_2014_t6_cgrain_cot_1995     19.80    69.4081            +250.55%
-sankar_2014_t6_cgrain_cot_1996     34.64    71.6202            +106.76%
-sankar_2014_t6_cgrain_cot_1997     18.72    80.2260            +328.56%
-sankar_2014_t6_cgrain_cot_1998     23.36    81.5253            +249.00%
-sankar_2014_t6_cgrain_cot_1998      6.96    95.9554           +1278.67%
-sankar_2014_t6_cgrain_cot_2000     26.72    63.8705            +139.04%
-sankar_2014_t6_cgrain_cot_2000     35.24    64.6641             +83.50%
-sankar_2014_t6_cgrain_cot_2001     16.12    81.1157            +403.20%
-sankar_2014_t6_cgrain_cot_2003     16.92    64.5362            +281.42%
-sankar_2014_t6_cgrain_cot_2003     11.76    60.6046            +415.35%
-sankar_2014_t6_cgrain_cot_2005      9.72    68.6769            +606.55%
-sankar_2014_t6_cgrain_cot_2006     47.40    61.6596             +30.08%
-sankar_2014_t6_cgrain_cot_2007     47.56    60.4143             +27.03%
-sankar_2014_t6_cgrain_cot_2008     28.88    59.7002            +106.72%
-sankar_2014_t7_cgrain_cot_1987     30.52    80.9839            +165.35%
-sankar_2014_t7_cgrain_cot_1989     29.60    47.1687             +59.35%
-sankar_2014_t7_cgrain_cot_1989     52.00    44.5992 -14.23% [SHORTFALL]
-sankar_2014_t7_cgrain_cot_1990     34.00    67.7858             +99.37%
-sankar_2014_t7_cgrain_cot_1991     19.20    57.7075            +200.56%
-sankar_2014_t7_cgrain_cot_1993     33.20    47.7431             +43.80%
-sankar_2014_t7_cgrain_cot_1993     76.40    61.8682 -19.02% [SHORTFALL]
-sankar_2014_t7_cgrain_cot_1995     21.60    59.0361            +173.32%
-sankar_2014_t7_cgrain_cot_1996     39.60    59.2647             +49.66%
-sankar_2014_t7_cgrain_cot_1997     22.36    69.3907            +210.33%
-sankar_2014_t7_cgrain_cot_1998     28.24    71.0285            +151.52%
-sankar_2014_t7_cgrain_cot_1998      8.68    82.3122            +848.30%
-sankar_2014_t7_cgrain_cot_2000     27.60    56.9161            +106.22%
-sankar_2014_t7_cgrain_cot_2000     38.40    55.5968             +44.78%
-sankar_2014_t7_cgrain_cot_2001     17.48    72.3472            +313.89%
-sankar_2014_t7_cgrain_cot_2003     22.16    57.3250            +158.69%
-sankar_2014_t7_cgrain_cot_2003     14.36    54.4532            +279.20%
-sankar_2014_t7_cgrain_cot_2005     10.92    62.0506            +468.23%
-sankar_2014_t7_cgrain_cot_2006     49.64    55.6603             +12.13%
-sankar_2014_t7_cgrain_cot_2007     69.80    54.4487 -21.99% [SHORTFALL]
-sankar_2014_t7_cgrain_cot_2008     30.60    54.4564             +77.96%
-sankar_2014_t8_cgrain_cot_1987     27.00    62.3422            +130.90%
-sankar_2014_t8_cgrain_cot_1989     28.80    35.2570             +22.42%
-sankar_2014_t8_cgrain_cot_1989     54.00    31.0795 -42.45% [SHORTFALL]
-sankar_2014_t8_cgrain_cot_1990     33.20    47.4165             +42.82%
-sankar_2014_t8_cgrain_cot_1991     20.00    38.7406             +93.70%
-sankar_2014_t8_cgrain_cot_1993     32.00    32.1208              +0.38%
-sankar_2014_t8_cgrain_cot_1993     69.00    42.0455 -39.06% [SHORTFALL]
-sankar_2014_t8_cgrain_cot_1995     20.64    39.7868             +92.77%
-sankar_2014_t8_cgrain_cot_1996     32.00    38.5386             +20.43%
-sankar_2014_t8_cgrain_cot_1997     16.32    44.2846            +171.35%
-sankar_2014_t8_cgrain_cot_1998     23.76    44.4941             +87.26%
-sankar_2014_t8_cgrain_cot_1998      5.04    51.9923            +931.59%
-sankar_2014_t8_cgrain_cot_2000     25.24    36.9988             +46.59%
-sankar_2014_t8_cgrain_cot_2000     33.60    33.6651              +0.19%
-sankar_2014_t8_cgrain_cot_2001     12.00    43.9802            +266.50%
-sankar_2014_t8_cgrain_cot_2003     19.08    33.9059             +77.70%
-sankar_2014_t8_cgrain_cot_2003     12.84    32.5598            +153.58%
-sankar_2014_t8_cgrain_cot_2005      8.56    36.6242            +327.85%
-sankar_2014_t8_cgrain_cot_2006     44.40    32.4689 -26.87% [SHORTFALL]
-sankar_2014_t8_cgrain_cot_2007     46.96    31.5889 -32.73% [SHORTFALL]
-sankar_2014_t8_cgrain_cot_2008     24.92    32.2281             +29.33%
+sankar_2014_t1_cgrain_cot_1987     22.96    40.6736             +77.15%
+sankar_2014_t1_cgrain_cot_1989     22.40    20.8318  -7.00% [SHORTFALL]
+sankar_2014_t1_cgrain_cot_1989     36.40    16.9063 -53.55% [SHORTFALL]
+sankar_2014_t1_cgrain_cot_1990     21.20    27.1545             +28.09%
+sankar_2014_t1_cgrain_cot_1991     12.00    22.0067             +83.39%
+sankar_2014_t1_cgrain_cot_1993     17.20    16.8969  -1.76% [SHORTFALL]
+sankar_2014_t1_cgrain_cot_1993     40.64    23.0187 -43.36% [SHORTFALL]
+sankar_2014_t1_cgrain_cot_1995     14.96    22.4983             +50.39%
+sankar_2014_t1_cgrain_cot_1996     26.60    20.6580 -22.34% [SHORTFALL]
+sankar_2014_t1_cgrain_cot_1997      6.64    24.2429            +265.10%
+sankar_2014_t1_cgrain_cot_1998     18.76    24.6063             +31.16%
+sankar_2014_t1_cgrain_cot_1998      3.64    27.1240            +645.16%
+sankar_2014_t1_cgrain_cot_2000     22.20    20.1276  -9.34% [SHORTFALL]
+sankar_2014_t1_cgrain_cot_2000     24.12    17.4992 -27.45% [SHORTFALL]
+sankar_2014_t1_cgrain_cot_2001     11.92    23.2151             +94.76%
+sankar_2014_t1_cgrain_cot_2003     13.76    17.3385             +26.01%
+sankar_2014_t1_cgrain_cot_2003     10.00    16.8330             +68.33%
+sankar_2014_t1_cgrain_cot_2005      5.96    18.4946            +210.31%
+sankar_2014_t1_cgrain_cot_2006     25.40    16.4151 -35.37% [SHORTFALL]
+sankar_2014_t1_cgrain_cot_2007     36.76    15.8320 -56.93% [SHORTFALL]
+sankar_2014_t1_cgrain_cot_2008     19.60    16.4956 -15.84% [SHORTFALL]
+sankar_2014_t2_cgrain_cot_1987     33.36    94.0209            +181.84%
+sankar_2014_t2_cgrain_cot_1989     30.00    55.6884             +85.63%
+sankar_2014_t2_cgrain_cot_1989     51.60    53.3351              +3.36%
+sankar_2014_t2_cgrain_cot_1990     34.00    75.5378            +122.17%
+sankar_2014_t2_cgrain_cot_1991     18.40    64.9134            +252.79%
+sankar_2014_t2_cgrain_cot_1993     25.20    52.4173            +108.01%
+sankar_2014_t2_cgrain_cot_1993     65.48    65.8624              +0.58%
+sankar_2014_t2_cgrain_cot_1995     18.84    63.1537            +235.21%
+sankar_2014_t2_cgrain_cot_1996     34.12    63.0069             +84.66%
+sankar_2014_t2_cgrain_cot_1997     16.08    70.9629            +341.31%
+sankar_2014_t2_cgrain_cot_1998     25.68    69.8971            +172.18%
+sankar_2014_t2_cgrain_cot_1998      8.04    83.7850            +942.10%
+sankar_2014_t2_cgrain_cot_2000     27.24    57.1981            +109.98%
+sankar_2014_t2_cgrain_cot_2000     36.16    56.6867             +56.77%
+sankar_2014_t2_cgrain_cot_2001     13.00    71.1878            +447.60%
+sankar_2014_t2_cgrain_cot_2003     17.64    56.2377            +218.81%
+sankar_2014_t2_cgrain_cot_2003     11.88    53.5568            +350.81%
+sankar_2014_t2_cgrain_cot_2005      6.84    59.6568            +772.18%
+sankar_2014_t2_cgrain_cot_2006     42.84    53.7308             +25.42%
+sankar_2014_t2_cgrain_cot_2007     42.20    53.0232             +25.65%
+sankar_2014_t2_cgrain_cot_2008     28.28    51.9328             +83.64%
+sankar_2014_t3_cgrain_cot_1987     31.40    66.4312            +111.56%
+sankar_2014_t3_cgrain_cot_1989     28.40    36.9715             +30.18%
+sankar_2014_t3_cgrain_cot_1989     51.20    33.7632 -34.06% [SHORTFALL]
+sankar_2014_t3_cgrain_cot_1990     29.60    49.6550             +67.75%
+sankar_2014_t3_cgrain_cot_1991     14.80    41.7302            +181.96%
+sankar_2014_t3_cgrain_cot_1993     22.80    33.0843             +45.11%
+sankar_2014_t3_cgrain_cot_1993     53.52    42.8235 -19.99% [SHORTFALL]
+sankar_2014_t3_cgrain_cot_1995     19.96    41.7660            +109.25%
+sankar_2014_t3_cgrain_cot_1996     32.80    40.2590             +22.74%
+sankar_2014_t3_cgrain_cot_1997     12.88    45.4950            +253.22%
+sankar_2014_t3_cgrain_cot_1998     22.24    44.8055            +101.46%
+sankar_2014_t3_cgrain_cot_1998      6.48    54.1670            +735.91%
+sankar_2014_t3_cgrain_cot_2000     22.72    38.3695             +68.88%
+sankar_2014_t3_cgrain_cot_2000     29.04    35.6666             +22.82%
+sankar_2014_t3_cgrain_cot_2001     13.56    45.2535            +233.73%
+sankar_2014_t3_cgrain_cot_2003     15.72    35.2632            +124.32%
+sankar_2014_t3_cgrain_cot_2003     11.32    34.3515            +203.46%
+sankar_2014_t3_cgrain_cot_2005      6.08    37.5385            +517.41%
+sankar_2014_t3_cgrain_cot_2006     40.36    33.6971 -16.51% [SHORTFALL]
+sankar_2014_t3_cgrain_cot_2007     46.24    32.7556 -29.16% [SHORTFALL]
+sankar_2014_t3_cgrain_cot_2008     23.88    33.3022             +39.46%
+sankar_2014_t4_cgrain_cot_1987     30.44    61.6561            +102.55%
+sankar_2014_t4_cgrain_cot_1989     24.80    35.0055             +41.15%
+sankar_2014_t4_cgrain_cot_1989     45.20    30.8753 -31.69% [SHORTFALL]
+sankar_2014_t4_cgrain_cot_1990     28.80    47.1283             +63.64%
+sankar_2014_t4_cgrain_cot_1991     16.40    38.4417            +134.40%
+sankar_2014_t4_cgrain_cot_1993     25.20    31.9203             +26.67%
+sankar_2014_t4_cgrain_cot_1993     56.16    41.7972 -25.57% [SHORTFALL]
+sankar_2014_t4_cgrain_cot_1995     17.32    39.5533            +128.37%
+sankar_2014_t4_cgrain_cot_1996     31.80    38.2321             +20.23%
+sankar_2014_t4_cgrain_cot_1997     12.28    43.9428            +257.84%
+sankar_2014_t4_cgrain_cot_1998     23.20    44.2199             +90.60%
+sankar_2014_t4_cgrain_cot_1998      4.48    51.6019           +1051.83%
+sankar_2014_t4_cgrain_cot_2000     26.04    36.7050             +40.96%
+sankar_2014_t4_cgrain_cot_2000     35.20    33.4257  -5.04% [SHORTFALL]
+sankar_2014_t4_cgrain_cot_2001     15.68    43.6371            +178.30%
+sankar_2014_t4_cgrain_cot_2003     15.12    33.6351            +122.45%
+sankar_2014_t4_cgrain_cot_2003     11.28    32.3173            +186.50%
+sankar_2014_t4_cgrain_cot_2005      6.96    36.3579            +422.38%
+sankar_2014_t4_cgrain_cot_2006     32.12    32.2474              +0.40%
+sankar_2014_t4_cgrain_cot_2007     42.08    31.3653 -25.46% [SHORTFALL]
+sankar_2014_t4_cgrain_cot_2008     24.64    32.0227             +29.96%
+sankar_2014_t5_cgrain_cot_1987     27.36    41.4398             +51.46%
+sankar_2014_t5_cgrain_cot_1989     26.00    22.4888 -13.50% [SHORTFALL]
+sankar_2014_t5_cgrain_cot_1989     45.60    19.2083 -57.88% [SHORTFALL]
+sankar_2014_t5_cgrain_cot_1990     30.00    32.5385              +8.46%
+sankar_2014_t5_cgrain_cot_1991     18.80    26.9380             +43.29%
+sankar_2014_t5_cgrain_cot_1993     24.40    21.5226 -11.79% [SHORTFALL]
+sankar_2014_t5_cgrain_cot_1993     65.48    30.6823 -53.14% [SHORTFALL]
+sankar_2014_t5_cgrain_cot_1995     17.80    30.5213             +71.47%
+sankar_2014_t5_cgrain_cot_1996     31.44    28.8356  -8.28% [SHORTFALL]
+sankar_2014_t5_cgrain_cot_1997     17.24    34.4612             +99.89%
+sankar_2014_t5_cgrain_cot_1998     24.00    36.4510             +51.88%
+sankar_2014_t5_cgrain_cot_1998      4.04    40.6889            +907.15%
+sankar_2014_t5_cgrain_cot_2000     26.96    30.2923             +12.36%
+sankar_2014_t5_cgrain_cot_2000     36.44    26.9687 -25.99% [SHORTFALL]
+sankar_2014_t5_cgrain_cot_2001     15.08    36.4166            +141.49%
+sankar_2014_t5_cgrain_cot_2003     18.24    27.3885             +50.16%
+sankar_2014_t5_cgrain_cot_2003     12.32    27.2561            +121.23%
+sankar_2014_t5_cgrain_cot_2005      7.96    31.1329            +291.12%
+sankar_2014_t5_cgrain_cot_2006     34.64    27.8143 -19.70% [SHORTFALL]
+sankar_2014_t5_cgrain_cot_2007     57.20    26.4148 -53.82% [SHORTFALL]
+sankar_2014_t5_cgrain_cot_2008     28.52    27.7849  -2.58% [SHORTFALL]
+sankar_2014_t6_cgrain_cot_1987     29.20   100.0047            +242.48%
+sankar_2014_t6_cgrain_cot_1989     31.20    61.8379             +98.20%
+sankar_2014_t6_cgrain_cot_1989     56.00    59.1152              +5.56%
+sankar_2014_t6_cgrain_cot_1990     32.80    84.9368            +158.95%
+sankar_2014_t6_cgrain_cot_1991     20.40    72.1330            +253.59%
+sankar_2014_t6_cgrain_cot_1993     33.60    59.4403             +76.91%
+sankar_2014_t6_cgrain_cot_1993     71.80    74.8767              +4.29%
+sankar_2014_t6_cgrain_cot_1995     19.80    68.9167            +248.06%
+sankar_2014_t6_cgrain_cot_1996     34.64    70.9071            +104.70%
+sankar_2014_t6_cgrain_cot_1997     18.72    79.5313            +324.85%
+sankar_2014_t6_cgrain_cot_1998     23.36    80.9379            +246.48%
+sankar_2014_t6_cgrain_cot_1998      6.96    95.0909           +1266.25%
+sankar_2014_t6_cgrain_cot_2000     26.72    63.3284            +137.01%
+sankar_2014_t6_cgrain_cot_2000     35.24    64.0880             +81.86%
+sankar_2014_t6_cgrain_cot_2001     16.12    80.4236            +398.91%
+sankar_2014_t6_cgrain_cot_2003     16.92    64.0141            +278.33%
+sankar_2014_t6_cgrain_cot_2003     11.76    60.0439            +410.58%
+sankar_2014_t6_cgrain_cot_2005      9.72    68.1119            +600.74%
+sankar_2014_t6_cgrain_cot_2006     47.40    61.1112             +28.93%
+sankar_2014_t6_cgrain_cot_2007     47.56    59.9091             +25.97%
+sankar_2014_t6_cgrain_cot_2008     28.88    59.2246            +105.07%
+sankar_2014_t7_cgrain_cot_1987     30.52    80.1462            +162.60%
+sankar_2014_t7_cgrain_cot_1989     29.60    46.7731             +58.02%
+sankar_2014_t7_cgrain_cot_1989     52.00    44.2108 -14.98% [SHORTFALL]
+sankar_2014_t7_cgrain_cot_1990     34.00    67.3101             +97.97%
+sankar_2014_t7_cgrain_cot_1991     19.20    57.1631            +197.72%
+sankar_2014_t7_cgrain_cot_1993     33.20    47.3700             +42.68%
+sankar_2014_t7_cgrain_cot_1993     76.40    61.3838 -19.65% [SHORTFALL]
+sankar_2014_t7_cgrain_cot_1995     21.60    58.6161            +171.37%
+sankar_2014_t7_cgrain_cot_1996     39.60    58.7004             +48.23%
+sankar_2014_t7_cgrain_cot_1997     22.36    68.7920            +207.66%
+sankar_2014_t7_cgrain_cot_1998     28.24    70.4678            +149.53%
+sankar_2014_t7_cgrain_cot_1998      8.68    81.6081            +840.19%
+sankar_2014_t7_cgrain_cot_2000     27.60    56.4358            +104.48%
+sankar_2014_t7_cgrain_cot_2000     38.40    55.0481             +43.35%
+sankar_2014_t7_cgrain_cot_2001     17.48    71.7021            +310.20%
+sankar_2014_t7_cgrain_cot_2003     22.16    56.7746            +156.20%
+sankar_2014_t7_cgrain_cot_2003     14.36    53.9864            +275.95%
+sankar_2014_t7_cgrain_cot_2005     10.92    61.4977            +463.17%
+sankar_2014_t7_cgrain_cot_2006     49.64    55.1476             +11.10%
+sankar_2014_t7_cgrain_cot_2007     69.80    53.9804 -22.66% [SHORTFALL]
+sankar_2014_t7_cgrain_cot_2008     30.60    54.0214             +76.54%
+sankar_2014_t8_cgrain_cot_1987     27.00    61.6561            +128.36%
+sankar_2014_t8_cgrain_cot_1989     28.80    35.0055             +21.55%
+sankar_2014_t8_cgrain_cot_1989     54.00    30.8753 -42.82% [SHORTFALL]
+sankar_2014_t8_cgrain_cot_1990     33.20    47.1283             +41.95%
+sankar_2014_t8_cgrain_cot_1991     20.00    38.4417             +92.21%
+sankar_2014_t8_cgrain_cot_1993     32.00    31.9203  -0.25% [SHORTFALL]
+sankar_2014_t8_cgrain_cot_1993     69.00    41.7972 -39.42% [SHORTFALL]
+sankar_2014_t8_cgrain_cot_1995     20.64    39.5533             +91.63%
+sankar_2014_t8_cgrain_cot_1996     32.00    38.2321             +19.48%
+sankar_2014_t8_cgrain_cot_1997     16.32    43.9428            +169.26%
+sankar_2014_t8_cgrain_cot_1998     23.76    44.2199             +86.11%
+sankar_2014_t8_cgrain_cot_1998      5.04    51.6019            +923.85%
+sankar_2014_t8_cgrain_cot_2000     25.24    36.7050             +45.42%
+sankar_2014_t8_cgrain_cot_2000     33.60    33.4257  -0.52% [SHORTFALL]
+sankar_2014_t8_cgrain_cot_2001     12.00    43.6371            +263.64%
+sankar_2014_t8_cgrain_cot_2003     19.08    33.6351             +76.28%
+sankar_2014_t8_cgrain_cot_2003     12.84    32.3173            +151.69%
+sankar_2014_t8_cgrain_cot_2005      8.56    36.3579            +324.74%
+sankar_2014_t8_cgrain_cot_2006     44.40    32.2474 -27.37% [SHORTFALL]
+sankar_2014_t8_cgrain_cot_2007     46.96    31.3653 -33.21% [SHORTFALL]
+sankar_2014_t8_cgrain_cot_2008     24.92    32.0227             +28.50%
 
 Status: FLAG - At least one row failed the delta rule.
 Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_crop`, and `target_variable` in `observations/Sankar_2014_obs.csv`.
@@ -188,7 +188,7 @@ Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_cro
 R² cutoff (minimum for PASS): 0.50
 Paired points (n): 168
 R²: 0.0025
-RMSE: 29.87 g C / m²
+RMSE: 29.53 g C / m²
 Status: FLAG - R² < 0.50 (poor obs–sim agreement).
 Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_crop`, and `target_variable` in `observations/Sankar_2014_obs.csv`.
 

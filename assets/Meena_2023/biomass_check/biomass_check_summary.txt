@@ -12,16 +12,16 @@ Rows with missing simulated: 0
 Rows with invalid/missing observed (cannot compute %): 0
 
                Observation  Observed  Simulated          Difference
-meena_2023_t1_cgrain_sbean     73.80   24.04355 -67.42% [SHORTFALL]
+meena_2023_t1_cgrain_sbean     73.80   24.07760 -67.37% [SHORTFALL]
 meena_2023_t2_cgrain_sbean     83.25   24.13695 -71.01% [SHORTFALL]
-meena_2023_t3_cgrain_sbean     79.65   23.95370 -69.93% [SHORTFALL]
-meena_2023_t4_cgrain_sbean     70.20   23.94770 -65.89% [SHORTFALL]
-meena_2023_t5_cgrain_sbean     83.25   24.04875 -71.11% [SHORTFALL]
-meena_2023_t1_cgrain_sw3eg    182.00   13.86455 -92.38% [SHORTFALL]
-meena_2023_t2_cgrain_sw3eg    208.40  133.05305 -36.15% [SHORTFALL]
-meena_2023_t3_cgrain_sw3eg    194.40   79.23155 -59.24% [SHORTFALL]
-meena_2023_t4_cgrain_sw3eg    176.40   13.51310 -92.34% [SHORTFALL]
-meena_2023_t5_cgrain_sw3eg    203.60   62.73610 -69.19% [SHORTFALL]
+meena_2023_t3_cgrain_sbean     79.65   24.01870 -69.84% [SHORTFALL]
+meena_2023_t4_cgrain_sbean     70.20   23.99740 -65.82% [SHORTFALL]
+meena_2023_t5_cgrain_sbean     83.25   24.08580 -71.07% [SHORTFALL]
+meena_2023_t1_cgrain_sw3eg    182.00   13.70680 -92.47% [SHORTFALL]
+meena_2023_t2_cgrain_sw3eg    208.40  133.05315 -36.15% [SHORTFALL]
+meena_2023_t3_cgrain_sw3eg    194.40   78.12760 -59.81% [SHORTFALL]
+meena_2023_t4_cgrain_sw3eg    176.40   12.18060 -93.09% [SHORTFALL]
+meena_2023_t5_cgrain_sw3eg    203.60   63.01300 -69.05% [SHORTFALL]
 
 Status: FLAG - At least one row failed the delta rule.
 Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_crop`, and `target_variable` in `observations/Meena_2023_obs.csv`.
@@ -29,8 +29,8 @@ Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_cro
 --- Treatment fit (obs vs sim) ---
 R² cutoff (minimum for PASS): 0.50
 Paired points (n): 10
-R²: 0.3704
-RMSE: 104.07 g C / m²
+R²: 0.3633
+RMSE: 104.38 g C / m²
 Status: FLAG - R² < 0.50 (poor obs–sim agreement).
 Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_crop`, and `target_variable` in `observations/Meena_2023_obs.csv`.
 

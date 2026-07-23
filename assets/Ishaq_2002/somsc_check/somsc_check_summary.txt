@@ -1,17 +1,17 @@
 SOMSC Check Summary for Site: Ishaq_2002
 
-RESULT: Model NEEDS INVESTIGATION - Base SOMSC is below SoilGrids observation (-80.87%).
+RESULT: Model NEEDS INVESTIGATION - Base SOMSC is below SoilGrids observation (-84.76%).
 
 --- Spinup Analysis ---
-Initial SOMSC (Year 0): 1,971.06 g C / m²
-Change during Equilibrium Phase: +1,530.98 g C / m²
-Change during Base Phase: -2,800.53 g C / m²
-Final SOMSC at end of Base Phase: 752.12 g C / m²
+Initial SOMSC (Year 0): 1,880.21 g C / m²
+Change during Equilibrium Phase: +692.90 g C / m²
+Change during Base Phase: -2,024.79 g C / m²
+Final SOMSC at end of Base Phase: 599.23 g C / m²
 
 --- SoilGrids Comparison ---
 SoilGrids Observed Value: 3,931.82 g C / m²
-Model is 80.87% lower than observation.
-(Difference: -3,179.70 g C / m²)
+Model is 84.76% lower than observation.
+(Difference: -3,332.59 g C / m²)
 
 Rule: FAIL if model < observation; PASS if model >= observation. Any positive gap passes (no upper limit).
 
@@ -24,36 +24,36 @@ SOMSC Increase (g C / m²):
   (none)
 
 SOMSC Decrease (g C / m²):
-  - CT_high (-19.24)
-  - CT_low (-28.63)
-  - CT_medium (-19.56)
-  - DT_high (-19.24)
-  - DT_low (-28.63)
-  - DT_medium (-19.56)
-  - MT_high (-19.32)
-  - MT_low (-28.49)
-  - MT_medium (-19.63)
+  - CT_high (-23.22)
+  - CT_low (-32.89)
+  - CT_medium (-24.35)
+  - DT_high (-23.22)
+  - DT_low (-32.89)
+  - DT_medium (-24.35)
+  - MT_high (-23.35)
+  - MT_low (-32.87)
+  - MT_medium (-24.41)
 
 --- Experimental Analysis ---
-'ishaq_2002_ct_high_somsc' Change: -19.24 g C / m² (End value: 3,912.73)
-'ishaq_2002_ct_low_somsc' Change: -28.63 g C / m² (End value: 3,903.33)
-'ishaq_2002_ct_medium_somsc' Change: -19.56 g C / m² (End value: 3,912.40)
-'ishaq_2002_dt_high_somsc' Change: -19.24 g C / m² (End value: 3,912.73)
-'ishaq_2002_dt_low_somsc' Change: -28.63 g C / m² (End value: 3,903.33)
-'ishaq_2002_dt_medium_somsc' Change: -19.56 g C / m² (End value: 3,912.40)
-'ishaq_2002_mt_high_somsc' Change: -19.32 g C / m² (End value: 3,912.64)
-'ishaq_2002_mt_low_somsc' Change: -28.49 g C / m² (End value: 3,903.47)
-'ishaq_2002_mt_medium_somsc' Change: -19.63 g C / m² (End value: 3,912.34)
+'ishaq_2002_ct_high_somsc' Change: -23.22 g C / m² (End value: 3,908.74)
+'ishaq_2002_ct_low_somsc' Change: -32.89 g C / m² (End value: 3,899.07)
+'ishaq_2002_ct_medium_somsc' Change: -24.35 g C / m² (End value: 3,907.61)
+'ishaq_2002_dt_high_somsc' Change: -23.22 g C / m² (End value: 3,908.74)
+'ishaq_2002_dt_low_somsc' Change: -32.89 g C / m² (End value: 3,899.07)
+'ishaq_2002_dt_medium_somsc' Change: -24.35 g C / m² (End value: 3,907.61)
+'ishaq_2002_mt_high_somsc' Change: -23.35 g C / m² (End value: 3,908.61)
+'ishaq_2002_mt_low_somsc' Change: -32.87 g C / m² (End value: 3,899.09)
+'ishaq_2002_mt_medium_somsc' Change: -24.41 g C / m² (End value: 3,907.55)
 
-Average SOMSC at end of all experimental phases: 3,909.49 g C / m²
+Average SOMSC at end of all experimental phases: 3,905.12 g C / m²
 
 --- Calibration Script Test ---
 Status: Successful Run
 
 --- Output ---
--> Checking mt (Years: 1998, Day: 120)... SUCCESS: 3910.59
- -> Checking ct (Years: 1998, Day: 120)... SUCCESS: 3910.64
- -> Checking dt (Years: 1998, Day: 120)... SUCCESS: 3910.64
+-> Checking mt (Years: 1998, Days: 120)... SUCCESS: 3909.41
+ -> Checking ct (Years: 1998, Days: 120)... SUCCESS: 3909.53
+ -> Checking dt (Years: 1998, Days: 120)... SUCCESS: 3909.53
 
 Standard PEST++ output file written to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Ishaq_2002/output_somsc.txt'
 Averaged comparison data saved to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Ishaq_2002/averaged_somsc_comparison.csv'
@@ -73,9 +73,9 @@ Rows with missing simulated: 0
 Rows with invalid/missing observed (cannot compute %): 0
 
         Observation  Observed   Simulated Difference
-ishaq_2002_mt_somsc   1811.10 3910.590267   +115.92%
-ishaq_2002_ct_somsc   1666.95 3910.642767   +134.60%
-ishaq_2002_dt_somsc   1710.90 3910.642767   +128.57%
+ishaq_2002_mt_somsc   1811.10 3909.413333   +115.86%
+ishaq_2002_ct_somsc   1666.95 3909.528633   +134.53%
+ishaq_2002_dt_somsc   1710.90 3909.528633   +128.51%
 
 Status: PASS - No shortfalls; simulated meets or exceeds observed.
 
@@ -83,10 +83,10 @@ Status: PASS - No shortfalls; simulated meets or exceeds observed.
 R² cutoff (minimum for PASS): 0.50
 Paired points (n): 3
 R²: 0.9115
-RMSE: 2181.81 g C / m²
+RMSE: 2180.68 g C / m²
 Status: PASS - R² >= 0.50 with n >= 2.
 
 observation_name,treatment_name,target_years,target_day,observed_value,simulated_value_avg
-ishaq_2002_mt_somsc,mt,1998,120,1811.1,3910.5902666666666
-ishaq_2002_ct_somsc,ct,1998,120,1666.95,3910.6427666666664
-ishaq_2002_dt_somsc,dt,1998,120,1710.9,3910.6427666666664
+ishaq_2002_mt_somsc,mt,1998,120,1811.1,3909.4133333333325
+ishaq_2002_ct_somsc,ct,1998,120,1666.95,3909.5286333333333
+ishaq_2002_dt_somsc,dt,1998,120,1710.9,3909.5286333333333

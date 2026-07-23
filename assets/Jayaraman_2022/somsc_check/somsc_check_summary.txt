@@ -1,0 +1,96 @@
+SOMSC Check Summary for Site: Jayaraman_2022
+
+RESULT: Model NEEDS INVESTIGATION - Base SOMSC is below SoilGrids observation (-63.94%).
+
+--- Spinup Analysis ---
+Initial SOMSC (Year 0): 1,978.81 g C / m²
+Change during Equilibrium Phase: +3,473.56 g C / m²
+Change during Base Phase: -4,274.64 g C / m²
+Final SOMSC at end of Base Phase: 1,201.76 g C / m²
+
+--- SoilGrids Comparison ---
+SoilGrids Observed Value: 3,332.52 g C / m²
+Model is 63.94% lower than observation.
+(Difference: -2,130.76 g C / m²)
+
+Rule: FAIL if model < observation; PASS if model >= observation. Any positive gap passes (no upper limit).
+
+--- Treatment SOMSC Change Summary ---
+Source: soilc.out (som1c(2) + som2c(2) + som3c)
+Treatments assessed (n): 6
+Experiments with SOMSC increase: 4, SOMSC decrease: 2
+
+SOMSC Increase (g C / m²):
+  + NT_MC (+132.32)
+  + NT_SW (+122.22)
+  + RT_MC (+177.51)
+  + RT_SW (+174.31)
+
+SOMSC Decrease (g C / m²):
+  - CT_MC (-23.39)
+  - CT_SW (-31.24)
+
+--- Experimental Analysis ---
+'jayaraman_2022_ct_mc_somsc' Change: -23.39 g C / m² (End value: 3,309.13)
+'jayaraman_2022_ct_sw_somsc' Change: -31.24 g C / m² (End value: 3,301.28)
+'jayaraman_2022_nt_mc_somsc' Change: +132.32 g C / m² (End value: 3,464.84)
+'jayaraman_2022_nt_sw_somsc' Change: +122.22 g C / m² (End value: 3,454.74)
+'jayaraman_2022_rt_mc_somsc' Change: +177.51 g C / m² (End value: 3,510.03)
+'jayaraman_2022_rt_sw_somsc' Change: +174.31 g C / m² (End value: 3,506.83)
+
+Average SOMSC at end of all experimental phases: 3,424.48 g C / m²
+
+--- Calibration Script Test ---
+Status: Successful Run
+
+--- Output ---
+-> Checking ct_sw (Years: 2013, Days: 76)... SUCCESS: 3338.92
+ -> Checking rt_sw (Years: 2013, Days: 76)... SUCCESS: 3373.21
+ -> Checking nt_sw (Years: 2013, Days: 76)... SUCCESS: 3354.94
+ -> Checking ct_mc (Years: 2013, Days: 76)... SUCCESS: 3354.23
+ -> Checking rt_mc (Years: 2013, Days: 76)... SUCCESS: 3384.90
+ -> Checking nt_mc (Years: 2013, Days: 76)... SUCCESS: 3368.79
+
+Standard PEST++ output file written to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Jayaraman_2022/output_somsc.txt'
+Averaged comparison data saved to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Jayaraman_2022/averaged_somsc_comparison.csv'
+Plot saved to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Jayaraman_2022/observed_vs_modeled_somsc.png'
+
+
+--- Averaged SOMSC Comparison Data ---
+RESULT: NEEDS INVESTIGATION - Model below observation and/or invalid comparison rows (see Point-wise delta).
+
+--- Point-wise delta (obs vs sim) ---
+Rule: FAIL if simulated < observed (percent_diff < 0); PASS if simulated >= observed. Any positive gap passes (no upper limit).
+Rows in comparison file (n): 6
+Rows passing delta rule (sim >= obs): 4
+Rows with shortfall (sim < obs): 2
+Rows with zero simulated: 0
+Rows with missing simulated: 0
+Rows with invalid/missing observed (cannot compute %): 0
+
+               Observation    Observed  Simulated          Difference
+jayaraman_2022_ct_sw_somsc 3048.387097  3338.9199              +9.53%
+jayaraman_2022_rt_sw_somsc 3120.967742  3373.2076              +8.08%
+jayaraman_2022_nt_sw_somsc 3858.870968  3354.9427 -13.06% [SHORTFALL]
+jayaraman_2022_ct_mc_somsc 3084.677419  3354.2325              +8.74%
+jayaraman_2022_rt_mc_somsc 3677.419355  3384.8988  -7.95% [SHORTFALL]
+jayaraman_2022_nt_mc_somsc 3314.516129  3368.7853              +1.64%
+
+Status: FLAG - At least one row failed the delta rule.
+Action: Review treatment `.sch` files, `target_year` / `target_day`, and `target_variable` in `observations/Jayaraman_2022_obs.csv`.
+
+--- Treatment fit (obs vs sim) ---
+R² cutoff (minimum for PASS): 0.50
+Paired points (n): 6
+R²: 0.1317
+RMSE: 306.36 g C / m²
+Status: FLAG - R² < 0.50.
+Action: Review `.sch` files and observation timing in `observations/Jayaraman_2022_obs.csv`.
+
+observation_name,treatment_name,target_years,target_day,observed_value,simulated_value_avg
+jayaraman_2022_ct_sw_somsc,ct_sw,2013,76,3048.387097,3338.9199000000003
+jayaraman_2022_rt_sw_somsc,rt_sw,2013,76,3120.967742,3373.2076
+jayaraman_2022_nt_sw_somsc,nt_sw,2013,76,3858.870968,3354.9427
+jayaraman_2022_ct_mc_somsc,ct_mc,2013,76,3084.677419,3354.2325
+jayaraman_2022_rt_mc_somsc,rt_mc,2013,76,3677.419355,3384.8988
+jayaraman_2022_nt_mc_somsc,nt_mc,2013,76,3314.516129,3368.7853

@@ -1,94 +1,156 @@
 SOMSC Check Summary for Site: Shukla_2018
 
-RESULT: OK for Calibration - Base SOMSC meets or exceeds SoilGrids observation.
+RESULT: Model NEEDS INVESTIGATION - Base SOMSC is below SoilGrids observation (-73.57%).
 
 --- Spinup Analysis ---
 Initial SOMSC (Year 0): 1,859.71 g C / m²
 Change during Equilibrium Phase: +102.09 g C / m²
-Change during Base Phase: +7,320.23 g C / m²
-Final SOMSC at end of Base Phase: 9,336.57 g C / m²
+Change during Base Phase: -1,060.71 g C / m²
+Final SOMSC at end of Base Phase: 950.28 g C / m²
 
 --- SoilGrids Comparison ---
 SoilGrids Observed Value: 3,595.38 g C / m²
-Model is 159.68% higher than observation.
-(Difference: +5,741.19 g C / m²)
+Model is 73.57% lower than observation.
+(Difference: -2,645.10 g C / m²)
 
 Rule: FAIL if model < observation; PASS if model >= observation. Any positive gap passes (no upper limit).
 
 --- Treatment SOMSC Change Summary ---
 Source: soilc.out (som1c(2) + som2c(2) + som3c)
 Treatments assessed (n): 24
-Experiments with SOMSC increase: 0, SOMSC decrease: 24
+Experiments with SOMSC increase: 24, SOMSC decrease: 0
 
 SOMSC Increase (g C / m²):
-  (none)
+  + T1_M1_N1 (+88.30)
+  + T1_M1_N2 (+127.47)
+  + T1_M1_N3 (+130.55)
+  + T1_M1_N4 (+131.80)
+  + T1_M2_N1 (+88.88)
+  + T1_M2_N2 (+128.22)
+  + T1_M2_N3 (+131.65)
+  + T1_M2_N4 (+132.89)
+  + T2_M1_N1 (+88.30)
+  + T2_M1_N2 (+127.47)
+  + T2_M1_N3 (+130.55)
+  + T2_M1_N4 (+131.80)
+  + T2_M2_N1 (+88.88)
+  + T2_M2_N2 (+128.22)
+  + T2_M2_N3 (+131.65)
+  + T2_M2_N4 (+132.89)
+  + T3_M1_N1 (+88.30)
+  + T3_M1_N2 (+127.47)
+  + T3_M1_N3 (+130.55)
+  + T3_M1_N4 (+131.80)
+  + T3_M2_N1 (+88.88)
+  + T3_M2_N2 (+128.22)
+  + T3_M2_N3 (+131.65)
+  + T3_M2_N4 (+132.89)
 
 SOMSC Decrease (g C / m²):
-  - T1_M1_N1 (-510.67)
-  - T1_M1_N2 (-493.28)
-  - T1_M1_N3 (-492.81)
-  - T1_M1_N4 (-492.28)
-  - T1_M2_N1 (-509.95)
-  - T1_M2_N2 (-491.21)
-  - T1_M2_N3 (-490.73)
-  - T1_M2_N4 (-490.18)
-  - T2_M1_N1 (-510.67)
-  - T2_M1_N2 (-493.28)
-  - T2_M1_N3 (-492.81)
-  - T2_M1_N4 (-492.28)
-  - T2_M2_N1 (-509.95)
-  - T2_M2_N2 (-491.21)
-  - T2_M2_N3 (-490.73)
-  - T2_M2_N4 (-490.18)
-  - T3_M1_N1 (-510.67)
-  - T3_M1_N2 (-493.28)
-  - T3_M1_N3 (-492.81)
-  - T3_M1_N4 (-492.28)
-  - T3_M2_N1 (-509.95)
-  - T3_M2_N2 (-491.21)
-  - T3_M2_N3 (-490.73)
-  - T3_M2_N4 (-490.18)
+  (none)
 
 --- Experimental Analysis ---
-'shukla_2018_t1_m1_n1_somsc' Change: -510.67 g C / m² (End value: 3,084.70)
-'shukla_2018_t1_m1_n2_somsc' Change: -493.28 g C / m² (End value: 3,102.09)
-'shukla_2018_t1_m1_n3_somsc' Change: -492.81 g C / m² (End value: 3,102.56)
-'shukla_2018_t1_m1_n4_somsc' Change: -492.28 g C / m² (End value: 3,103.09)
-'shukla_2018_t1_m2_n1_somsc' Change: -509.95 g C / m² (End value: 3,085.42)
-'shukla_2018_t1_m2_n2_somsc' Change: -491.21 g C / m² (End value: 3,104.16)
-'shukla_2018_t1_m2_n3_somsc' Change: -490.73 g C / m² (End value: 3,104.64)
-'shukla_2018_t1_m2_n4_somsc' Change: -490.18 g C / m² (End value: 3,105.19)
-'shukla_2018_t2_m1_n1_somsc' Change: -510.67 g C / m² (End value: 3,084.70)
-'shukla_2018_t2_m1_n2_somsc' Change: -493.28 g C / m² (End value: 3,102.09)
-'shukla_2018_t2_m1_n3_somsc' Change: -492.81 g C / m² (End value: 3,102.56)
-'shukla_2018_t2_m1_n4_somsc' Change: -492.28 g C / m² (End value: 3,103.09)
-'shukla_2018_t2_m2_n1_somsc' Change: -509.95 g C / m² (End value: 3,085.42)
-'shukla_2018_t2_m2_n2_somsc' Change: -491.21 g C / m² (End value: 3,104.16)
-'shukla_2018_t2_m2_n3_somsc' Change: -490.73 g C / m² (End value: 3,104.64)
-'shukla_2018_t2_m2_n4_somsc' Change: -490.18 g C / m² (End value: 3,105.19)
-'shukla_2018_t3_m1_n1_somsc' Change: -510.67 g C / m² (End value: 3,084.70)
-'shukla_2018_t3_m1_n2_somsc' Change: -493.28 g C / m² (End value: 3,102.09)
-'shukla_2018_t3_m1_n3_somsc' Change: -492.81 g C / m² (End value: 3,102.56)
-'shukla_2018_t3_m1_n4_somsc' Change: -492.28 g C / m² (End value: 3,103.09)
-'shukla_2018_t3_m2_n1_somsc' Change: -509.95 g C / m² (End value: 3,085.42)
-'shukla_2018_t3_m2_n2_somsc' Change: -491.21 g C / m² (End value: 3,104.16)
-'shukla_2018_t3_m2_n3_somsc' Change: -490.73 g C / m² (End value: 3,104.64)
-'shukla_2018_t3_m2_n4_somsc' Change: -490.18 g C / m² (End value: 3,105.19)
+'shukla_2018_t1_m1_n1_somsc' Change: +88.30 g C / m² (End value: 3,683.68)
+'shukla_2018_t1_m1_n2_somsc' Change: +127.47 g C / m² (End value: 3,722.85)
+'shukla_2018_t1_m1_n3_somsc' Change: +130.55 g C / m² (End value: 3,725.93)
+'shukla_2018_t1_m1_n4_somsc' Change: +131.80 g C / m² (End value: 3,727.18)
+'shukla_2018_t1_m2_n1_somsc' Change: +88.88 g C / m² (End value: 3,684.26)
+'shukla_2018_t1_m2_n2_somsc' Change: +128.22 g C / m² (End value: 3,723.60)
+'shukla_2018_t1_m2_n3_somsc' Change: +131.65 g C / m² (End value: 3,727.03)
+'shukla_2018_t1_m2_n4_somsc' Change: +132.89 g C / m² (End value: 3,728.27)
+'shukla_2018_t2_m1_n1_somsc' Change: +88.30 g C / m² (End value: 3,683.68)
+'shukla_2018_t2_m1_n2_somsc' Change: +127.47 g C / m² (End value: 3,722.85)
+'shukla_2018_t2_m1_n3_somsc' Change: +130.55 g C / m² (End value: 3,725.93)
+'shukla_2018_t2_m1_n4_somsc' Change: +131.80 g C / m² (End value: 3,727.18)
+'shukla_2018_t2_m2_n1_somsc' Change: +88.88 g C / m² (End value: 3,684.26)
+'shukla_2018_t2_m2_n2_somsc' Change: +128.22 g C / m² (End value: 3,723.60)
+'shukla_2018_t2_m2_n3_somsc' Change: +131.65 g C / m² (End value: 3,727.03)
+'shukla_2018_t2_m2_n4_somsc' Change: +132.89 g C / m² (End value: 3,728.27)
+'shukla_2018_t3_m1_n1_somsc' Change: +88.30 g C / m² (End value: 3,683.68)
+'shukla_2018_t3_m1_n2_somsc' Change: +127.47 g C / m² (End value: 3,722.85)
+'shukla_2018_t3_m1_n3_somsc' Change: +130.55 g C / m² (End value: 3,725.93)
+'shukla_2018_t3_m1_n4_somsc' Change: +131.80 g C / m² (End value: 3,727.18)
+'shukla_2018_t3_m2_n1_somsc' Change: +88.88 g C / m² (End value: 3,684.26)
+'shukla_2018_t3_m2_n2_somsc' Change: +128.22 g C / m² (End value: 3,723.60)
+'shukla_2018_t3_m2_n3_somsc' Change: +131.65 g C / m² (End value: 3,727.03)
+'shukla_2018_t3_m2_n4_somsc' Change: +132.89 g C / m² (End value: 3,728.27)
 
-Average SOMSC at end of all experimental phases: 3,098.98 g C / m²
+Average SOMSC at end of all experimental phases: 3,715.35 g C / m²
 
 --- Calibration Script Test ---
-Status: FAILED
-Reason: Script exited with error code 1
+Status: Successful Run
 
---- Error Output ---
-Traceback (most recent call last):
-  File "/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Shukla_2018/scripts/extract_somsc.py", line 402, in <module>
-    main()
-  File "/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Shukla_2018/scripts/extract_somsc.py", line 251, in main
-    target_day = int(row['target_day'])
-ValueError: cannot convert float NaN to integer
+--- Output ---
+-> Checking t1 (Years: 2011,2013, Days: 75,72)... SUCCESS: 3734.22
+ -> Checking t2 (Years: 2011,2013, Days: 75,72)... SUCCESS: 3734.22
+ -> Checking t3 (Years: 2011,2013, Days: 75,72)... SUCCESS: 3734.22
+ -> Checking n1 (Years: 2011,2013, Days: 75,72)... SUCCESS: 3725.09
+ -> Checking n2 (Years: 2011,2013, Days: 75,72)... SUCCESS: 3737.77
+ -> Checking n3 (Years: 2011,2013, Days: 75,72)... SUCCESS: 3737.11
+ -> Checking n4 (Years: 2011,2013, Days: 75,72)... SUCCESS: 3736.90
+ -> Checking t1 (Years: 2012,2014, Days: 57,57)... SUCCESS: 3735.55
+ -> Checking t2 (Years: 2012,2014, Days: 57,57)... SUCCESS: 3735.55
+ -> Checking t3 (Years: 2012,2014, Days: 57,57)... SUCCESS: 3735.55
+ -> Checking n1 (Years: 2012,2014, Days: 57,57)... SUCCESS: 3720.19
+ -> Checking n2 (Years: 2012,2014, Days: 57,57)... SUCCESS: 3738.55
+ -> Checking n3 (Years: 2012,2014, Days: 57,57)... SUCCESS: 3741.23
+ -> Checking n4 (Years: 2012,2014, Days: 57,57)... SUCCESS: 3742.23
+
+Standard PEST++ output file written to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Shukla_2018/output_somsc.txt'
+Averaged comparison data saved to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Shukla_2018/averaged_somsc_comparison.csv'
+Plot saved to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Shukla_2018/observed_vs_modeled_somsc.png'
 
 
 --- Averaged SOMSC Comparison Data ---
-NOTE: 'averaged_somsc_comparison.csv' not found. This may be because the 'extract_somsc.py' script failed or does not produce this file.
+RESULT: OK for Calibration - All points have simulated >= observed (no shortfalls).
+
+--- Point-wise delta (obs vs sim) ---
+Rule: FAIL if simulated < observed (percent_diff < 0); PASS if simulated >= observed. Any positive gap passes (no upper limit).
+Rows in comparison file (n): 14
+Rows passing delta rule (sim >= obs): 14
+Rows with shortfall (sim < obs): 0
+Rows with zero simulated: 0
+Rows with missing simulated: 0
+Rows with invalid/missing observed (cannot compute %): 0
+
+         Observation  Observed   Simulated Difference
+shukla_2018_t1_somsc    1657.0 3734.217169   +125.36%
+shukla_2018_t2_somsc    1868.0 3734.217169    +99.90%
+shukla_2018_t3_somsc    1856.0 3734.217169   +101.20%
+shukla_2018_n1_somsc    2009.0 3725.089900    +85.42%
+shukla_2018_n2_somsc    1854.0 3737.770175   +101.61%
+shukla_2018_n3_somsc    1761.0 3737.106975   +112.22%
+shukla_2018_n4_somsc    1551.0 3736.901625   +140.93%
+shukla_2018_t1_somsc    1468.0 3735.548725   +154.47%
+shukla_2018_t2_somsc    1652.0 3735.548725   +126.12%
+shukla_2018_t3_somsc    1505.0 3735.548725   +148.21%
+shukla_2018_n1_somsc    1530.0 3720.191525   +143.15%
+shukla_2018_n2_somsc    1554.0 3738.547425   +140.58%
+shukla_2018_n3_somsc    1359.0 3741.228300   +175.29%
+shukla_2018_n4_somsc    1451.0 3742.227650   +157.91%
+
+Status: PASS - No shortfalls; simulated meets or exceeds observed.
+
+--- Treatment fit (obs vs sim) ---
+R² cutoff (minimum for PASS): 0.50
+Paired points (n): 14
+R²: 0.1309
+RMSE: 2095.13 g C / m²
+Status: FLAG - R² < 0.50.
+Action: Review `.sch` files and observation timing in `observations/Shukla_2018_obs.csv`.
+
+observation_name,treatment_name,target_years,target_day,observed_value,simulated_value_avg
+shukla_2018_t1_somsc,t1,"2011,2013","75,72",1657.0,3734.21716875
+shukla_2018_t2_somsc,t2,"2011,2013","75,72",1868.0,3734.21716875
+shukla_2018_t3_somsc,t3,"2011,2013","75,72",1856.0,3734.21716875
+shukla_2018_n1_somsc,n1,"2011,2013","75,72",2009.0,3725.0898999999995
+shukla_2018_n2_somsc,n2,"2011,2013","75,72",1854.0,3737.770175
+shukla_2018_n3_somsc,n3,"2011,2013","75,72",1761.0,3737.1069749999992
+shukla_2018_n4_somsc,n4,"2011,2013","75,72",1551.0,3736.901625
+shukla_2018_t1_somsc,t1,"2012,2014","57,57",1468.0,3735.548725
+shukla_2018_t2_somsc,t2,"2012,2014","57,57",1652.0,3735.548725
+shukla_2018_t3_somsc,t3,"2012,2014","57,57",1505.0,3735.548725
+shukla_2018_n1_somsc,n1,"2012,2014","57,57",1530.0,3720.191525
+shukla_2018_n2_somsc,n2,"2012,2014","57,57",1554.0,3738.547425
+shukla_2018_n3_somsc,n3,"2012,2014","57,57",1359.0,3741.2283000000007
+shukla_2018_n4_somsc,n4,"2012,2014","57,57",1451.0,3742.2276499999994

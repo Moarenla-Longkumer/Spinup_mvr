@@ -12,9 +12,9 @@ Rows with zero simulated: 0
 Rows with missing simulated: 0
 Rows with invalid/missing observed (cannot compute %): 0
 
-                                   Observation  Observed  Simulated              Difference
-ramu_2024_alfisol_t1_alfisol_n2oflux_2010_2010     0.130   684.8385 +526698.85% [OVER >50%]
-ramu_2024_alfisol_t2_alfisol_n2oflux_2010_2010     0.985  1606.5510 +163001.62% [OVER >50%]
+                                   Observation  Observed  Simulated           Difference
+ramu_2024_alfisol_t1_alfisol_n2oflux_2010_2010     130.0   608.9742 +368.44% [OVER >50%]
+ramu_2024_alfisol_t2_alfisol_n2oflux_2010_2010     985.0  1483.5424  +50.61% [OVER >50%]
 
 Status: FLAG - At least one row failed the delta rule.
 Action: Review treatment `.sch` files and period dates (start_target_year/day, target_year/day) in `observations/Ramu_2024_Alfisol_obs.csv`.
@@ -23,7 +23,7 @@ Action: Review treatment `.sch` files and period dates (start_target_year/day, t
 R² cutoff (minimum for PASS): 0.50
 Paired points (n): 2
 R²: 1.0000
-RMSE: 1234.23
+RMSE: 488.86
 Status: PASS - R² >= 0.50 with n >= 2.
 
 
@@ -32,8 +32,8 @@ Status: Successful Run
 
 --- Output ---
 [INFO] N2O observation rows: 2
- -> t1_alfisol period 2010-173 to 2010-295... SUCCESS: sim=684.8385
- -> t2_alfisol period 2010-173 to 2010-295... SUCCESS: sim=1606.5510
+ -> t1_alfisol period 2010-173 to 2010-295... SUCCESS: obs=130.0000 sim=608.9742 (g N ha-1)
+ -> t2_alfisol period 2010-173 to 2010-295... SUCCESS: obs=985.0000 sim=1483.5424 (g N ha-1)
 
 PEST++ output written to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Ramu_2024_Alfisol/output_n2o.txt'
 Averaged comparison data saved to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Ramu_2024_Alfisol/averaged_n2o_comparison.csv'

@@ -1,17 +1,17 @@
 SOMSC Check Summary for Site: Kumar_2022
 
-RESULT: Model NEEDS INVESTIGATION - Base SOMSC is below SoilGrids observation (-86.68%).
+RESULT: Model NEEDS INVESTIGATION - Base SOMSC is below SoilGrids observation (-90.57%).
 
 --- Spinup Analysis ---
-Initial SOMSC (Year 0): 1,951.43 g C / m²
-Change during Equilibrium Phase: +147.54 g C / m²
-Change during Base Phase: -1,408.67 g C / m²
-Final SOMSC at end of Base Phase: 705.50 g C / m²
+Initial SOMSC (Year 0): 1,891.52 g C / m²
+Change during Equilibrium Phase: -529.91 g C / m²
+Change during Base Phase: -875.47 g C / m²
+Final SOMSC at end of Base Phase: 499.55 g C / m²
 
 --- SoilGrids Comparison ---
 SoilGrids Observed Value: 5,298.17 g C / m²
-Model is 86.68% lower than observation.
-(Difference: -4,592.67 g C / m²)
+Model is 90.57% lower than observation.
+(Difference: -4,798.62 g C / m²)
 
 Rule: FAIL if model < observation; PASS if model >= observation. Any positive gap passes (no upper limit).
 
@@ -21,47 +21,47 @@ Treatments assessed (n): 9
 Experiments with SOMSC increase: 6, SOMSC decrease: 3
 
 SOMSC Increase (g C / m²):
-  + PRB-MC (+139.41)
-  + PRB-MM (+54.38)
-  + PRB-MW (+160.18)
-  + ZT-MC (+183.63)
-  + ZT-MM (+95.76)
-  + ZT-MW (+205.88)
+  + PRB-MC (+101.00)
+  + PRB-MM (+22.21)
+  + PRB-MW (+117.70)
+  + ZT-MC (+140.25)
+  + ZT-MM (+58.31)
+  + ZT-MW (+157.82)
 
 SOMSC Decrease (g C / m²):
-  - CT-MC (-74.20)
-  - CT-MM (-117.02)
-  - CT-MW (-56.17)
+  - CT-MC (-83.67)
+  - CT-MM (-121.11)
+  - CT-MW (-70.27)
 
 --- Experimental Analysis ---
-'kumar_2022_ct-mc_somsc' Change: -74.20 g C / m² (End value: 5,224.11)
-'kumar_2022_ct-mm_somsc' Change: -117.02 g C / m² (End value: 5,181.28)
-'kumar_2022_ct-mw_somsc' Change: -56.17 g C / m² (End value: 5,242.13)
-'kumar_2022_prb-mc_somsc' Change: +139.41 g C / m² (End value: 5,437.72)
-'kumar_2022_prb-mm_somsc' Change: +54.38 g C / m² (End value: 5,352.69)
-'kumar_2022_prb-mw_somsc' Change: +160.18 g C / m² (End value: 5,458.48)
-'kumar_2022_zt-mc_somsc' Change: +183.63 g C / m² (End value: 5,481.93)
-'kumar_2022_zt-mm_somsc' Change: +95.76 g C / m² (End value: 5,394.06)
-'kumar_2022_zt-mw_somsc' Change: +205.88 g C / m² (End value: 5,504.18)
+'kumar_2022_ct-mc_somsc' Change: -83.67 g C / m² (End value: 5,214.61)
+'kumar_2022_ct-mm_somsc' Change: -121.11 g C / m² (End value: 5,177.18)
+'kumar_2022_ct-mw_somsc' Change: -70.27 g C / m² (End value: 5,228.02)
+'kumar_2022_prb-mc_somsc' Change: +101.00 g C / m² (End value: 5,399.29)
+'kumar_2022_prb-mm_somsc' Change: +22.21 g C / m² (End value: 5,320.50)
+'kumar_2022_prb-mw_somsc' Change: +117.70 g C / m² (End value: 5,415.98)
+'kumar_2022_zt-mc_somsc' Change: +140.25 g C / m² (End value: 5,438.53)
+'kumar_2022_zt-mm_somsc' Change: +58.31 g C / m² (End value: 5,356.60)
+'kumar_2022_zt-mw_somsc' Change: +157.82 g C / m² (End value: 5,456.11)
 
-Average SOMSC at end of all experimental phases: 5,364.06 g C / m²
+Average SOMSC at end of all experimental phases: 5,334.09 g C / m²
 
 --- Calibration Script Test ---
 Status: Successful Run
 
 --- Output ---
--> Checking zt (Years: 2018, Day: 175)... SUCCESS: 5475.29
- -> Checking prb (Years: 2018, Day: 175)... SUCCESS: 5431.20
- -> Checking ct (Years: 2018, Day: 175)... SUCCESS: 5231.59
- -> Checking mm (Years: 2018, Day: 175)... SUCCESS: 5324.25
- -> Checking mw (Years: 2018, Day: 175)... SUCCESS: 5417.24
- -> Checking mc (Years: 2018, Day: 175)... SUCCESS: 5396.60
- -> Checking zt (Years: 2018, Day: 312)... SUCCESS: 5464.44
- -> Checking prb (Years: 2018, Day: 312)... SUCCESS: 5420.60
- -> Checking ct (Years: 2018, Day: 312)... SUCCESS: 5219.48
- -> Checking mm (Years: 2018, Day: 312)... SUCCESS: 5313.25
- -> Checking mw (Years: 2018, Day: 312)... SUCCESS: 5405.88
- -> Checking mc (Years: 2018, Day: 312)... SUCCESS: 5385.39
+-> Checking zt (Years: 2018, Days: 175)... SUCCESS: 5433.04
+ -> Checking prb (Years: 2018, Days: 175)... SUCCESS: 5394.04
+ -> Checking ct (Years: 2018, Days: 175)... SUCCESS: 5222.70
+ -> Checking mm (Years: 2018, Days: 175)... SUCCESS: 5299.84
+ -> Checking mw (Years: 2018, Days: 175)... SUCCESS: 5383.10
+ -> Checking mc (Years: 2018, Days: 175)... SUCCESS: 5366.85
+ -> Checking zt (Years: 2018, Days: 312)... SUCCESS: 5421.30
+ -> Checking prb (Years: 2018, Days: 312)... SUCCESS: 5382.72
+ -> Checking ct (Years: 2018, Days: 312)... SUCCESS: 5210.13
+ -> Checking mm (Years: 2018, Days: 312)... SUCCESS: 5288.50
+ -> Checking mw (Years: 2018, Days: 312)... SUCCESS: 5370.84
+ -> Checking mc (Years: 2018, Days: 312)... SUCCESS: 5354.80
 
 Standard PEST++ output file written to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Kumar_2022/output_somsc.txt'
 

@@ -12,22 +12,22 @@ Rows with missing simulated: 0
 Rows with invalid/missing observed (cannot compute %): 16
 
                             Observation  Observed  Simulated         Difference
-          dhadli_2016_t1_cgrain_c6_2013       NaN   145.8274 FLAG (invalid obs)
-          dhadli_2016_t2_cgrain_c6_2013       NaN   170.7448 FLAG (invalid obs)
-          dhadli_2016_t4_cgrain_c6_2013       NaN   179.6927 FLAG (invalid obs)
-          dhadli_2016_t5_cgrain_c6_2013       NaN    19.1712 FLAG (invalid obs)
-       dhadli_2016_t1_cgrain_sw3eg_2014       NaN   140.6544 FLAG (invalid obs)
-       dhadli_2016_t2_cgrain_sw3eg_2014       NaN   148.4908 FLAG (invalid obs)
-       dhadli_2016_t4_cgrain_sw3eg_2014       NaN   148.4908 FLAG (invalid obs)
-       dhadli_2016_t5_cgrain_sw3eg_2014       NaN    12.7051 FLAG (invalid obs)
-   dhadli_2016_t1_aglivc-cgrain_c6_2013       NaN   154.0923 FLAG (invalid obs)
-   dhadli_2016_t2_aglivc-cgrain_c6_2013       NaN   179.2937 FLAG (invalid obs)
-   dhadli_2016_t4_aglivc-cgrain_c6_2013       NaN   186.1681 FLAG (invalid obs)
-   dhadli_2016_t5_aglivc-cgrain_c6_2013       NaN    18.3729 FLAG (invalid obs)
-dhadli_2016_t1_aglivc-cgrain_sw3eg_2014       NaN   266.4630 FLAG (invalid obs)
-dhadli_2016_t2_aglivc-cgrain_sw3eg_2014       NaN   277.5468 FLAG (invalid obs)
-dhadli_2016_t4_aglivc-cgrain_sw3eg_2014       NaN   277.5469 FLAG (invalid obs)
-dhadli_2016_t5_aglivc-cgrain_sw3eg_2014       NaN    21.8354 FLAG (invalid obs)
+          dhadli_2016_t1_cgrain_c6_2013       NaN   108.0327 FLAG (invalid obs)
+          dhadli_2016_t2_cgrain_c6_2013       NaN   133.5208 FLAG (invalid obs)
+          dhadli_2016_t4_cgrain_c6_2013       NaN   167.1237 FLAG (invalid obs)
+          dhadli_2016_t5_cgrain_c6_2013       NaN    13.7060 FLAG (invalid obs)
+       dhadli_2016_t1_cgrain_sw3eg_2014       NaN   117.9654 FLAG (invalid obs)
+       dhadli_2016_t2_cgrain_sw3eg_2014       NaN   145.6841 FLAG (invalid obs)
+       dhadli_2016_t4_cgrain_sw3eg_2014       NaN   145.1564 FLAG (invalid obs)
+       dhadli_2016_t5_cgrain_sw3eg_2014       NaN     9.3379 FLAG (invalid obs)
+   dhadli_2016_t1_aglivc-cgrain_c6_2013       NaN   115.0758 FLAG (invalid obs)
+   dhadli_2016_t2_aglivc-cgrain_c6_2013       NaN   142.2570 FLAG (invalid obs)
+   dhadli_2016_t4_aglivc-cgrain_c6_2013       NaN   176.0669 FLAG (invalid obs)
+   dhadli_2016_t5_aglivc-cgrain_c6_2013       NaN    12.4000 FLAG (invalid obs)
+dhadli_2016_t1_aglivc-cgrain_sw3eg_2014       NaN   226.7786 FLAG (invalid obs)
+dhadli_2016_t2_aglivc-cgrain_sw3eg_2014       NaN   275.2082 FLAG (invalid obs)
+dhadli_2016_t4_aglivc-cgrain_sw3eg_2014       NaN   275.5310 FLAG (invalid obs)
+dhadli_2016_t5_aglivc-cgrain_sw3eg_2014       NaN    15.0495 FLAG (invalid obs)
 
 Status: FLAG - At least one row failed the delta rule.
 Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_crop`, and `target_variable` in `observations/Dhadli_2016_obs.csv`.

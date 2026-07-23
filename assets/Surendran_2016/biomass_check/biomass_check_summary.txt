@@ -12,12 +12,12 @@ Rows with missing simulated: 0
 Rows with invalid/missing observed (cannot compute %): 0
 
                        Observation  Observed  Simulated          Difference
-surendran_2016_trt_t1_s1_cgrain_sc    4008.0  351.18145 -91.24% [SHORTFALL]
-surendran_2016_trt_t1_s2_cgrain_sc    4496.0  421.60835 -90.62% [SHORTFALL]
-surendran_2016_trt_t2_s1_cgrain_sc    3776.0  343.28810 -90.91% [SHORTFALL]
-surendran_2016_trt_t2_s2_cgrain_sc    4328.0  382.37175 -91.17% [SHORTFALL]
-surendran_2016_trt_t3_s1_cgrain_sc    3592.0  352.19160 -90.20% [SHORTFALL]
-surendran_2016_trt_t3_s2_cgrain_sc    4192.0  418.72105 -90.01% [SHORTFALL]
+surendran_2016_trt_t1_s1_cgrain_sc    4008.0  325.98730 -91.87% [SHORTFALL]
+surendran_2016_trt_t1_s2_cgrain_sc    4496.0  410.91855 -90.86% [SHORTFALL]
+surendran_2016_trt_t2_s1_cgrain_sc    3776.0  314.43770 -91.67% [SHORTFALL]
+surendran_2016_trt_t2_s2_cgrain_sc    4328.0  365.25885 -91.56% [SHORTFALL]
+surendran_2016_trt_t3_s1_cgrain_sc    3592.0  324.70695 -90.96% [SHORTFALL]
+surendran_2016_trt_t3_s2_cgrain_sc    4192.0  401.91745 -90.41% [SHORTFALL]
 
 Status: FLAG - At least one row failed the delta rule.
 Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_crop`, and `target_variable` in `observations/Surendran_2016_obs.csv`.
@@ -25,8 +25,8 @@ Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_cro
 --- Treatment fit (obs vs sim) ---
 R² cutoff (minimum for PASS): 0.50
 Paired points (n): 6
-R²: 0.6661
-RMSE: 3698.16 g C / m²
+R²: 0.7135
+RMSE: 3718.66 g C / m²
 Status: PASS - R² >= 0.50 with n >= 2.
 
 

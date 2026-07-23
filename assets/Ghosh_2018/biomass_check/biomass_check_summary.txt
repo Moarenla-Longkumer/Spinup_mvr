@@ -12,12 +12,12 @@ Rows with missing simulated: 0
 Rows with invalid/missing observed (cannot compute %): 0
 
                     Observation   Observed  Simulated          Difference
-ghosh_2018_t1_cgrain_sw3eg_2014  58.765432    27.5168 -53.18% [SHORTFALL]
-ghosh_2018_t2_cgrain_sw3eg_2014  92.148148   106.3716             +15.44%
-ghosh_2018_t3_cgrain_sw3eg_2014  74.074074    36.1198 -51.24% [SHORTFALL]
-ghosh_2018_t4_cgrain_sw3eg_2014 123.950617    70.5003 -43.12% [SHORTFALL]
-ghosh_2018_t5_cgrain_sw3eg_2014 100.246914    75.9189 -24.27% [SHORTFALL]
-ghosh_2018_t6_cgrain_sw3eg_2014  94.320988    75.9944 -19.43% [SHORTFALL]
+ghosh_2018_t1_cgrain_sw3eg_2014  58.765432    15.5026 -73.62% [SHORTFALL]
+ghosh_2018_t2_cgrain_sw3eg_2014  92.148148   100.3137              +8.86%
+ghosh_2018_t3_cgrain_sw3eg_2014  74.074074    23.8374 -67.82% [SHORTFALL]
+ghosh_2018_t4_cgrain_sw3eg_2014 123.950617    61.7164 -50.21% [SHORTFALL]
+ghosh_2018_t5_cgrain_sw3eg_2014 100.246914    67.4216 -32.74% [SHORTFALL]
+ghosh_2018_t6_cgrain_sw3eg_2014  94.320988    67.4967 -28.44% [SHORTFALL]
 
 Status: FLAG - At least one row failed the delta rule.
 Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_crop`, and `target_variable` in `observations/Ghosh_2018_obs.csv`.
@@ -25,8 +25,8 @@ Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_cro
 --- Treatment fit (obs vs sim) ---
 R² cutoff (minimum for PASS): 0.50
 Paired points (n): 6
-R²: 0.4026
-RMSE: 32.67 g C / m²
+R²: 0.4030
+RMSE: 41.09 g C / m²
 Status: FLAG - R² < 0.50 (poor obs–sim agreement).
 Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_crop`, and `target_variable` in `observations/Ghosh_2018_obs.csv`.
 

@@ -1,17 +1,17 @@
 SOMSC Check Summary for Site: Ma_2021
 
-RESULT: Model NEEDS INVESTIGATION - Base SOMSC is below SoilGrids observation (-45.07%).
+RESULT: Model NEEDS INVESTIGATION - Base SOMSC is below SoilGrids observation (-79.35%).
 
 --- Spinup Analysis ---
-Initial SOMSC (Year 0): 2,034.75 g C / m²
-Change during Equilibrium Phase: +2,692.06 g C / m²
-Change during Base Phase: -1,732.89 g C / m²
-Final SOMSC at end of Base Phase: 3,040.50 g C / m²
+Initial SOMSC (Year 0): 1,926.03 g C / m²
+Change during Equilibrium Phase: +79.67 g C / m²
+Change during Base Phase: -898.32 g C / m²
+Final SOMSC at end of Base Phase: 1,142.75 g C / m²
 
 --- SoilGrids Comparison ---
 SoilGrids Observed Value: 5,534.95 g C / m²
-Model is 45.07% lower than observation.
-(Difference: -2,494.45 g C / m²)
+Model is 79.35% lower than observation.
+(Difference: -4,392.20 g C / m²)
 
 Rule: FAIL if model < observation; PASS if model >= observation. Any positive gap passes (no upper limit).
 
@@ -21,22 +21,22 @@ Treatments assessed (n): 5
 Experiments with SOMSC increase: 4, SOMSC decrease: 1
 
 SOMSC Increase (g C / m²):
-  + S (+257.52)
-  + SB (+244.00)
-  + SI (+257.52)
-  + SM (+257.52)
+  + S (+155.55)
+  + SB (+166.88)
+  + SI (+155.55)
+  + SM (+155.55)
 
 SOMSC Decrease (g C / m²):
-  - CK (-29.25)
+  - CK (-36.74)
 
 --- Experimental Analysis ---
-'ma_2021_ck_somsc' Change: -29.25 g C / m² (End value: 5,505.81)
-'ma_2021_s_somsc' Change: +257.52 g C / m² (End value: 5,792.58)
-'ma_2021_sb_somsc' Change: +244.00 g C / m² (End value: 5,779.06)
-'ma_2021_si_somsc' Change: +257.52 g C / m² (End value: 5,792.58)
-'ma_2021_sm_somsc' Change: +257.52 g C / m² (End value: 5,792.58)
+'ma_2021_ck_somsc' Change: -36.74 g C / m² (End value: 5,498.31)
+'ma_2021_s_somsc' Change: +155.55 g C / m² (End value: 5,690.60)
+'ma_2021_sb_somsc' Change: +166.88 g C / m² (End value: 5,701.92)
+'ma_2021_si_somsc' Change: +155.55 g C / m² (End value: 5,690.60)
+'ma_2021_sm_somsc' Change: +155.55 g C / m² (End value: 5,690.60)
 
-Average SOMSC at end of all experimental phases: 5,732.53 g C / m²
+Average SOMSC at end of all experimental phases: 5,654.40 g C / m²
 
 --- Calibration Script Test ---
 Status: Successful Run

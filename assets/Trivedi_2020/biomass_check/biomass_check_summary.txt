@@ -5,29 +5,29 @@ RESULT: NEEDS INVESTIGATION - Model below observation and/or invalid comparison 
 --- Point-wise delta (obs vs sim) ---
 Rule: FAIL if simulated < observed (percent_diff < 0); PASS if simulated >= observed. Any positive gap passes (no upper limit).
 Rows in comparison file (n): 16
-Rows passing delta rule (sim >= obs): 8
-Rows with shortfall (sim < obs): 8
+Rows passing delta rule (sim >= obs): 6
+Rows with shortfall (sim < obs): 10
 Rows with zero simulated: 0
 Rows with missing simulated: 0
 Rows with invalid/missing observed (cannot compute %): 0
 
                              Observation  Observed  Simulated          Difference
-      trivedi_2020_trt_control_cgrain_c6    22.360  36.499102             +63.23%
-            trivedi_2020_trt_n_cgrain_c6    18.920 152.564735            +706.37%
-          trivedi_2020_trt_fym_cgrain_c6   124.700 110.469323 -11.41% [SHORTFALL]
-          trivedi_2020_trt_npk_cgrain_c6    62.780 152.361769            +142.69%
-    trivedi_2020_trt_fympk_adj_cgrain_c6   133.730 126.152172  -5.67% [SHORTFALL]
-         trivedi_2020_trt_npkl_cgrain_c6   170.710 152.037020 -10.94% [SHORTFALL]
-   trivedi_2020_trt_fympkl_adj_cgrain_c6   125.130 126.152172              +0.82%
-           trivedi_2020_trt_nl_cgrain_c6   101.480 152.058015             +49.84%
-   trivedi_2020_trt_control_cgrain_sw3eg    32.802  21.721460 -33.78% [SHORTFALL]
-         trivedi_2020_trt_n_cgrain_sw3eg     7.854 136.081602           +1632.64%
-       trivedi_2020_trt_fym_cgrain_sw3eg   106.260  75.192937 -29.24% [SHORTFALL]
-       trivedi_2020_trt_npk_cgrain_sw3eg    85.932 135.869525             +58.11%
- trivedi_2020_trt_fympk_adj_cgrain_sw3eg   112.728  72.037055 -36.10% [SHORTFALL]
-      trivedi_2020_trt_npkl_cgrain_sw3eg   166.782 131.593970 -21.10% [SHORTFALL]
-trivedi_2020_trt_fympkl_adj_cgrain_sw3eg   100.716  72.037055 -28.48% [SHORTFALL]
-        trivedi_2020_trt_nl_cgrain_sw3eg    77.154 131.661904             +70.65%
+      trivedi_2020_trt_control_cgrain_c6    22.360  19.101342 -14.57% [SHORTFALL]
+            trivedi_2020_trt_n_cgrain_c6    18.920 141.479063            +647.78%
+          trivedi_2020_trt_fym_cgrain_c6   124.700  91.549217 -26.58% [SHORTFALL]
+          trivedi_2020_trt_npk_cgrain_c6    62.780 141.242400            +124.98%
+    trivedi_2020_trt_fympk_adj_cgrain_c6   133.730 105.973628 -20.76% [SHORTFALL]
+         trivedi_2020_trt_npkl_cgrain_c6   170.710 140.801265 -17.52% [SHORTFALL]
+   trivedi_2020_trt_fympkl_adj_cgrain_c6   125.130 105.973628 -15.31% [SHORTFALL]
+           trivedi_2020_trt_nl_cgrain_c6   101.480 140.842057             +38.79%
+   trivedi_2020_trt_control_cgrain_sw3eg    32.802  11.924126 -63.65% [SHORTFALL]
+         trivedi_2020_trt_n_cgrain_sw3eg     7.854 125.526925           +1498.25%
+       trivedi_2020_trt_fym_cgrain_sw3eg   106.260  67.679952 -36.31% [SHORTFALL]
+       trivedi_2020_trt_npk_cgrain_sw3eg    85.932 125.041489             +45.51%
+ trivedi_2020_trt_fympk_adj_cgrain_sw3eg   112.728  64.743953 -42.57% [SHORTFALL]
+      trivedi_2020_trt_npkl_cgrain_sw3eg   166.782 122.830266 -26.35% [SHORTFALL]
+trivedi_2020_trt_fympkl_adj_cgrain_sw3eg   100.716  64.743953 -35.72% [SHORTFALL]
+        trivedi_2020_trt_nl_cgrain_sw3eg    77.154 122.909009             +59.30%
 
 Status: FLAG - At least one row failed the delta rule.
 Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_crop`, and `target_variable` in `observations/Trivedi_2020_obs.csv`.
@@ -35,8 +35,8 @@ Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_cro
 --- Treatment fit (obs vs sim) ---
 R² cutoff (minimum for PASS): 0.50
 Paired points (n): 16
-R²: 0.0659
-RMSE: 59.14 g C / m²
+R²: 0.0607
+RMSE: 56.34 g C / m²
 Status: FLAG - R² < 0.50 (poor obs–sim agreement).
 Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_crop`, and `target_variable` in `observations/Trivedi_2020_obs.csv`.
 

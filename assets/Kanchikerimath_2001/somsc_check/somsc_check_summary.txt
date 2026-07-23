@@ -1,17 +1,17 @@
 SOMSC Check Summary for Site: Kanchikerimath_2001
 
-RESULT: OK for Calibration - Base SOMSC meets or exceeds SoilGrids observation.
+RESULT: Model NEEDS INVESTIGATION - Base SOMSC is below SoilGrids observation (-72.11%).
 
 --- Spinup Analysis ---
-Initial SOMSC (Year 0): 1,916.88 g C / m²
-Change during Equilibrium Phase: +814.90 g C / m²
-Change during Base Phase: +2,627.21 g C / m²
-Final SOMSC at end of Base Phase: 5,397.24 g C / m²
+Initial SOMSC (Year 0): 1,871.93 g C / m²
+Change during Equilibrium Phase: +658.73 g C / m²
+Change during Base Phase: -1,670.62 g C / m²
+Final SOMSC at end of Base Phase: 896.06 g C / m²
 
 --- SoilGrids Comparison ---
 SoilGrids Observed Value: 3,212.94 g C / m²
-Model is 67.98% higher than observation.
-(Difference: +2,184.30 g C / m²)
+Model is 72.11% lower than observation.
+(Difference: -2,316.88 g C / m²)
 
 Rule: FAIL if model < observation; PASS if model >= observation. Any positive gap passes (no upper limit).
 
@@ -21,42 +21,42 @@ Treatments assessed (n): 5
 Experiments with SOMSC increase: 1, SOMSC decrease: 4
 
 SOMSC Increase (g C / m²):
-  + T8 (+2994.99)
+  + T8 (+3943.38)
 
 SOMSC Decrease (g C / m²):
-  - T1 (-1350.38)
-  - T10 (-1520.92)
-  - T2 (-1281.72)
-  - T3 (-1241.34)
+  - T1 (-220.34)
+  - T10 (-395.38)
+  - T2 (-158.03)
+  - T3 (-117.81)
 
 --- Experimental Analysis ---
-'kanchikerimath_2001_t1_somsc' Change: -1,350.38 g C / m² (End value: 1,862.50)
-'kanchikerimath_2001_t10_somsc' Change: -1,520.92 g C / m² (End value: 1,691.96)
-'kanchikerimath_2001_t2_somsc' Change: -1,281.72 g C / m² (End value: 1,931.15)
-'kanchikerimath_2001_t3_somsc' Change: -1,241.34 g C / m² (End value: 1,971.53)
-'kanchikerimath_2001_t8_somsc' Change: +2,994.99 g C / m² (End value: 6,207.86)
+'kanchikerimath_2001_t1_somsc' Change: -220.34 g C / m² (End value: 2,992.59)
+'kanchikerimath_2001_t10_somsc' Change: -395.38 g C / m² (End value: 2,817.56)
+'kanchikerimath_2001_t2_somsc' Change: -158.03 g C / m² (End value: 3,054.90)
+'kanchikerimath_2001_t3_somsc' Change: -117.81 g C / m² (End value: 3,095.13)
+'kanchikerimath_2001_t8_somsc' Change: +3,943.38 g C / m² (End value: 7,156.32)
 
-Average SOMSC at end of all experimental phases: 2,733.00 g C / m²
+Average SOMSC at end of all experimental phases: 3,823.30 g C / m²
 
 --- Calibration Script Test ---
 Status: Successful Run
 
 --- Output ---
--> Checking t1 (Years: 1998, Day: 170)... SUCCESS: 1873.04
- -> Checking t2 (Years: 1998, Day: 170)... SUCCESS: 1943.50
- -> Checking t3 (Years: 1998, Day: 170)... SUCCESS: 1984.89
- -> Checking t4 (Years: 1998, Day: 170)... 
+-> Checking t1 (Years: 1998, Days: 170)... SUCCESS: 3003.82
+ -> Checking t2 (Years: 1998, Days: 170)... SUCCESS: 3068.02
+ -> Checking t3 (Years: 1998, Days: 170)... SUCCESS: 3109.49
+ -> Checking t4 (Years: 1998, Days: 170)... 
     [WARN] File missing: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Kanchikerimath_2001/Kanchikerimath_2001_out/Kanchikerimath_2001_T4_output/soilc.out FAILED: No matching data found.
- -> Checking t5 (Years: 1998, Day: 170)... 
+ -> Checking t5 (Years: 1998, Days: 170)... 
     [WARN] File missing: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Kanchikerimath_2001/Kanchikerimath_2001_out/Kanchikerimath_2001_T5_output/soilc.out FAILED: No matching data found.
- -> Checking t6 (Years: 1998, Day: 170)... 
+ -> Checking t6 (Years: 1998, Days: 170)... 
     [WARN] File missing: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Kanchikerimath_2001/Kanchikerimath_2001_out/Kanchikerimath_2001_T6_output/soilc.out FAILED: No matching data found.
- -> Checking t7 (Years: 1998, Day: 170)... 
+ -> Checking t7 (Years: 1998, Days: 170)... 
     [WARN] File missing: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Kanchikerimath_2001/Kanchikerimath_2001_out/Kanchikerimath_2001_T7_output/soilc.out FAILED: No matching data found.
- -> Checking t8 (Years: 1998, Day: 170)... SUCCESS: 6328.41
- -> Checking t9 (Years: 1998, Day: 170)... 
+ -> Checking t8 (Years: 1998, Days: 170)... SUCCESS: 7278.46
+ -> Checking t9 (Years: 1998, Days: 170)... 
     [WARN] File missing: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Kanchikerimath_2001/Kanchikerimath_2001_out/Kanchikerimath_2001_T9_output/soilc.out FAILED: No matching data found.
- -> Checking t10 (Years: 1998, Day: 170)... SUCCESS: 1698.30
+ -> Checking t10 (Years: 1998, Days: 170)... SUCCESS: 2824.15
 
 Standard PEST++ output file written to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Kanchikerimath_2001/output_somsc.txt'
 Averaged comparison data saved to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Kanchikerimath_2001/averaged_somsc_comparison.csv'
@@ -76,10 +76,10 @@ Rows with missing simulated: 0
 Rows with invalid/missing observed (cannot compute %): 4
 
                  Observation  Observed  Simulated         Difference
-kanchikerimath_2001_t1_somsc       0.0  1873.0415 FLAG (invalid obs)
-kanchikerimath_2001_t2_somsc       0.0  1943.4954 FLAG (invalid obs)
-kanchikerimath_2001_t3_somsc       0.0  1984.8852 FLAG (invalid obs)
-kanchikerimath_2001_t8_somsc       0.0  6328.4061 FLAG (invalid obs)
+kanchikerimath_2001_t1_somsc       0.0  3003.8245 FLAG (invalid obs)
+kanchikerimath_2001_t2_somsc       0.0  3068.0196 FLAG (invalid obs)
+kanchikerimath_2001_t3_somsc       0.0  3109.4866 FLAG (invalid obs)
+kanchikerimath_2001_t8_somsc       0.0  7278.4599 FLAG (invalid obs)
 
 Status: FLAG - At least one row failed the delta rule.
 Action: Review treatment `.sch` files, `target_year` / `target_day`, and `target_variable` in `observations/Kanchikerimath_2001_obs.csv`.
@@ -88,12 +88,12 @@ Action: Review treatment `.sch` files, `target_year` / `target_day`, and `target
 R² cutoff (minimum for PASS): 0.50
 Paired points (n): 4
 R²: 0.0000 (flat observations or flat model)
-RMSE: 3580.29 g C / m²
+RMSE: 4502.24 g C / m²
 Status: FLAG - Near-zero variance in observed and/or simulated values.
 Action: Review `.sch` files and observation timing in `observations/Kanchikerimath_2001_obs.csv`.
 
 observation_name,treatment_name,target_years,target_day,observed_value,simulated_value_avg
-kanchikerimath_2001_t1_somsc,t1,1998,170,0.0,1873.0415
-kanchikerimath_2001_t2_somsc,t2,1998,170,0.0,1943.4954
-kanchikerimath_2001_t3_somsc,t3,1998,170,0.0,1984.8852000000002
-kanchikerimath_2001_t8_somsc,t8,1998,170,0.0,6328.4061
+kanchikerimath_2001_t1_somsc,t1,1998,170,0.0,3003.8245
+kanchikerimath_2001_t2_somsc,t2,1998,170,0.0,3068.0195999999996
+kanchikerimath_2001_t3_somsc,t3,1998,170,0.0,3109.4865999999997
+kanchikerimath_2001_t8_somsc,t8,1998,170,0.0,7278.459900000001

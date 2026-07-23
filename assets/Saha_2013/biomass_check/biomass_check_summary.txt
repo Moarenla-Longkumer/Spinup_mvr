@@ -12,18 +12,18 @@ Rows with missing simulated: 0
 Rows with invalid/missing observed (cannot compute %): 0
 
            Observation  Observed  Simulated          Difference
-saha_2013_m0_cgrain_c6   44.2640  78.157883             +76.57%
-saha_2013_m1_cgrain_c6   63.9320  75.800183             +18.56%
-saha_2013_m2_cgrain_c6   72.9960  78.917267              +8.11%
-saha_2013_m3_cgrain_c6   85.2720  74.555733 -12.57% [SHORTFALL]
-saha_2013_m4_cgrain_c6  110.1320  79.004133 -28.26% [SHORTFALL]
-saha_2013_m5_cgrain_c6  100.0560  76.959433 -23.08% [SHORTFALL]
-saha_2013_m0_cgrain_ms   21.4830  35.347650             +64.54%
-saha_2013_m1_cgrain_ms   72.2106  34.155117 -52.70% [SHORTFALL]
-saha_2013_m2_cgrain_ms   79.7874  36.094233 -54.76% [SHORTFALL]
-saha_2013_m3_cgrain_ms   96.2346  37.060017 -61.49% [SHORTFALL]
-saha_2013_m4_cgrain_ms  111.7116  36.179567 -67.61% [SHORTFALL]
-saha_2013_m5_cgrain_ms  104.5506  34.932200 -66.59% [SHORTFALL]
+saha_2013_m0_cgrain_c6   44.2640  83.121583             +87.79%
+saha_2013_m1_cgrain_c6   63.9320  80.688533             +26.21%
+saha_2013_m2_cgrain_c6   72.9960  83.418667             +14.28%
+saha_2013_m3_cgrain_c6   85.2720  78.845967  -7.54% [SHORTFALL]
+saha_2013_m4_cgrain_c6  110.1320  83.512500 -24.17% [SHORTFALL]
+saha_2013_m5_cgrain_c6  100.0560  81.585000 -18.46% [SHORTFALL]
+saha_2013_m0_cgrain_ms   21.4830  36.166667             +68.35%
+saha_2013_m1_cgrain_ms   72.2106  34.636633 -52.03% [SHORTFALL]
+saha_2013_m2_cgrain_ms   79.7874  36.591367 -54.14% [SHORTFALL]
+saha_2013_m3_cgrain_ms   96.2346  37.461283 -61.07% [SHORTFALL]
+saha_2013_m4_cgrain_ms  111.7116  36.674633 -67.17% [SHORTFALL]
+saha_2013_m5_cgrain_ms  104.5506  35.453567 -66.09% [SHORTFALL]
 
 Status: FLAG - At least one row failed the delta rule.
 Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_crop`, and `target_variable` in `observations/Saha_2013_obs.csv`.
@@ -31,8 +31,8 @@ Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_cro
 --- Treatment fit (obs vs sim) ---
 R² cutoff (minimum for PASS): 0.50
 Paired points (n): 12
-R²: 0.0004
-RMSE: 41.38 g C / m²
+R²: 0.0007
+RMSE: 41.17 g C / m²
 Status: FLAG - R² < 0.50 (poor obs–sim agreement).
 Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_crop`, and `target_variable` in `observations/Saha_2013_obs.csv`.
 

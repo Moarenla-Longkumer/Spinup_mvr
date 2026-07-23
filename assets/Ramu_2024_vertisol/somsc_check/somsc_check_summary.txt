@@ -1,17 +1,17 @@
 SOMSC Check Summary for Site: Ramu_2024_vertisol
 
-RESULT: Model NEEDS INVESTIGATION - Base SOMSC is below SoilGrids observation (-46.62%).
+RESULT: Model NEEDS INVESTIGATION - Base SOMSC is below SoilGrids observation (-37.66%).
 
 --- Spinup Analysis ---
-Initial SOMSC (Year 0): 1,932.72 g C / m²
-Change during Equilibrium Phase: +2,558.88 g C / m²
-Change during Base Phase: -2,318.23 g C / m²
-Final SOMSC at end of Base Phase: 2,190.15 g C / m²
+Initial SOMSC (Year 0): 1,958.03 g C / m²
+Change during Equilibrium Phase: +2,884.97 g C / m²
+Change during Base Phase: -2,304.92 g C / m²
+Final SOMSC at end of Base Phase: 2,557.96 g C / m²
 
 --- SoilGrids Comparison ---
 SoilGrids Observed Value: 4,103.06 g C / m²
-Model is 46.62% lower than observation.
-(Difference: -1,912.91 g C / m²)
+Model is 37.66% lower than observation.
+(Difference: -1,545.10 g C / m²)
 
 Rule: FAIL if model < observation; PASS if model >= observation. Any positive gap passes (no upper limit).
 
@@ -24,14 +24,14 @@ SOMSC Increase (g C / m²):
   (none)
 
 SOMSC Decrease (g C / m²):
-  - T1_Vertisol (-2.62)
-  - T2_Vertisol (-2.63)
+  - T1_Vertisol (-3.73)
+  - T2_Vertisol (-3.77)
 
 --- Experimental Analysis ---
-'ramu_2024_vertisol_t1_vertisol_somsc' Change: -2.62 g C / m² (End value: 4,100.42)
-'ramu_2024_vertisol_t2_vertisol_somsc' Change: -2.63 g C / m² (End value: 4,100.41)
+'ramu_2024_vertisol_t1_vertisol_somsc' Change: -3.73 g C / m² (End value: 4,099.31)
+'ramu_2024_vertisol_t2_vertisol_somsc' Change: -3.77 g C / m² (End value: 4,099.27)
 
-Average SOMSC at end of all experimental phases: 4,100.41 g C / m²
+Average SOMSC at end of all experimental phases: 4,099.29 g C / m²
 
 --- Calibration Script Test ---
 Status: Successful Run

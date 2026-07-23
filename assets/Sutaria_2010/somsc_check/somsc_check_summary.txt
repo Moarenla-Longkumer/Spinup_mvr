@@ -1,0 +1,111 @@
+SOMSC Check Summary for Site: Sutaria_2010
+
+RESULT: Model NEEDS INVESTIGATION - Base SOMSC is below SoilGrids observation (-95.79%).
+
+--- Spinup Analysis ---
+Initial SOMSC (Year 0): 1,893.20 g C / m²
+Change during Equilibrium Phase: +2,572.27 g C / m²
+Change during Base Phase: -4,355.01 g C / m²
+Final SOMSC at end of Base Phase: 131.10 g C / m²
+
+--- SoilGrids Comparison ---
+SoilGrids Observed Value: 3,113.04 g C / m²
+Model is 95.79% lower than observation.
+(Difference: -2,981.94 g C / m²)
+
+Rule: FAIL if model < observation; PASS if model >= observation. Any positive gap passes (no upper limit).
+
+--- Treatment SOMSC Change Summary ---
+Source: soilc.out (som1c(2) + som2c(2) + som3c)
+Treatments assessed (n): 12
+Experiments with SOMSC increase: 5, SOMSC decrease: 7
+
+SOMSC Increase (g C / m²):
+  + T1_F3 (+47.68)
+  + T2_F2 (+14.26)
+  + T2_F3 (+64.78)
+  + T3_F2 (+15.23)
+  + T3_F3 (+74.77)
+
+SOMSC Decrease (g C / m²):
+  - T1_F0 (-52.69)
+  - T1_F1 (-52.64)
+  - T1_F2 (-2.84)
+  - T2_F0 (-35.72)
+  - T2_F1 (-35.66)
+  - T3_F0 (-43.88)
+  - T3_F1 (-43.80)
+
+--- Experimental Analysis ---
+'sutaria_2010_t1_f0_somsc' Change: -52.69 g C / m² (End value: 3,060.32)
+'sutaria_2010_t1_f1_somsc' Change: -52.64 g C / m² (End value: 3,060.38)
+'sutaria_2010_t1_f2_somsc' Change: -2.84 g C / m² (End value: 3,110.17)
+'sutaria_2010_t1_f3_somsc' Change: +47.68 g C / m² (End value: 3,160.70)
+'sutaria_2010_t2_f0_somsc' Change: -35.72 g C / m² (End value: 3,077.29)
+'sutaria_2010_t2_f1_somsc' Change: -35.66 g C / m² (End value: 3,077.36)
+'sutaria_2010_t2_f2_somsc' Change: +14.26 g C / m² (End value: 3,127.27)
+'sutaria_2010_t2_f3_somsc' Change: +64.78 g C / m² (End value: 3,177.80)
+'sutaria_2010_t3_f0_somsc' Change: -43.88 g C / m² (End value: 3,069.13)
+'sutaria_2010_t3_f1_somsc' Change: -43.80 g C / m² (End value: 3,069.21)
+'sutaria_2010_t3_f2_somsc' Change: +15.23 g C / m² (End value: 3,128.24)
+'sutaria_2010_t3_f3_somsc' Change: +74.77 g C / m² (End value: 3,187.78)
+
+Average SOMSC at end of all experimental phases: 3,108.81 g C / m²
+
+--- Calibration Script Test ---
+Status: Successful Run
+
+--- Output ---
+-> Checking t1 (Years: 2004, Days: 292)... SUCCESS: 3095.63
+ -> Checking t2 (Years: 2004, Days: 292)... SUCCESS: 3110.65
+ -> Checking t3 (Years: 2004, Days: 292)... SUCCESS: 3111.46
+ -> Checking f0 (Years: 2004, Days: 292)... SUCCESS: 3066.55
+ -> Checking f1 (Years: 2004, Days: 292)... SUCCESS: 3066.62
+ -> Checking f2 (Years: 2004, Days: 292)... SUCCESS: 3119.73
+ -> Checking f3 (Years: 2004, Days: 292)... SUCCESS: 3173.46
+
+Standard PEST++ output file written to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sutaria_2010/output_somsc.txt'
+Averaged comparison data saved to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sutaria_2010/averaged_somsc_comparison.csv'
+Plot saved to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sutaria_2010/observed_vs_modeled_somsc.png'
+
+
+--- Averaged SOMSC Comparison Data ---
+RESULT: NEEDS INVESTIGATION - Model below observation and/or invalid comparison rows (see Point-wise delta).
+
+--- Point-wise delta (obs vs sim) ---
+Rule: FAIL if simulated < observed (percent_diff < 0); PASS if simulated >= observed. Any positive gap passes (no upper limit).
+Rows in comparison file (n): 7
+Rows passing delta rule (sim >= obs): 0
+Rows with shortfall (sim < obs): 0
+Rows with zero simulated: 0
+Rows with missing simulated: 0
+Rows with invalid/missing observed (cannot compute %): 7
+
+          Observation  Observed   Simulated         Difference
+sutaria_2010_t1_somsc       0.0 3095.634475 FLAG (invalid obs)
+sutaria_2010_t2_somsc       0.0 3110.648500 FLAG (invalid obs)
+sutaria_2010_t3_somsc       0.0 3111.455600 FLAG (invalid obs)
+sutaria_2010_f0_somsc       0.0 3066.550767 FLAG (invalid obs)
+sutaria_2010_f1_somsc       0.0 3066.617333 FLAG (invalid obs)
+sutaria_2010_f2_somsc       0.0 3119.729933 FLAG (invalid obs)
+sutaria_2010_f3_somsc       0.0 3173.461900 FLAG (invalid obs)
+
+Status: FLAG - At least one row failed the delta rule.
+Action: Review treatment `.sch` files, `target_year` / `target_day`, and `target_variable` in `observations/Sutaria_2010_obs.csv`.
+
+--- Treatment fit (obs vs sim) ---
+R² cutoff (minimum for PASS): 0.50
+Paired points (n): 7
+R²: 0.0000 (flat observations or flat model)
+RMSE: 3106.48 g C / m²
+Status: FLAG - Near-zero variance in observed and/or simulated values.
+Action: Review `.sch` files and observation timing in `observations/Sutaria_2010_obs.csv`.
+
+observation_name,treatment_name,target_years,target_day,observed_value,simulated_value_avg
+sutaria_2010_t1_somsc,t1,2004,292,0.0,3095.6344750000003
+sutaria_2010_t2_somsc,t2,2004,292,0.0,3110.6485
+sutaria_2010_t3_somsc,t3,2004,292,0.0,3111.4556
+sutaria_2010_f0_somsc,f0,2004,292,0.0,3066.5507666666667
+sutaria_2010_f1_somsc,f1,2004,292,0.0,3066.617333333333
+sutaria_2010_f2_somsc,f2,2004,292,0.0,3119.7299333333335
+sutaria_2010_f3_somsc,f3,2004,292,0.0,3173.4619

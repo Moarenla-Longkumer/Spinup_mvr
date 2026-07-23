@@ -1,17 +1,17 @@
 SOMSC Check Summary for Site: Kalyani_2019
 
-RESULT: Model NEEDS INVESTIGATION - Base SOMSC is below SoilGrids observation (-72.48%).
+RESULT: Model NEEDS INVESTIGATION - Base SOMSC is below SoilGrids observation (-72.83%).
 
 --- Spinup Analysis ---
-Initial SOMSC (Year 0): 1,966.47 g C / m²
-Change during Equilibrium Phase: +3,492.29 g C / m²
-Change during Base Phase: -4,587.29 g C / m²
-Final SOMSC at end of Base Phase: 939.20 g C / m²
+Initial SOMSC (Year 0): 1,966.46 g C / m²
+Change during Equilibrium Phase: +3,379.66 g C / m²
+Change during Base Phase: -4,483.29 g C / m²
+Final SOMSC at end of Base Phase: 927.22 g C / m²
 
 --- SoilGrids Comparison ---
 SoilGrids Observed Value: 3,412.65 g C / m²
-Model is 72.48% lower than observation.
-(Difference: -2,473.45 g C / m²)
+Model is 72.83% lower than observation.
+(Difference: -2,485.43 g C / m²)
 
 Rule: FAIL if model < observation; PASS if model >= observation. Any positive gap passes (no upper limit).
 
@@ -21,35 +21,35 @@ Treatments assessed (n): 6
 Experiments with SOMSC increase: 5, SOMSC decrease: 1
 
 SOMSC Increase (g C / m²):
-  + T1 (+248.49)
-  + T2 (+154.24)
-  + T3 (+497.85)
-  + T4 (+307.48)
-  + T6 (+164.38)
+  + T1 (+247.94)
+  + T2 (+153.62)
+  + T3 (+496.39)
+  + T4 (+306.71)
+  + T6 (+163.46)
 
 SOMSC Decrease (g C / m²):
-  - T8 (-0.89)
+  - T8 (-1.31)
 
 --- Experimental Analysis ---
-'kalyani_2019_t1_somsc' Change: +248.49 g C / m² (End value: 3,661.15)
-'kalyani_2019_t2_somsc' Change: +154.24 g C / m² (End value: 3,566.89)
-'kalyani_2019_t3_somsc' Change: +497.85 g C / m² (End value: 3,910.50)
-'kalyani_2019_t4_somsc' Change: +307.48 g C / m² (End value: 3,720.13)
-'kalyani_2019_t6_somsc' Change: +164.38 g C / m² (End value: 3,577.04)
-'kalyani_2019_t8_somsc' Change: -0.89 g C / m² (End value: 3,411.76)
+'kalyani_2019_t1_somsc' Change: +247.94 g C / m² (End value: 3,660.59)
+'kalyani_2019_t2_somsc' Change: +153.62 g C / m² (End value: 3,566.27)
+'kalyani_2019_t3_somsc' Change: +496.39 g C / m² (End value: 3,909.04)
+'kalyani_2019_t4_somsc' Change: +306.71 g C / m² (End value: 3,719.36)
+'kalyani_2019_t6_somsc' Change: +163.46 g C / m² (End value: 3,576.11)
+'kalyani_2019_t8_somsc' Change: -1.31 g C / m² (End value: 3,411.35)
 
-Average SOMSC at end of all experimental phases: 3,641.25 g C / m²
+Average SOMSC at end of all experimental phases: 3,640.46 g C / m²
 
 --- Calibration Script Test ---
 Status: Successful Run
 
 --- Output ---
--> Checking t1 (Years: 2018, Day: 330)... SUCCESS: 3664.39
- -> Checking t2 (Years: 2018, Day: 330)... SUCCESS: 3569.75
- -> Checking t3 (Years: 2018, Day: 330)... SUCCESS: 3914.52
- -> Checking t4 (Years: 2018, Day: 330)... SUCCESS: 3723.49
- -> Checking t6 (Years: 2018, Day: 330)... SUCCESS: 3579.87
- -> Checking t8 (Years: 2018, Day: 330)... SUCCESS: 3414.14
+-> Checking t1 (Years: 2018, Days: 330)... SUCCESS: 3663.81
+ -> Checking t2 (Years: 2018, Days: 330)... SUCCESS: 3569.12
+ -> Checking t3 (Years: 2018, Days: 330)... SUCCESS: 3913.10
+ -> Checking t4 (Years: 2018, Days: 330)... SUCCESS: 3722.70
+ -> Checking t6 (Years: 2018, Days: 330)... SUCCESS: 3578.93
+ -> Checking t8 (Years: 2018, Days: 330)... SUCCESS: 3413.71
 
 Standard PEST++ output file written to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Kalyani_2019/output_somsc.txt'
 Averaged comparison data saved to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Kalyani_2019/averaged_somsc_comparison.csv'
@@ -69,12 +69,12 @@ Rows with missing simulated: 0
 Rows with invalid/missing observed (cannot compute %): 0
 
           Observation  Observed  Simulated Difference
-kalyani_2019_t1_somsc   2158.70  3664.3861    +69.75%
-kalyani_2019_t2_somsc   2129.88  3569.7470    +67.60%
-kalyani_2019_t3_somsc   2202.12  3914.5225    +77.76%
-kalyani_2019_t4_somsc   2175.77  3723.4870    +71.13%
-kalyani_2019_t6_somsc   2175.29  3579.8686    +64.57%
-kalyani_2019_t8_somsc   1937.68  3414.1436    +76.20%
+kalyani_2019_t1_somsc   2158.70  3663.8130    +69.72%
+kalyani_2019_t2_somsc   2129.88  3569.1168    +67.57%
+kalyani_2019_t3_somsc   2202.12  3913.0953    +77.70%
+kalyani_2019_t4_somsc   2175.77  3722.7026    +71.10%
+kalyani_2019_t6_somsc   2175.29  3578.9345    +64.53%
+kalyani_2019_t8_somsc   1937.68  3413.7139    +76.18%
 
 Status: PASS - No shortfalls; simulated meets or exceeds observed.
 
@@ -82,13 +82,13 @@ Status: PASS - No shortfalls; simulated meets or exceeds observed.
 R² cutoff (minimum for PASS): 0.50
 Paired points (n): 6
 R²: 0.6301
-RMSE: 1517.72 g C / m²
+RMSE: 1516.91 g C / m²
 Status: PASS - R² >= 0.50 with n >= 2.
 
 observation_name,treatment_name,target_years,target_day,observed_value,simulated_value_avg
-kalyani_2019_t1_somsc,t1,2018,330,2158.7,3664.3861
-kalyani_2019_t2_somsc,t2,2018,330,2129.88,3569.7470000000003
-kalyani_2019_t3_somsc,t3,2018,330,2202.12,3914.5225
-kalyani_2019_t4_somsc,t4,2018,330,2175.77,3723.4869999999996
-kalyani_2019_t6_somsc,t6,2018,330,2175.29,3579.8686000000002
-kalyani_2019_t8_somsc,t8,2018,330,1937.68,3414.1436
+kalyani_2019_t1_somsc,t1,2018,330,2158.7,3663.8129999999996
+kalyani_2019_t2_somsc,t2,2018,330,2129.88,3569.1168
+kalyani_2019_t3_somsc,t3,2018,330,2202.12,3913.0953
+kalyani_2019_t4_somsc,t4,2018,330,2175.77,3722.7026
+kalyani_2019_t6_somsc,t6,2018,330,2175.29,3578.9345
+kalyani_2019_t8_somsc,t8,2018,330,1937.68,3413.7139

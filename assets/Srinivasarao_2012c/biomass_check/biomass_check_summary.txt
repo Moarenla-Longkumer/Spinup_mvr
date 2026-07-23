@@ -5,167 +5,167 @@ RESULT: NEEDS INVESTIGATION - Model below observation and/or invalid comparison 
 --- Point-wise delta (obs vs sim) ---
 Rule: FAIL if simulated < observed (percent_diff < 0); PASS if simulated >= observed. Any positive gap passes (no upper limit).
 Rows in comparison file (n): 154
-Rows passing delta rule (sim >= obs): 86
-Rows with shortfall (sim < obs): 68
+Rows passing delta rule (sim >= obs): 92
+Rows with shortfall (sim < obs): 62
 Rows with zero simulated: 0
 Rows with missing simulated: 0
 Rows with invalid/missing observed (cannot compute %): 0
 
                               Observation  Observed  Simulated          Difference
-srinivasarao_2012c_t1_cgrain_sorghum_1986     38.25    31.0220 -18.90% [SHORTFALL]
-srinivasarao_2012c_t2_cgrain_sorghum_1986     49.95    36.9449 -26.04% [SHORTFALL]
-srinivasarao_2012c_t3_cgrain_sorghum_1986     66.15    54.7563 -17.22% [SHORTFALL]
-srinivasarao_2012c_t4_cgrain_sorghum_1986     61.20    74.8792             +22.35%
-srinivasarao_2012c_t5_cgrain_sorghum_1986     47.25    75.0660             +58.87%
-srinivasarao_2012c_t6_cgrain_sorghum_1986     53.10    88.1334             +65.98%
-srinivasarao_2012c_t7_cgrain_sorghum_1986     76.05    66.7003 -12.29% [SHORTFALL]
-srinivasarao_2012c_t1_cgrain_sorghum_1987      6.75    46.8066            +593.43%
-srinivasarao_2012c_t2_cgrain_sorghum_1987     10.35    79.6780            +669.84%
-srinivasarao_2012c_t3_cgrain_sorghum_1987      9.90   120.4109           +1116.27%
-srinivasarao_2012c_t4_cgrain_sorghum_1987      9.45    73.2068            +674.68%
-srinivasarao_2012c_t5_cgrain_sorghum_1987     10.35    69.7129            +573.55%
-srinivasarao_2012c_t6_cgrain_sorghum_1987      9.45   100.5368            +963.88%
-srinivasarao_2012c_t7_cgrain_sorghum_1987     13.95    66.0155            +373.23%
-srinivasarao_2012c_t1_cgrain_sorghum_1988     27.00    30.0819             +11.41%
-srinivasarao_2012c_t2_cgrain_sorghum_1988     45.00    56.8143             +26.25%
-srinivasarao_2012c_t3_cgrain_sorghum_1988     53.55    90.6907             +69.36%
-srinivasarao_2012c_t4_cgrain_sorghum_1988     56.25    55.3061  -1.68% [SHORTFALL]
-srinivasarao_2012c_t5_cgrain_sorghum_1988     45.00    57.6113             +28.03%
-srinivasarao_2012c_t6_cgrain_sorghum_1988     36.45    80.2927            +120.28%
-srinivasarao_2012c_t7_cgrain_sorghum_1988     50.40    53.4133              +5.98%
-srinivasarao_2012c_t1_cgrain_sorghum_1989     37.80    16.1178 -57.36% [SHORTFALL]
-srinivasarao_2012c_t2_cgrain_sorghum_1989     42.30    34.9264 -17.43% [SHORTFALL]
-srinivasarao_2012c_t3_cgrain_sorghum_1989     46.35    60.9169             +31.43%
-srinivasarao_2012c_t4_cgrain_sorghum_1989     48.15    36.8236 -23.52% [SHORTFALL]
-srinivasarao_2012c_t5_cgrain_sorghum_1989     49.95    40.1528 -19.61% [SHORTFALL]
-srinivasarao_2012c_t6_cgrain_sorghum_1989     49.95    53.8359              +7.78%
-srinivasarao_2012c_t7_cgrain_sorghum_1989     53.10    35.3356 -33.45% [SHORTFALL]
-srinivasarao_2012c_t1_cgrain_sorghum_1990     28.35    20.0042 -29.44% [SHORTFALL]
-srinivasarao_2012c_t2_cgrain_sorghum_1990     35.55    39.6796             +11.62%
-srinivasarao_2012c_t3_cgrain_sorghum_1990     40.05    67.3959             +68.28%
-srinivasarao_2012c_t4_cgrain_sorghum_1990     39.15    43.9416             +12.24%
-srinivasarao_2012c_t5_cgrain_sorghum_1990     36.90    48.3597             +31.06%
-srinivasarao_2012c_t6_cgrain_sorghum_1990     39.15    63.4834             +62.15%
-srinivasarao_2012c_t7_cgrain_sorghum_1990     41.40    44.5522              +7.61%
-srinivasarao_2012c_t1_cgrain_sorghum_1991     33.30    20.9601 -37.06% [SHORTFALL]
-srinivasarao_2012c_t2_cgrain_sorghum_1991     55.35    42.4968 -23.22% [SHORTFALL]
-srinivasarao_2012c_t3_cgrain_sorghum_1991     63.90    71.4973             +11.89%
-srinivasarao_2012c_t4_cgrain_sorghum_1991     63.00    48.1181 -23.62% [SHORTFALL]
-srinivasarao_2012c_t5_cgrain_sorghum_1991     58.05    52.3282  -9.86% [SHORTFALL]
-srinivasarao_2012c_t6_cgrain_sorghum_1991     45.45    69.1995             +52.25%
-srinivasarao_2012c_t7_cgrain_sorghum_1991     71.55    45.9415 -35.79% [SHORTFALL]
-srinivasarao_2012c_t1_cgrain_sorghum_1992     37.35    20.7404 -44.47% [SHORTFALL]
-srinivasarao_2012c_t2_cgrain_sorghum_1992     40.95    41.0973              +0.36%
-srinivasarao_2012c_t3_cgrain_sorghum_1992     46.80    71.3899             +52.54%
-srinivasarao_2012c_t4_cgrain_sorghum_1992     52.65    49.0035  -6.93% [SHORTFALL]
-srinivasarao_2012c_t5_cgrain_sorghum_1992     39.15    55.4779             +41.71%
-srinivasarao_2012c_t6_cgrain_sorghum_1992     50.40    66.2223             +31.39%
-srinivasarao_2012c_t7_cgrain_sorghum_1992     58.95    45.7398 -22.41% [SHORTFALL]
-srinivasarao_2012c_t1_cgrain_sorghum_1993     36.00    21.2698 -40.92% [SHORTFALL]
-srinivasarao_2012c_t2_cgrain_sorghum_1993     44.10    42.1699  -4.38% [SHORTFALL]
-srinivasarao_2012c_t3_cgrain_sorghum_1993     45.45    71.4232             +57.15%
-srinivasarao_2012c_t4_cgrain_sorghum_1993     45.90    49.1823              +7.15%
-srinivasarao_2012c_t5_cgrain_sorghum_1993     44.10    54.8006             +24.26%
-srinivasarao_2012c_t6_cgrain_sorghum_1993     47.25    74.3616             +57.38%
-srinivasarao_2012c_t7_cgrain_sorghum_1993     49.50    51.4660              +3.97%
-srinivasarao_2012c_t1_cgrain_sorghum_1994     29.25    14.9413 -48.92% [SHORTFALL]
-srinivasarao_2012c_t2_cgrain_sorghum_1994     56.70    34.3944 -39.34% [SHORTFALL]
-srinivasarao_2012c_t3_cgrain_sorghum_1994     74.70    60.6160 -18.85% [SHORTFALL]
-srinivasarao_2012c_t4_cgrain_sorghum_1994     74.25    36.1648 -51.29% [SHORTFALL]
-srinivasarao_2012c_t5_cgrain_sorghum_1994     56.70    41.4628 -26.87% [SHORTFALL]
-srinivasarao_2012c_t6_cgrain_sorghum_1994     39.60    53.4801             +35.05%
-srinivasarao_2012c_t7_cgrain_sorghum_1994     58.50    34.6527 -40.76% [SHORTFALL]
-srinivasarao_2012c_t1_cgrain_sorghum_1995     37.80    22.7781 -39.74% [SHORTFALL]
-srinivasarao_2012c_t2_cgrain_sorghum_1995     48.60    46.0510  -5.24% [SHORTFALL]
-srinivasarao_2012c_t3_cgrain_sorghum_1995     46.35    76.9583             +66.04%
-srinivasarao_2012c_t4_cgrain_sorghum_1995     40.95    52.3344             +27.80%
-srinivasarao_2012c_t5_cgrain_sorghum_1995     59.85    61.0196              +1.95%
-srinivasarao_2012c_t6_cgrain_sorghum_1995     49.95    76.1906             +52.53%
-srinivasarao_2012c_t7_cgrain_sorghum_1995     64.80    55.1908 -14.83% [SHORTFALL]
-srinivasarao_2012c_t1_cgrain_sorghum_1996     21.15    16.6987 -21.05% [SHORTFALL]
-srinivasarao_2012c_t2_cgrain_sorghum_1996     26.10    38.6329             +48.02%
-srinivasarao_2012c_t3_cgrain_sorghum_1996     50.85    65.2348             +28.29%
-srinivasarao_2012c_t4_cgrain_sorghum_1996     46.35    42.1842  -8.99% [SHORTFALL]
-srinivasarao_2012c_t5_cgrain_sorghum_1996     46.80    47.8775              +2.30%
-srinivasarao_2012c_t6_cgrain_sorghum_1996     29.25    61.3595            +109.78%
-srinivasarao_2012c_t7_cgrain_sorghum_1996     49.05    40.5781 -17.27% [SHORTFALL]
-srinivasarao_2012c_t1_cgrain_sorghum_1997     30.15    15.9091 -47.23% [SHORTFALL]
-srinivasarao_2012c_t2_cgrain_sorghum_1997     59.40    36.5108 -38.53% [SHORTFALL]
-srinivasarao_2012c_t3_cgrain_sorghum_1997     72.45    62.7537 -13.38% [SHORTFALL]
-srinivasarao_2012c_t4_cgrain_sorghum_1997     66.15    38.3581 -42.01% [SHORTFALL]
-srinivasarao_2012c_t5_cgrain_sorghum_1997     76.95    43.1908 -43.87% [SHORTFALL]
-srinivasarao_2012c_t6_cgrain_sorghum_1997     41.40    57.0916             +37.90%
-srinivasarao_2012c_t7_cgrain_sorghum_1997     63.45    38.3761 -39.52% [SHORTFALL]
-srinivasarao_2012c_t1_cgrain_sorghum_1998      4.95    25.4026            +413.18%
-srinivasarao_2012c_t2_cgrain_sorghum_1998      8.55    49.2955            +476.56%
-srinivasarao_2012c_t3_cgrain_sorghum_1998     10.80    86.7583            +703.32%
-srinivasarao_2012c_t4_cgrain_sorghum_1998      9.00    54.6398            +507.11%
-srinivasarao_2012c_t5_cgrain_sorghum_1998      8.10    63.3912            +682.61%
-srinivasarao_2012c_t6_cgrain_sorghum_1998      6.75    83.7604           +1140.89%
-srinivasarao_2012c_t7_cgrain_sorghum_1998     10.80    57.5258            +432.65%
-srinivasarao_2012c_t1_cgrain_sorghum_1999     27.45    13.5213 -50.74% [SHORTFALL]
-srinivasarao_2012c_t2_cgrain_sorghum_1999     40.05    33.2511 -16.98% [SHORTFALL]
-srinivasarao_2012c_t3_cgrain_sorghum_1999     46.80    57.7801             +23.46%
-srinivasarao_2012c_t4_cgrain_sorghum_1999     47.70    33.5483 -29.67% [SHORTFALL]
-srinivasarao_2012c_t5_cgrain_sorghum_1999     47.25    37.8556 -19.88% [SHORTFALL]
-srinivasarao_2012c_t6_cgrain_sorghum_1999     38.25    47.0197             +22.93%
-srinivasarao_2012c_t7_cgrain_sorghum_1999     53.55    30.6038 -42.85% [SHORTFALL]
-srinivasarao_2012c_t1_cgrain_sorghum_2000     38.70    16.9059 -56.32% [SHORTFALL]
-srinivasarao_2012c_t2_cgrain_sorghum_2000     45.90    38.5859 -15.93% [SHORTFALL]
-srinivasarao_2012c_t3_cgrain_sorghum_2000     52.20    65.8122             +26.08%
-srinivasarao_2012c_t4_cgrain_sorghum_2000     47.25    43.0595  -8.87% [SHORTFALL]
-srinivasarao_2012c_t5_cgrain_sorghum_2000     64.35    49.8162 -22.59% [SHORTFALL]
-srinivasarao_2012c_t6_cgrain_sorghum_2000     39.60    61.6586             +55.70%
-srinivasarao_2012c_t7_cgrain_sorghum_2000     49.05    42.4924 -13.37% [SHORTFALL]
-srinivasarao_2012c_t1_cgrain_sorghum_2001     33.30    17.6120 -47.11% [SHORTFALL]
-srinivasarao_2012c_t2_cgrain_sorghum_2001     42.30    38.3645  -9.30% [SHORTFALL]
-srinivasarao_2012c_t3_cgrain_sorghum_2001     46.35    64.8822             +39.98%
-srinivasarao_2012c_t4_cgrain_sorghum_2001     54.45    41.8977 -23.05% [SHORTFALL]
-srinivasarao_2012c_t5_cgrain_sorghum_2001     54.00    47.6921 -11.68% [SHORTFALL]
-srinivasarao_2012c_t6_cgrain_sorghum_2001     37.80    60.4125             +59.82%
-srinivasarao_2012c_t7_cgrain_sorghum_2001     58.95    41.3448 -29.86% [SHORTFALL]
-srinivasarao_2012c_t1_cgrain_sorghum_2002     24.75    20.4069 -17.55% [SHORTFALL]
-srinivasarao_2012c_t2_cgrain_sorghum_2002     52.20    44.5641 -14.63% [SHORTFALL]
-srinivasarao_2012c_t3_cgrain_sorghum_2002     55.80    74.3366             +33.22%
-srinivasarao_2012c_t4_cgrain_sorghum_2002     58.95    47.5127 -19.40% [SHORTFALL]
-srinivasarao_2012c_t5_cgrain_sorghum_2002     52.20    54.5363              +4.48%
-srinivasarao_2012c_t6_cgrain_sorghum_2002     32.85    69.9366            +112.90%
-srinivasarao_2012c_t7_cgrain_sorghum_2002     45.00    48.8714              +8.60%
-srinivasarao_2012c_t1_cgrain_sorghum_2003     24.75    22.6950  -8.30% [SHORTFALL]
-srinivasarao_2012c_t2_cgrain_sorghum_2003     37.35    45.0310             +20.56%
-srinivasarao_2012c_t3_cgrain_sorghum_2003     44.55    73.1558             +64.21%
-srinivasarao_2012c_t4_cgrain_sorghum_2003     45.00    50.6824             +12.63%
-srinivasarao_2012c_t5_cgrain_sorghum_2003     44.55    57.5823             +29.25%
-srinivasarao_2012c_t6_cgrain_sorghum_2003     35.55    71.0863             +99.96%
-srinivasarao_2012c_t7_cgrain_sorghum_2003     50.85    51.0827              +0.46%
-srinivasarao_2012c_t1_cgrain_sorghum_2004     30.15    22.4871 -25.42% [SHORTFALL]
-srinivasarao_2012c_t2_cgrain_sorghum_2004     42.75    44.3393              +3.72%
-srinivasarao_2012c_t3_cgrain_sorghum_2004     49.50    74.8248             +51.16%
-srinivasarao_2012c_t4_cgrain_sorghum_2004     50.40    50.6430              +0.48%
-srinivasarao_2012c_t5_cgrain_sorghum_2004     49.95    57.9842             +16.08%
-srinivasarao_2012c_t6_cgrain_sorghum_2004     40.95    72.5586             +77.19%
-srinivasarao_2012c_t7_cgrain_sorghum_2004     56.25    51.5105  -8.43% [SHORTFALL]
-srinivasarao_2012c_t1_cgrain_sorghum_2005     15.30    19.1664             +25.27%
-srinivasarao_2012c_t2_cgrain_sorghum_2005     30.15    40.3029             +33.67%
-srinivasarao_2012c_t3_cgrain_sorghum_2005     31.50    69.2490            +119.84%
-srinivasarao_2012c_t4_cgrain_sorghum_2005     33.75    45.1009             +33.63%
-srinivasarao_2012c_t5_cgrain_sorghum_2005     50.85    53.8212              +5.84%
-srinivasarao_2012c_t6_cgrain_sorghum_2005     33.75    66.8935             +98.20%
-srinivasarao_2012c_t7_cgrain_sorghum_2005     67.50    48.6959 -27.86% [SHORTFALL]
-srinivasarao_2012c_t1_cgrain_sorghum_2006     15.75    16.3858              +4.04%
-srinivasarao_2012c_t2_cgrain_sorghum_2006     26.10    36.9064             +41.40%
-srinivasarao_2012c_t3_cgrain_sorghum_2006     29.70    63.5154            +113.86%
-srinivasarao_2012c_t4_cgrain_sorghum_2006     41.40    41.2357  -0.40% [SHORTFALL]
-srinivasarao_2012c_t5_cgrain_sorghum_2006     38.25    49.4359             +29.24%
-srinivasarao_2012c_t6_cgrain_sorghum_2006     33.30    60.6787             +82.22%
-srinivasarao_2012c_t7_cgrain_sorghum_2006     62.10    44.2123 -28.80% [SHORTFALL]
-srinivasarao_2012c_t1_cgrain_sorghum_2007     25.20    16.7296 -33.61% [SHORTFALL]
-srinivasarao_2012c_t2_cgrain_sorghum_2007     45.45    37.1515 -18.26% [SHORTFALL]
-srinivasarao_2012c_t3_cgrain_sorghum_2007     50.40    64.8726             +28.72%
-srinivasarao_2012c_t4_cgrain_sorghum_2007     59.40    40.0400 -32.59% [SHORTFALL]
-srinivasarao_2012c_t5_cgrain_sorghum_2007     57.15    47.7010 -16.53% [SHORTFALL]
-srinivasarao_2012c_t6_cgrain_sorghum_2007     49.05    59.2062             +20.71%
-srinivasarao_2012c_t7_cgrain_sorghum_2007     69.75    42.7355 -38.73% [SHORTFALL]
+srinivasarao_2012c_t1_cgrain_sorghum_1986     38.25    31.2824 -18.22% [SHORTFALL]
+srinivasarao_2012c_t2_cgrain_sorghum_1986     49.95    36.0992 -27.73% [SHORTFALL]
+srinivasarao_2012c_t3_cgrain_sorghum_1986     66.15    52.8583 -20.09% [SHORTFALL]
+srinivasarao_2012c_t4_cgrain_sorghum_1986     61.20    71.5620             +16.93%
+srinivasarao_2012c_t5_cgrain_sorghum_1986     47.25    71.8527             +52.07%
+srinivasarao_2012c_t6_cgrain_sorghum_1986     53.10    83.8877             +57.98%
+srinivasarao_2012c_t7_cgrain_sorghum_1986     76.05    63.9175 -15.95% [SHORTFALL]
+srinivasarao_2012c_t1_cgrain_sorghum_1987      6.75    49.6718            +635.88%
+srinivasarao_2012c_t2_cgrain_sorghum_1987     10.35    81.9445            +691.73%
+srinivasarao_2012c_t3_cgrain_sorghum_1987      9.90   122.5895           +1138.28%
+srinivasarao_2012c_t4_cgrain_sorghum_1987      9.45    79.9199            +745.71%
+srinivasarao_2012c_t5_cgrain_sorghum_1987     10.35    71.0108            +586.09%
+srinivasarao_2012c_t6_cgrain_sorghum_1987      9.45   108.7456           +1050.75%
+srinivasarao_2012c_t7_cgrain_sorghum_1987     13.95    67.3552            +382.83%
+srinivasarao_2012c_t1_cgrain_sorghum_1988     27.00    33.4916             +24.04%
+srinivasarao_2012c_t2_cgrain_sorghum_1988     45.00    60.0676             +33.48%
+srinivasarao_2012c_t3_cgrain_sorghum_1988     53.55    94.8780             +77.18%
+srinivasarao_2012c_t4_cgrain_sorghum_1988     56.25    60.8648              +8.20%
+srinivasarao_2012c_t5_cgrain_sorghum_1988     45.00    59.0353             +31.19%
+srinivasarao_2012c_t6_cgrain_sorghum_1988     36.45    87.6446            +140.45%
+srinivasarao_2012c_t7_cgrain_sorghum_1988     50.40    55.1578              +9.44%
+srinivasarao_2012c_t1_cgrain_sorghum_1989     37.80    19.3389 -48.84% [SHORTFALL]
+srinivasarao_2012c_t2_cgrain_sorghum_1989     42.30    38.5133  -8.95% [SHORTFALL]
+srinivasarao_2012c_t3_cgrain_sorghum_1989     46.35    65.0603             +40.37%
+srinivasarao_2012c_t4_cgrain_sorghum_1989     48.15    42.2209 -12.31% [SHORTFALL]
+srinivasarao_2012c_t5_cgrain_sorghum_1989     49.95    44.5329 -10.85% [SHORTFALL]
+srinivasarao_2012c_t6_cgrain_sorghum_1989     49.95    61.7063             +23.54%
+srinivasarao_2012c_t7_cgrain_sorghum_1989     53.10    40.6501 -23.45% [SHORTFALL]
+srinivasarao_2012c_t1_cgrain_sorghum_1990     28.35    23.6626 -16.53% [SHORTFALL]
+srinivasarao_2012c_t2_cgrain_sorghum_1990     35.55    44.0405             +23.88%
+srinivasarao_2012c_t3_cgrain_sorghum_1990     40.05    72.6725             +81.45%
+srinivasarao_2012c_t4_cgrain_sorghum_1990     39.15    49.4897             +26.41%
+srinivasarao_2012c_t5_cgrain_sorghum_1990     36.90    53.3963             +44.71%
+srinivasarao_2012c_t6_cgrain_sorghum_1990     39.15    71.2846             +82.08%
+srinivasarao_2012c_t7_cgrain_sorghum_1990     41.40    49.8941             +20.52%
+srinivasarao_2012c_t1_cgrain_sorghum_1991     33.30    23.7643 -28.64% [SHORTFALL]
+srinivasarao_2012c_t2_cgrain_sorghum_1991     55.35    45.2294 -18.28% [SHORTFALL]
+srinivasarao_2012c_t3_cgrain_sorghum_1991     63.90    74.5327             +16.64%
+srinivasarao_2012c_t4_cgrain_sorghum_1991     63.00    52.4218 -16.79% [SHORTFALL]
+srinivasarao_2012c_t5_cgrain_sorghum_1991     58.05    54.6435  -5.87% [SHORTFALL]
+srinivasarao_2012c_t6_cgrain_sorghum_1991     45.45    74.3032             +63.48%
+srinivasarao_2012c_t7_cgrain_sorghum_1991     71.55    48.4172 -32.33% [SHORTFALL]
+srinivasarao_2012c_t1_cgrain_sorghum_1992     37.35    22.9222 -38.63% [SHORTFALL]
+srinivasarao_2012c_t2_cgrain_sorghum_1992     40.95    43.6858              +6.68%
+srinivasarao_2012c_t3_cgrain_sorghum_1992     46.80    74.8065             +59.84%
+srinivasarao_2012c_t4_cgrain_sorghum_1992     52.65    52.2056  -0.84% [SHORTFALL]
+srinivasarao_2012c_t5_cgrain_sorghum_1992     39.15    56.8983             +45.33%
+srinivasarao_2012c_t6_cgrain_sorghum_1992     50.40    70.2174             +39.32%
+srinivasarao_2012c_t7_cgrain_sorghum_1992     58.95    47.3352 -19.70% [SHORTFALL]
+srinivasarao_2012c_t1_cgrain_sorghum_1993     36.00    23.7872 -33.92% [SHORTFALL]
+srinivasarao_2012c_t2_cgrain_sorghum_1993     44.10    44.9160              +1.85%
+srinivasarao_2012c_t3_cgrain_sorghum_1993     45.45    74.8241             +64.63%
+srinivasarao_2012c_t4_cgrain_sorghum_1993     45.90    53.0832             +15.65%
+srinivasarao_2012c_t5_cgrain_sorghum_1993     44.10    56.0854             +27.18%
+srinivasarao_2012c_t6_cgrain_sorghum_1993     47.25    80.9908             +71.41%
+srinivasarao_2012c_t7_cgrain_sorghum_1993     49.50    53.5836              +8.25%
+srinivasarao_2012c_t1_cgrain_sorghum_1994     29.25    17.6266 -39.74% [SHORTFALL]
+srinivasarao_2012c_t2_cgrain_sorghum_1994     56.70    38.2868 -32.47% [SHORTFALL]
+srinivasarao_2012c_t3_cgrain_sorghum_1994     74.70    65.6385 -12.13% [SHORTFALL]
+srinivasarao_2012c_t4_cgrain_sorghum_1994     74.25    41.7955 -43.71% [SHORTFALL]
+srinivasarao_2012c_t5_cgrain_sorghum_1994     56.70    47.0818 -16.96% [SHORTFALL]
+srinivasarao_2012c_t6_cgrain_sorghum_1994     39.60    63.0555             +59.23%
+srinivasarao_2012c_t7_cgrain_sorghum_1994     58.50    41.1293 -29.69% [SHORTFALL]
+srinivasarao_2012c_t1_cgrain_sorghum_1995     37.80    25.6950 -32.02% [SHORTFALL]
+srinivasarao_2012c_t2_cgrain_sorghum_1995     48.60    48.9831              +0.79%
+srinivasarao_2012c_t3_cgrain_sorghum_1995     46.35    80.6438             +73.99%
+srinivasarao_2012c_t4_cgrain_sorghum_1995     40.95    56.1511             +37.12%
+srinivasarao_2012c_t5_cgrain_sorghum_1995     59.85    64.0940              +7.09%
+srinivasarao_2012c_t6_cgrain_sorghum_1995     49.95    81.3518             +62.87%
+srinivasarao_2012c_t7_cgrain_sorghum_1995     64.80    58.9060  -9.10% [SHORTFALL]
+srinivasarao_2012c_t1_cgrain_sorghum_1996     21.15    19.9925  -5.47% [SHORTFALL]
+srinivasarao_2012c_t2_cgrain_sorghum_1996     26.10    42.4433             +62.62%
+srinivasarao_2012c_t3_cgrain_sorghum_1996     50.85    69.6452             +36.96%
+srinivasarao_2012c_t4_cgrain_sorghum_1996     46.35    47.8013              +3.13%
+srinivasarao_2012c_t5_cgrain_sorghum_1996     46.80    52.8427             +12.91%
+srinivasarao_2012c_t6_cgrain_sorghum_1996     29.25    69.0934            +136.22%
+srinivasarao_2012c_t7_cgrain_sorghum_1996     49.05    46.5061  -5.19% [SHORTFALL]
+srinivasarao_2012c_t1_cgrain_sorghum_1997     30.15    18.6860 -38.02% [SHORTFALL]
+srinivasarao_2012c_t2_cgrain_sorghum_1997     59.40    39.4304 -33.62% [SHORTFALL]
+srinivasarao_2012c_t3_cgrain_sorghum_1997     72.45    66.2031  -8.62% [SHORTFALL]
+srinivasarao_2012c_t4_cgrain_sorghum_1997     66.15    42.8767 -35.18% [SHORTFALL]
+srinivasarao_2012c_t5_cgrain_sorghum_1997     76.95    48.0719 -37.53% [SHORTFALL]
+srinivasarao_2012c_t6_cgrain_sorghum_1997     41.40    64.4237             +55.61%
+srinivasarao_2012c_t7_cgrain_sorghum_1997     63.45    44.5060 -29.86% [SHORTFALL]
+srinivasarao_2012c_t1_cgrain_sorghum_1998      4.95    27.8426            +462.48%
+srinivasarao_2012c_t2_cgrain_sorghum_1998      8.55    51.8840            +506.83%
+srinivasarao_2012c_t3_cgrain_sorghum_1998     10.80    90.5249            +738.19%
+srinivasarao_2012c_t4_cgrain_sorghum_1998      9.00    57.5535            +539.48%
+srinivasarao_2012c_t5_cgrain_sorghum_1998      8.10    65.1793            +704.68%
+srinivasarao_2012c_t6_cgrain_sorghum_1998      6.75    88.4336           +1210.13%
+srinivasarao_2012c_t7_cgrain_sorghum_1998     10.80    59.1429            +447.62%
+srinivasarao_2012c_t1_cgrain_sorghum_1999     27.45    15.5412 -43.38% [SHORTFALL]
+srinivasarao_2012c_t2_cgrain_sorghum_1999     40.05    35.1276 -12.29% [SHORTFALL]
+srinivasarao_2012c_t3_cgrain_sorghum_1999     46.80    60.0655             +28.35%
+srinivasarao_2012c_t4_cgrain_sorghum_1999     47.70    37.0914 -22.24% [SHORTFALL]
+srinivasarao_2012c_t5_cgrain_sorghum_1999     47.25    41.6051 -11.95% [SHORTFALL]
+srinivasarao_2012c_t6_cgrain_sorghum_1999     38.25    53.8422             +40.76%
+srinivasarao_2012c_t7_cgrain_sorghum_1999     53.55    35.9302 -32.90% [SHORTFALL]
+srinivasarao_2012c_t1_cgrain_sorghum_2000     38.70    19.4723 -49.68% [SHORTFALL]
+srinivasarao_2012c_t2_cgrain_sorghum_2000     45.90    40.9589 -10.76% [SHORTFALL]
+srinivasarao_2012c_t3_cgrain_sorghum_2000     52.20    68.4742             +31.18%
+srinivasarao_2012c_t4_cgrain_sorghum_2000     47.25    46.6171  -1.34% [SHORTFALL]
+srinivasarao_2012c_t5_cgrain_sorghum_2000     64.35    53.3822 -17.04% [SHORTFALL]
+srinivasarao_2012c_t6_cgrain_sorghum_2000     39.60    66.5478             +68.05%
+srinivasarao_2012c_t7_cgrain_sorghum_2000     49.05    46.5886  -5.02% [SHORTFALL]
+srinivasarao_2012c_t1_cgrain_sorghum_2001     33.30    20.1930 -39.36% [SHORTFALL]
+srinivasarao_2012c_t2_cgrain_sorghum_2001     42.30    41.2226  -2.55% [SHORTFALL]
+srinivasarao_2012c_t3_cgrain_sorghum_2001     46.35    68.6266             +48.06%
+srinivasarao_2012c_t4_cgrain_sorghum_2001     54.45    45.7713 -15.94% [SHORTFALL]
+srinivasarao_2012c_t5_cgrain_sorghum_2001     54.00    51.1175  -5.34% [SHORTFALL]
+srinivasarao_2012c_t6_cgrain_sorghum_2001     37.80    66.2276             +75.21%
+srinivasarao_2012c_t7_cgrain_sorghum_2001     58.95    45.6893 -22.49% [SHORTFALL]
+srinivasarao_2012c_t1_cgrain_sorghum_2002     24.75    23.9431  -3.26% [SHORTFALL]
+srinivasarao_2012c_t2_cgrain_sorghum_2002     52.20    48.6042  -6.89% [SHORTFALL]
+srinivasarao_2012c_t3_cgrain_sorghum_2002     55.80    79.1682             +41.88%
+srinivasarao_2012c_t4_cgrain_sorghum_2002     58.95    52.6703 -10.65% [SHORTFALL]
+srinivasarao_2012c_t5_cgrain_sorghum_2002     52.20    58.9129             +12.86%
+srinivasarao_2012c_t6_cgrain_sorghum_2002     32.85    76.8921            +134.07%
+srinivasarao_2012c_t7_cgrain_sorghum_2002     45.00    54.2600             +20.58%
+srinivasarao_2012c_t1_cgrain_sorghum_2003     24.75    24.8887              +0.56%
+srinivasarao_2012c_t2_cgrain_sorghum_2003     37.35    47.1407             +26.21%
+srinivasarao_2012c_t3_cgrain_sorghum_2003     44.55    75.3766             +69.20%
+srinivasarao_2012c_t4_cgrain_sorghum_2003     45.00    52.9372             +17.64%
+srinivasarao_2012c_t5_cgrain_sorghum_2003     44.55    57.7729             +29.68%
+srinivasarao_2012c_t6_cgrain_sorghum_2003     35.55    74.3065            +109.02%
+srinivasarao_2012c_t7_cgrain_sorghum_2003     50.85    51.6638              +1.60%
+srinivasarao_2012c_t1_cgrain_sorghum_2004     30.15    24.4917 -18.77% [SHORTFALL]
+srinivasarao_2012c_t2_cgrain_sorghum_2004     42.75    46.6655              +9.16%
+srinivasarao_2012c_t3_cgrain_sorghum_2004     49.50    77.7423             +57.06%
+srinivasarao_2012c_t4_cgrain_sorghum_2004     50.40    53.0971              +5.35%
+srinivasarao_2012c_t5_cgrain_sorghum_2004     49.95    58.7109             +17.54%
+srinivasarao_2012c_t6_cgrain_sorghum_2004     40.95    76.0323             +85.67%
+srinivasarao_2012c_t7_cgrain_sorghum_2004     56.25    52.5201  -6.63% [SHORTFALL]
+srinivasarao_2012c_t1_cgrain_sorghum_2005     15.30    22.0071             +43.84%
+srinivasarao_2012c_t2_cgrain_sorghum_2005     30.15    43.7523             +45.12%
+srinivasarao_2012c_t3_cgrain_sorghum_2005     31.50    73.7398            +134.09%
+srinivasarao_2012c_t4_cgrain_sorghum_2005     33.75    49.3152             +46.12%
+srinivasarao_2012c_t5_cgrain_sorghum_2005     50.85    56.9600             +12.02%
+srinivasarao_2012c_t6_cgrain_sorghum_2005     33.75    73.2158            +116.94%
+srinivasarao_2012c_t7_cgrain_sorghum_2005     67.50    52.4515 -22.29% [SHORTFALL]
+srinivasarao_2012c_t1_cgrain_sorghum_2006     15.75    19.2099             +21.97%
+srinivasarao_2012c_t2_cgrain_sorghum_2006     26.10    40.1366             +53.78%
+srinivasarao_2012c_t3_cgrain_sorghum_2006     29.70    67.5383            +127.40%
+srinivasarao_2012c_t4_cgrain_sorghum_2006     41.40    45.3133              +9.45%
+srinivasarao_2012c_t5_cgrain_sorghum_2006     38.25    53.0868             +38.79%
+srinivasarao_2012c_t6_cgrain_sorghum_2006     33.30    66.7960            +100.59%
+srinivasarao_2012c_t7_cgrain_sorghum_2006     62.10    48.4365 -22.00% [SHORTFALL]
+srinivasarao_2012c_t1_cgrain_sorghum_2007     25.20    20.0000 -20.63% [SHORTFALL]
+srinivasarao_2012c_t2_cgrain_sorghum_2007     45.45    40.9760  -9.84% [SHORTFALL]
+srinivasarao_2012c_t3_cgrain_sorghum_2007     50.40    69.7404             +38.37%
+srinivasarao_2012c_t4_cgrain_sorghum_2007     59.40    44.7632 -24.64% [SHORTFALL]
+srinivasarao_2012c_t5_cgrain_sorghum_2007     57.15    52.7079  -7.77% [SHORTFALL]
+srinivasarao_2012c_t6_cgrain_sorghum_2007     49.05    66.4997             +35.58%
+srinivasarao_2012c_t7_cgrain_sorghum_2007     69.75    48.5601 -30.38% [SHORTFALL]
 
 Status: FLAG - At least one row failed the delta rule.
 Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_crop`, and `target_variable` in `observations/Srinivasarao_2012c_obs.csv`.
@@ -174,7 +174,7 @@ Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_cro
 R² cutoff (minimum for PASS): 0.50
 Paired points (n): 154
 R²: 0.0000
-RMSE: 25.59 g C / m²
+RMSE: 26.97 g C / m²
 Status: FLAG - R² < 0.50 (poor obs–sim agreement).
 Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_crop`, and `target_variable` in `observations/Srinivasarao_2012c_obs.csv`.
 

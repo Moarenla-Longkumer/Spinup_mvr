@@ -1,17 +1,17 @@
 SOMSC Check Summary for Site: Meena_2023
 
-RESULT: Model NEEDS INVESTIGATION - Base SOMSC is below SoilGrids observation (-84.87%).
+RESULT: Model NEEDS INVESTIGATION - Base SOMSC is below SoilGrids observation (-76.08%).
 
 --- Spinup Analysis ---
-Initial SOMSC (Year 0): 1,893.98 g C / m²
-Change during Equilibrium Phase: +1,185.26 g C / m²
-Change during Base Phase: -2,571.69 g C / m²
-Final SOMSC at end of Base Phase: 513.08 g C / m²
+Initial SOMSC (Year 0): 1,967.17 g C / m²
+Change during Equilibrium Phase: +2,477.11 g C / m²
+Change during Base Phase: -3,618.45 g C / m²
+Final SOMSC at end of Base Phase: 811.36 g C / m²
 
 --- SoilGrids Comparison ---
 SoilGrids Observed Value: 3,392.07 g C / m²
-Model is 84.87% lower than observation.
-(Difference: -2,878.99 g C / m²)
+Model is 76.08% lower than observation.
+(Difference: -2,580.71 g C / m²)
 
 Rule: FAIL if model < observation; PASS if model >= observation. Any positive gap passes (no upper limit).
 
@@ -21,36 +21,40 @@ Treatments assessed (n): 5
 Experiments with SOMSC increase: 5, SOMSC decrease: 0
 
 SOMSC Increase (g C / m²):
-  + T1 (+1504.26)
-  + T2 (+451.50)
-  + T3 (+529.76)
-  + T4 (+2258.87)
-  + T5 (+230.54)
+  + T1 (+1519.51)
+  + T2 (+470.30)
+  + T3 (+542.20)
+  + T4 (+2288.62)
+  + T5 (+240.38)
 
 SOMSC Decrease (g C / m²):
   (none)
 
 --- Experimental Analysis ---
-'meena_2023_t1_somsc' Change: +1,504.26 g C / m² (End value: 4,896.36)
-'meena_2023_t2_somsc' Change: +451.50 g C / m² (End value: 3,843.59)
-'meena_2023_t3_somsc' Change: +529.76 g C / m² (End value: 3,921.86)
-'meena_2023_t4_somsc' Change: +2,258.87 g C / m² (End value: 5,650.97)
-'meena_2023_t5_somsc' Change: +230.54 g C / m² (End value: 3,622.64)
+'meena_2023_t1_somsc' Change: +1,519.51 g C / m² (End value: 4,911.61)
+'meena_2023_t2_somsc' Change: +470.30 g C / m² (End value: 3,862.40)
+'meena_2023_t3_somsc' Change: +542.20 g C / m² (End value: 3,934.30)
+'meena_2023_t4_somsc' Change: +2,288.62 g C / m² (End value: 5,680.71)
+'meena_2023_t5_somsc' Change: +240.38 g C / m² (End value: 3,632.47)
 
-Average SOMSC at end of all experimental phases: 4,387.08 g C / m²
+Average SOMSC at end of all experimental phases: 4,404.30 g C / m²
 
 --- Calibration Script Test ---
-Status: FAILED
-Reason: Script exited with error code 1
+Status: Successful Run
 
---- Error Output ---
-Traceback (most recent call last):
-  File "/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Meena_2023/scripts/extract_somsc.py", line 402, in <module>
-    main()
-  File "/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Meena_2023/scripts/extract_somsc.py", line 251, in main
-    target_day = int(row['target_day'])
-ValueError: cannot convert float NaN to integer
+--- Output ---
+-> Checking t1 (Years: 2018,2019,2019,2020, Days: 306,96,306,96)... SUCCESS: 4118.24
+ -> Checking t2 (Years: 2018,2019,2019,2020, Days: 306,96,306,96)... SUCCESS: 3635.13
+ -> Checking t3 (Years: 2018,2019,2019,2020, Days: 306,96,306,96)... SUCCESS: 3748.60
+ -> Checking t4 (Years: 2018,2019,2019,2020, Days: 306,96,306,96)... SUCCESS: 4682.14
+ -> Checking t5 (Years: 2018,2019,2019,2020, Days: 306,96,306,96)... SUCCESS: 3669.17
+
+Standard PEST++ output file written to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Meena_2023/output_somsc.txt'
+
+No data available to plot or save.
 
 
 --- Averaged SOMSC Comparison Data ---
-NOTE: 'averaged_somsc_comparison.csv' not found. This may be because the 'extract_somsc.py' script failed or does not produce this file.
+RESULT: MODEL ONLY - No SOMSC observations in the observation file.
+Observed-vs-modelled metrics were skipped, but modelled SOMSC plots were generated from DayCent output.
+Add SOMSC rows to the observation file if SOMSC calibration metrics are needed.

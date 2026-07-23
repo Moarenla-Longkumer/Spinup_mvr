@@ -6,27 +6,27 @@ RESULT: NEEDS INVESTIGATION - One or more points overestimate observed N2O by mo
 Rule: PASS if percent_diff <= 50% (underestimation always passes); FLAG if percent_diff > 50% (overestimation). Invalid rows (sim=0, missing sim, obs=0/missing) are flagged separately.
 Overestimation limit (percent_diff > 50%): FLAG
 Rows in comparison file (n): 14
-Rows passing delta rule (percent_diff <= 50%): 0
-Rows overestimating by more than 50%: 14
+Rows passing delta rule (percent_diff <= 50%): 5
+Rows overestimating by more than 50%: 9
 Rows with zero simulated: 0
 Rows with missing simulated: 0
 Rows with invalid/missing observed (cannot compute %): 0
 
-                     Observation  Observed  Simulated               Difference
-sun_2022_sc_n0_n2oflux_2018_2018     0.051   243.1401  +476645.29% [OVER >50%]
-sun_2022_sc_n1_n2oflux_2018_2018     0.072  1243.1546 +1726503.61% [OVER >50%]
-sun_2022_sc_n2_n2oflux_2018_2018     0.118  1902.8548 +1612488.81% [OVER >50%]
-sun_2022_sc_n3_n2oflux_2018_2018     0.132  2561.7887 +1940649.02% [OVER >50%]
-sun_2022_fo_n1_n2oflux_2018_2018     0.098  1257.9531 +1283525.61% [OVER >50%]
-sun_2022_fo_n2_n2oflux_2018_2018     0.105  1920.9464 +1829372.76% [OVER >50%]
-sun_2022_fo_n3_n2oflux_2018_2018     0.145  2578.2229 +1777984.76% [OVER >50%]
-sun_2022_sc_n0_n2oflux_2019_2019     0.050   222.8380  +445576.00% [OVER >50%]
-sun_2022_sc_n1_n2oflux_2019_2019     0.078  1237.8638 +1586904.87% [OVER >50%]
-sun_2022_sc_n2_n2oflux_2019_2019     0.128  1895.4890 +1480750.78% [OVER >50%]
-sun_2022_sc_n3_n2oflux_2019_2019     0.155  2542.7637 +1640392.71% [OVER >50%]
-sun_2022_fo_n1_n2oflux_2019_2019     0.109  1197.1145 +1098170.18% [OVER >50%]
-sun_2022_fo_n2_n2oflux_2019_2019     0.114  1853.3196 +1625618.95% [OVER >50%]
-sun_2022_fo_n3_n2oflux_2019_2019     0.176  2502.5462 +1421801.25% [OVER >50%]
+                     Observation  Observed  Simulated           Difference
+sun_2022_sc_n0_n2oflux_2018_2018     510.0   262.4426       -48.54% [PASS]
+sun_2022_sc_n1_n2oflux_2018_2018     720.0  1305.7675  +81.36% [OVER >50%]
+sun_2022_sc_n2_n2oflux_2018_2018    1180.0  1978.2293  +67.65% [OVER >50%]
+sun_2022_sc_n3_n2oflux_2018_2018    1320.0  2647.0098 +100.53% [OVER >50%]
+sun_2022_fo_n1_n2oflux_2018_2018     980.0  1243.6064       +26.90% [PASS]
+sun_2022_fo_n2_n2oflux_2018_2018    1050.0  1907.8813  +81.70% [OVER >50%]
+sun_2022_fo_n3_n2oflux_2018_2018    1450.0  2575.2564  +77.60% [OVER >50%]
+sun_2022_sc_n0_n2oflux_2019_2019     500.0   231.9559       -53.61% [PASS]
+sun_2022_sc_n1_n2oflux_2019_2019     780.0  1306.7254  +67.53% [OVER >50%]
+sun_2022_sc_n2_n2oflux_2019_2019    1280.0  1969.6257  +53.88% [OVER >50%]
+sun_2022_sc_n3_n2oflux_2019_2019    1550.0  2622.4723  +69.19% [OVER >50%]
+sun_2022_fo_n1_n2oflux_2019_2019    1090.0  1256.1347       +15.24% [PASS]
+sun_2022_fo_n2_n2oflux_2019_2019    1140.0  1920.3438  +68.45% [OVER >50%]
+sun_2022_fo_n3_n2oflux_2019_2019    1760.0  2573.2860       +46.21% [PASS]
 
 Status: FLAG - At least one row failed the delta rule.
 Action: Review treatment `.sch` files and period dates (start_target_year/day, target_year/day) in `observations/Sun_2022_obs.csv`.
@@ -34,8 +34,8 @@ Action: Review treatment `.sch` files and period dates (start_target_year/day, t
 --- Treatment fit (obs vs sim) ---
 R² cutoff (minimum for PASS): 0.50
 Paired points (n): 14
-R²: 0.8590
-RMSE: 1821.95
+R²: 0.8603
+RMSE: 762.85
 Status: PASS - R² >= 0.50 with n >= 2.
 
 
@@ -44,24 +44,24 @@ Status: Successful Run
 
 --- Output ---
 [INFO] N2O observation rows: 16
- -> sc_n0 period 2018-110 to 2018-274... SUCCESS: sim=243.1401
- -> sc_n1 period 2018-110 to 2018-274... SUCCESS: sim=1243.1546
- -> sc_n2 period 2018-110 to 2018-274... SUCCESS: sim=1902.8548
- -> sc_n3 period 2018-110 to 2018-274... SUCCESS: sim=2561.7887
+ -> sc_n0 period 2018-110 to 2018-274... SUCCESS: obs=510.0000 sim=262.4426 (g N ha-1)
+ -> sc_n1 period 2018-110 to 2018-274... SUCCESS: obs=720.0000 sim=1305.7675 (g N ha-1)
+ -> sc_n2 period 2018-110 to 2018-274... SUCCESS: obs=1180.0000 sim=1978.2293 (g N ha-1)
+ -> sc_n3 period 2018-110 to 2018-274... SUCCESS: obs=1320.0000 sim=2647.0098 (g N ha-1)
  -> fo_n0 period 2018-111 to 2018-274... 
     [WARN] Missing /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sun_2022/Sun_2022_out/Sun_2022_FO_N0_output/summary.out FAILED.
- -> fo_n1 period 2018-111 to 2018-274... SUCCESS: sim=1257.9531
- -> fo_n2 period 2018-111 to 2018-274... SUCCESS: sim=1920.9464
- -> fo_n3 period 2018-111 to 2018-274... SUCCESS: sim=2578.2229
- -> sc_n0 period 2019-110 to 2019-274... SUCCESS: sim=222.8380
- -> sc_n1 period 2019-110 to 2019-274... SUCCESS: sim=1237.8638
- -> sc_n2 period 2019-110 to 2019-274... SUCCESS: sim=1895.4890
- -> sc_n3 period 2019-110 to 2019-274... SUCCESS: sim=2542.7637
+ -> fo_n1 period 2018-111 to 2018-274... SUCCESS: obs=980.0000 sim=1243.6064 (g N ha-1)
+ -> fo_n2 period 2018-111 to 2018-274... SUCCESS: obs=1050.0000 sim=1907.8813 (g N ha-1)
+ -> fo_n3 period 2018-111 to 2018-274... SUCCESS: obs=1450.0000 sim=2575.2564 (g N ha-1)
+ -> sc_n0 period 2019-110 to 2019-274... SUCCESS: obs=500.0000 sim=231.9559 (g N ha-1)
+ -> sc_n1 period 2019-110 to 2019-274... SUCCESS: obs=780.0000 sim=1306.7254 (g N ha-1)
+ -> sc_n2 period 2019-110 to 2019-274... SUCCESS: obs=1280.0000 sim=1969.6257 (g N ha-1)
+ -> sc_n3 period 2019-110 to 2019-274... SUCCESS: obs=1550.0000 sim=2622.4723 (g N ha-1)
  -> fo_n0 period 2019-111 to 2019-274... 
     [WARN] Missing /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sun_2022/Sun_2022_out/Sun_2022_FO_N0_output/summary.out FAILED.
- -> fo_n1 period 2019-111 to 2019-274... SUCCESS: sim=1197.1145
- -> fo_n2 period 2019-111 to 2019-274... SUCCESS: sim=1853.3196
- -> fo_n3 period 2019-111 to 2019-274... SUCCESS: sim=2502.5462
+ -> fo_n1 period 2019-111 to 2019-274... SUCCESS: obs=1090.0000 sim=1256.1347 (g N ha-1)
+ -> fo_n2 period 2019-111 to 2019-274... SUCCESS: obs=1140.0000 sim=1920.3438 (g N ha-1)
+ -> fo_n3 period 2019-111 to 2019-274... SUCCESS: obs=1760.0000 sim=2573.2860 (g N ha-1)
 
 PEST++ output written to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sun_2022/output_n2o.txt'
 Averaged comparison data saved to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Sun_2022/averaged_n2o_comparison.csv'

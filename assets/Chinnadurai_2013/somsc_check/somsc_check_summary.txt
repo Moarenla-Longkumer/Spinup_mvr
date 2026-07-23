@@ -24,27 +24,27 @@ SOMSC Increase (g C / m²):
   (none)
 
 SOMSC Decrease (g C / m²):
-  - Control (-2188.17)
-  - IC (-2185.17)
-  - OM (-2254.76)
+  - Control (-2149.66)
+  - IC (-1655.04)
+  - OM (-1203.94)
 
 --- Experimental Analysis ---
-'chinnadurai_2013_control_somsc' Change: -2,188.17 g C / m² (End value: 4,017.11)
-'chinnadurai_2013_ic_somsc' Change: -2,185.17 g C / m² (End value: 4,020.11)
-'chinnadurai_2013_om_somsc' Change: -2,254.76 g C / m² (End value: 4,019.63)
+'chinnadurai_2013_control_somsc' Change: -2,149.66 g C / m² (End value: 4,055.62)
+'chinnadurai_2013_ic_somsc' Change: -1,655.04 g C / m² (End value: 4,550.24)
+'chinnadurai_2013_om_somsc' Change: -1,203.94 g C / m² (End value: 5,070.46)
 
-Average SOMSC at end of all experimental phases: 4,018.95 g C / m²
+Average SOMSC at end of all experimental phases: 4,558.77 g C / m²
 
 --- Calibration Script Test ---
 Status: Successful Run
 
 --- Output ---
--> Checking control (Years: 2009, Day: 247)... SUCCESS: 4039.36
- -> Checking om (Years: 2009, Day: 247)... SUCCESS: 4041.91
- -> Checking ic (Years: 2009, Day: 247)... SUCCESS: 4042.38
- -> Checking control (Years: 2010, Day: 247)... SUCCESS: 4022.51
- -> Checking om (Years: 2010, Day: 247)... SUCCESS: 4025.04
- -> Checking ic (Years: 2010, Day: 247)... SUCCESS: 4025.51
+-> Checking control (Years: 2009, Days: 247)... SUCCESS: 4076.46
+ -> Checking om (Years: 2009, Days: 247)... SUCCESS: 5095.97
+ -> Checking ic (Years: 2009, Days: 247)... SUCCESS: 4569.35
+ -> Checking control (Years: 2010, Days: 247)... SUCCESS: 4060.03
+ -> Checking om (Years: 2010, Days: 247)... SUCCESS: 5083.05
+ -> Checking ic (Years: 2010, Days: 247)... SUCCESS: 4555.91
 
 Standard PEST++ output file written to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Chinnadurai_2013/output_somsc.txt'
 
