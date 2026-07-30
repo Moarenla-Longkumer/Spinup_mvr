@@ -49,14 +49,10 @@ Average SOMSC at end of all experimental phases: 3,987.38 g C / m²
 Status: Successful Run
 
 --- Output ---
--> Checking trt_zt_nr (Years: 2018, Days: 185)... 
-    [WARN] File missing: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2024/Dinesh_2024_out/Dinesh_2024_trt_zt_nr_output/soilc.out FAILED: No matching data found.
- -> Checking trt_zt_r (Years: 2018, Days: 185)... 
-    [WARN] File missing: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2024/Dinesh_2024_out/Dinesh_2024_trt_zt_r_output/soilc.out FAILED: No matching data found.
- -> Checking trt_zt_nr (Years: 2019, Days: 185)... 
-    [WARN] File missing: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2024/Dinesh_2024_out/Dinesh_2024_trt_zt_nr_output/soilc.out FAILED: No matching data found.
- -> Checking trt_zt_r (Years: 2019, Days: 185)... 
-    [WARN] File missing: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2024/Dinesh_2024_out/Dinesh_2024_trt_zt_r_output/soilc.out FAILED: No matching data found.
+-> Checking trt_zt_nr (Years: 2018, Days: 185)... SUCCESS: 3933.56
+ -> Checking trt_zt_r (Years: 2018, Days: 185)... SUCCESS: 3927.19
+ -> Checking trt_zt_nr (Years: 2019, Days: 185)... SUCCESS: 4000.35
+ -> Checking trt_zt_r (Years: 2019, Days: 185)... SUCCESS: 3992.20
  -> Checking rdn (Years: 2018, Days: 185)... 
     [WARN] File missing: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2024/Dinesh_2024_out/Dinesh_2024_rdn_output/soilc.out FAILED: No matching data found.
  -> Checking 33%bn + gs (Years: 2018, Days: 185)... 
@@ -75,11 +71,39 @@ Status: Successful Run
     [WARN] File missing: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2024/Dinesh_2024_out/Dinesh_2024_70%bn + gs_output/soilc.out FAILED: No matching data found.
 
 Standard PEST++ output file written to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2024/output_somsc.txt'
-
-No data available to plot or save.
+Averaged comparison data saved to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2024/averaged_somsc_comparison.csv'
+Plot saved to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2024/observed_vs_modeled_somsc.png'
 
 
 --- Averaged SOMSC Comparison Data ---
-RESULT: MODEL ONLY - No SOMSC observations in the observation file.
-Observed-vs-modelled metrics were skipped, but modelled SOMSC plots were generated from DayCent output.
-Add SOMSC rows to the observation file if SOMSC calibration metrics are needed.
+RESULT: OK for Calibration - All points have simulated >= observed (no shortfalls).
+
+--- Point-wise delta (obs vs sim) ---
+Rule: FAIL if simulated < observed (percent_diff < 0); PASS if simulated >= observed. Any positive gap passes (no upper limit).
+Rows in comparison file (n): 4
+Rows passing delta rule (sim >= obs): 4
+Rows with shortfall (sim < obs): 0
+Rows with zero simulated: 0
+Rows with missing simulated: 0
+Rows with invalid/missing observed (cannot compute %): 0
+
+                Observation  Observed   Simulated Difference
+dinesh_2024_trt_zt_nr_somsc  1860.888 3933.557025   +111.38%
+ dinesh_2024_trt_zt_r_somsc  1919.529 3927.190650   +104.59%
+dinesh_2024_trt_zt_nr_somsc  2033.412 4000.349375    +96.73%
+ dinesh_2024_trt_zt_r_somsc  1984.578 3992.199100   +101.16%
+
+Status: PASS - No shortfalls; simulated meets or exceeds observed.
+
+--- Treatment fit (obs vs sim) ---
+R² cutoff (minimum for PASS): 0.50
+Paired points (n): 4
+R²: 0.8214
+RMSE: 2014.08 g C / m²
+Status: PASS - R² >= 0.50 with n >= 2.
+
+observation_name,treatment_name,target_years,target_day,observed_value,simulated_value_avg
+dinesh_2024_trt_zt_nr_somsc,trt_zt_nr,2018,185,1860.888,3933.557025
+dinesh_2024_trt_zt_r_somsc,trt_zt_r,2018,185,1919.529,3927.19065
+dinesh_2024_trt_zt_nr_somsc,trt_zt_nr,2019,185,2033.412,4000.3493750000002
+dinesh_2024_trt_zt_r_somsc,trt_zt_r,2019,185,1984.578,3992.1991

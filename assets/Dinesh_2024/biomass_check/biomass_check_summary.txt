@@ -1,17 +1,339 @@
 Biomass Check Summary for Site: Dinesh_2024
 
-RESULT: CANNOT ASSESS - 'averaged_biomass_comparison.csv' was not found.
-This is likely because the 'extract_biomass.py' script failed.
+RESULT: NEEDS INVESTIGATION - Model below observation and/or invalid comparison rows (see Point-wise delta).
+
+--- Point-wise delta (obs vs sim) ---
+Rule: FAIL if simulated < observed (percent_diff < 0); PASS if simulated >= observed. Any positive gap passes (no upper limit).
+Rows in comparison file (n): 12
+Rows passing delta rule (sim >= obs): 0
+Rows with shortfall (sim < obs): 12
+Rows with zero simulated: 0
+Rows with missing simulated: 0
+Rows with invalid/missing observed (cannot compute %): 0
+
+                            Observation  Observed  Simulated          Difference
+   dinesh_2024_trt_zt_nr_cgrain_c6_2018  226.0375 149.974100 -33.65% [SHORTFALL]
+    dinesh_2024_trt_zt_r_cgrain_c6_2018  247.5850 149.815875 -39.49% [SHORTFALL]
+dinesh_2024_trt_zt_nr_cgrain_sw3eg_2019  211.6125 121.095700 -42.77% [SHORTFALL]
+ dinesh_2024_trt_zt_r_cgrain_sw3eg_2019  226.5750 119.007975 -47.48% [SHORTFALL]
+dinesh_2024_trt_zt_nr_cgrain_mbean_2019   32.7850   0.224275 -99.32% [SHORTFALL]
+ dinesh_2024_trt_zt_r_cgrain_mbean_2019   41.9150   0.224475 -99.46% [SHORTFALL]
+   dinesh_2024_trt_zt_nr_cgrain_c6_2019  235.3325 129.618700 -44.92% [SHORTFALL]
+    dinesh_2024_trt_zt_r_cgrain_c6_2019  249.2750 132.031825 -47.03% [SHORTFALL]
+dinesh_2024_trt_zt_nr_cgrain_sw3eg_2020  244.5300 140.061675 -42.72% [SHORTFALL]
+ dinesh_2024_trt_zt_r_cgrain_sw3eg_2020  265.4775 138.352750 -47.89% [SHORTFALL]
+dinesh_2024_trt_zt_nr_cgrain_mbean_2020   35.2750   1.026050 -97.09% [SHORTFALL]
+ dinesh_2024_trt_zt_r_cgrain_mbean_2020   43.9900   1.025975 -97.67% [SHORTFALL]
+
+Status: FLAG - At least one row failed the delta rule.
+Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_crop`, and `target_variable` in `observations/Dinesh_2024_obs.csv`.
+
+--- Treatment fit (obs vs sim) ---
+R² cutoff (minimum for PASS): 0.50
+Paired points (n): 12
+R²: 0.9783
+RMSE: 88.00 g C / m²
+Status: PASS - R² >= 0.50 with n >= 2.
 
 
 --- Biomass Extraction Script ---
-Status: FAILED
-Reason: Script exited with error code 1
+Status: Successful Run
 
---- Error Output ---
-Traceback (most recent call last):
-  File "/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2024/scripts/extract_biomass.py", line 516, in <module>
-    main()
-  File "/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2024/scripts/extract_biomass.py", line 385, in main
-    for sch_name in [s.strip() for s in row['treatment_sch_file_name'].replace(",", " ").split()]:
-AttributeError: 'float' object has no attribute 'replace'
+--- Output ---
+--- Script started (with upgraded functions). ---
+[DEBUG] Observation Columns Detected: ['site_name', 'treatment_name', 'treatment_sch_file_name', 'observation_name', 'observation_description', 'observation_type', 'target_variable', 'target_crop', 'target_crop_num', 'depth', 'target_year', 'target_day', 'value', 'units', 'uncertainty_type', 'uncertainty units', 'uncertainty_value', 'n_obs', 'start_target_year', 'start_target_day']
+[DEBUG] Rows remaining after filtering: 36
+    [WARN] Non-numeric target_crop_num 'C6' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: TRT_ZT_NR_33GS
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2024/Dinesh_2024_out/Dinesh_2024_TRT_ZT_NR_33GS_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in TRT_ZT_NR_33GS
+    [DEBUG] Checking Treatment Sch: TRT_ZT_NR_50GS
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2024/Dinesh_2024_out/Dinesh_2024_TRT_ZT_NR_50GS_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in TRT_ZT_NR_50GS
+    [DEBUG] Checking Treatment Sch: TRT_ZT_NR_70GS
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2024/Dinesh_2024_out/Dinesh_2024_TRT_ZT_NR_70GS_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in TRT_ZT_NR_70GS
+    [DEBUG] Checking Treatment Sch: TRT_ZT_NR_RDN
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2024/Dinesh_2024_out/Dinesh_2024_TRT_ZT_NR_RDN_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in TRT_ZT_NR_RDN
+Successfully processed: 'dinesh_2024_trt_zt_nr_cgrain_c6_2018'
+    [WARN] Non-numeric target_crop_num 'C6' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: TRT_ZT_R_33GS
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2024/Dinesh_2024_out/Dinesh_2024_TRT_ZT_R_33GS_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in TRT_ZT_R_33GS
+    [DEBUG] Checking Treatment Sch: TRT_ZT_R_50GS
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2024/Dinesh_2024_out/Dinesh_2024_TRT_ZT_R_50GS_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in TRT_ZT_R_50GS
+    [DEBUG] Checking Treatment Sch: TRT_ZT_R_70GS
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2024/Dinesh_2024_out/Dinesh_2024_TRT_ZT_R_70GS_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in TRT_ZT_R_70GS
+    [DEBUG] Checking Treatment Sch: TRT_ZT_R_RDN
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2024/Dinesh_2024_out/Dinesh_2024_TRT_ZT_R_RDN_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in TRT_ZT_R_RDN
+Successfully processed: 'dinesh_2024_trt_zt_r_cgrain_c6_2018'
+    [WARN] Non-numeric target_crop_num 'SW3EG' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: TRT_ZT_NR_33GS
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2024/Dinesh_2024_out/Dinesh_2024_TRT_ZT_NR_33GS_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in TRT_ZT_NR_33GS
+    [DEBUG] Checking Treatment Sch: TRT_ZT_NR_50GS
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2024/Dinesh_2024_out/Dinesh_2024_TRT_ZT_NR_50GS_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in TRT_ZT_NR_50GS
+    [DEBUG] Checking Treatment Sch: TRT_ZT_NR_70GS
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2024/Dinesh_2024_out/Dinesh_2024_TRT_ZT_NR_70GS_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in TRT_ZT_NR_70GS
+    [DEBUG] Checking Treatment Sch: TRT_ZT_NR_RDN
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2024/Dinesh_2024_out/Dinesh_2024_TRT_ZT_NR_RDN_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in TRT_ZT_NR_RDN
+Successfully processed: 'dinesh_2024_trt_zt_nr_cgrain_sw3eg_2019'
+    [WARN] Non-numeric target_crop_num 'SW3EG' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: TRT_ZT_R_33GS
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2024/Dinesh_2024_out/Dinesh_2024_TRT_ZT_R_33GS_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in TRT_ZT_R_33GS
+    [DEBUG] Checking Treatment Sch: TRT_ZT_R_50GS
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2024/Dinesh_2024_out/Dinesh_2024_TRT_ZT_R_50GS_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in TRT_ZT_R_50GS
+    [DEBUG] Checking Treatment Sch: TRT_ZT_R_70GS
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2024/Dinesh_2024_out/Dinesh_2024_TRT_ZT_R_70GS_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in TRT_ZT_R_70GS
+    [DEBUG] Checking Treatment Sch: TRT_ZT_R_RDN
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2024/Dinesh_2024_out/Dinesh_2024_TRT_ZT_R_RDN_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in TRT_ZT_R_RDN
+Successfully processed: 'dinesh_2024_trt_zt_r_cgrain_sw3eg_2019'
+    [WARN] Non-numeric target_crop_num 'MBEAN' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: TRT_ZT_NR_33GS
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2024/Dinesh_2024_out/Dinesh_2024_TRT_ZT_NR_33GS_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in TRT_ZT_NR_33GS
+    [DEBUG] Checking Treatment Sch: TRT_ZT_NR_50GS
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2024/Dinesh_2024_out/Dinesh_2024_TRT_ZT_NR_50GS_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in TRT_ZT_NR_50GS
+    [DEBUG] Checking Treatment Sch: TRT_ZT_NR_70GS
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2024/Dinesh_2024_out/Dinesh_2024_TRT_ZT_NR_70GS_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in TRT_ZT_NR_70GS
+    [DEBUG] Checking Treatment Sch: TRT_ZT_NR_RDN
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2024/Dinesh_2024_out/Dinesh_2024_TRT_ZT_NR_RDN_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in TRT_ZT_NR_RDN
+Successfully processed: 'dinesh_2024_trt_zt_nr_cgrain_mbean_2019'
+    [WARN] Non-numeric target_crop_num 'MBEAN' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: TRT_ZT_R_33GS
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2024/Dinesh_2024_out/Dinesh_2024_TRT_ZT_R_33GS_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in TRT_ZT_R_33GS
+    [DEBUG] Checking Treatment Sch: TRT_ZT_R_50GS
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2024/Dinesh_2024_out/Dinesh_2024_TRT_ZT_R_50GS_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in TRT_ZT_R_50GS
+    [DEBUG] Checking Treatment Sch: TRT_ZT_R_70GS
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2024/Dinesh_2024_out/Dinesh_2024_TRT_ZT_R_70GS_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in TRT_ZT_R_70GS
+    [DEBUG] Checking Treatment Sch: TRT_ZT_R_RDN
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2024/Dinesh_2024_out/Dinesh_2024_TRT_ZT_R_RDN_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in TRT_ZT_R_RDN
+Successfully processed: 'dinesh_2024_trt_zt_r_cgrain_mbean_2019'
+    [WARN] Non-numeric target_crop_num 'C6' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: TRT_ZT_NR_33GS
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2024/Dinesh_2024_out/Dinesh_2024_TRT_ZT_NR_33GS_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in TRT_ZT_NR_33GS
+    [DEBUG] Checking Treatment Sch: TRT_ZT_NR_50GS
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2024/Dinesh_2024_out/Dinesh_2024_TRT_ZT_NR_50GS_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in TRT_ZT_NR_50GS
+    [DEBUG] Checking Treatment Sch: TRT_ZT_NR_70GS
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2024/Dinesh_2024_out/Dinesh_2024_TRT_ZT_NR_70GS_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in TRT_ZT_NR_70GS
+    [DEBUG] Checking Treatment Sch: TRT_ZT_NR_RDN
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2024/Dinesh_2024_out/Dinesh_2024_TRT_ZT_NR_RDN_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in TRT_ZT_NR_RDN
+Successfully processed: 'dinesh_2024_trt_zt_nr_cgrain_c6_2019'
+    [WARN] Non-numeric target_crop_num 'C6' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: TRT_ZT_R_33GS
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2024/Dinesh_2024_out/Dinesh_2024_TRT_ZT_R_33GS_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in TRT_ZT_R_33GS
+    [DEBUG] Checking Treatment Sch: TRT_ZT_R_50GS
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2024/Dinesh_2024_out/Dinesh_2024_TRT_ZT_R_50GS_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in TRT_ZT_R_50GS
+    [DEBUG] Checking Treatment Sch: TRT_ZT_R_70GS
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2024/Dinesh_2024_out/Dinesh_2024_TRT_ZT_R_70GS_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in TRT_ZT_R_70GS
+    [DEBUG] Checking Treatment Sch: TRT_ZT_R_RDN
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2024/Dinesh_2024_out/Dinesh_2024_TRT_ZT_R_RDN_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in TRT_ZT_R_RDN
+Successfully processed: 'dinesh_2024_trt_zt_r_cgrain_c6_2019'
+    [WARN] Non-numeric target_crop_num 'SW3EG' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: TRT_ZT_NR_33GS
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2024/Dinesh_2024_out/Dinesh_2024_TRT_ZT_NR_33GS_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in TRT_ZT_NR_33GS
+    [DEBUG] Checking Treatment Sch: TRT_ZT_NR_50GS
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2024/Dinesh_2024_out/Dinesh_2024_TRT_ZT_NR_50GS_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in TRT_ZT_NR_50GS
+    [DEBUG] Checking Treatment Sch: TRT_ZT_NR_70GS
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2024/Dinesh_2024_out/Dinesh_2024_TRT_ZT_NR_70GS_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in TRT_ZT_NR_70GS
+    [DEBUG] Checking Treatment Sch: TRT_ZT_NR_RDN
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2024/Dinesh_2024_out/Dinesh_2024_TRT_ZT_NR_RDN_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in TRT_ZT_NR_RDN
+Successfully processed: 'dinesh_2024_trt_zt_nr_cgrain_sw3eg_2020'
+    [WARN] Non-numeric target_crop_num 'SW3EG' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: TRT_ZT_R_33GS
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2024/Dinesh_2024_out/Dinesh_2024_TRT_ZT_R_33GS_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in TRT_ZT_R_33GS
+    [DEBUG] Checking Treatment Sch: TRT_ZT_R_50GS
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2024/Dinesh_2024_out/Dinesh_2024_TRT_ZT_R_50GS_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in TRT_ZT_R_50GS
+    [DEBUG] Checking Treatment Sch: TRT_ZT_R_70GS
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2024/Dinesh_2024_out/Dinesh_2024_TRT_ZT_R_70GS_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in TRT_ZT_R_70GS
+    [DEBUG] Checking Treatment Sch: TRT_ZT_R_RDN
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2024/Dinesh_2024_out/Dinesh_2024_TRT_ZT_R_RDN_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in TRT_ZT_R_RDN
+Successfully processed: 'dinesh_2024_trt_zt_r_cgrain_sw3eg_2020'
+    [WARN] Non-numeric target_crop_num 'MBEAN' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: TRT_ZT_NR_33GS
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2024/Dinesh_2024_out/Dinesh_2024_TRT_ZT_NR_33GS_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in TRT_ZT_NR_33GS
+    [DEBUG] Checking Treatment Sch: TRT_ZT_NR_50GS
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2024/Dinesh_2024_out/Dinesh_2024_TRT_ZT_NR_50GS_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in TRT_ZT_NR_50GS
+    [DEBUG] Checking Treatment Sch: TRT_ZT_NR_70GS
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2024/Dinesh_2024_out/Dinesh_2024_TRT_ZT_NR_70GS_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in TRT_ZT_NR_70GS
+    [DEBUG] Checking Treatment Sch: TRT_ZT_NR_RDN
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2024/Dinesh_2024_out/Dinesh_2024_TRT_ZT_NR_RDN_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in TRT_ZT_NR_RDN
+Successfully processed: 'dinesh_2024_trt_zt_nr_cgrain_mbean_2020'
+    [WARN] Non-numeric target_crop_num 'MBEAN' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: TRT_ZT_R_33GS
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2024/Dinesh_2024_out/Dinesh_2024_TRT_ZT_R_33GS_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in TRT_ZT_R_33GS
+    [DEBUG] Checking Treatment Sch: TRT_ZT_R_50GS
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2024/Dinesh_2024_out/Dinesh_2024_TRT_ZT_R_50GS_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in TRT_ZT_R_50GS
+    [DEBUG] Checking Treatment Sch: TRT_ZT_R_70GS
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2024/Dinesh_2024_out/Dinesh_2024_TRT_ZT_R_70GS_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in TRT_ZT_R_70GS
+    [DEBUG] Checking Treatment Sch: TRT_ZT_R_RDN
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2024/Dinesh_2024_out/Dinesh_2024_TRT_ZT_R_RDN_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in TRT_ZT_R_RDN
+Successfully processed: 'dinesh_2024_trt_zt_r_cgrain_mbean_2020'
+    [WARN] Non-numeric target_crop_num 'C6' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: RDN (no matching Dinesh_2024_RDN_output folder or prefix expansions)
+-! WARNING: Calculation failed for 'dinesh_2024_rdn_cgrain_c6_2018'. No data found.
+    [WARN] Non-numeric target_crop_num 'C6' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: 33%BN + GS (no matching Dinesh_2024_33%BN + GS_output folder or prefix expansions)
+-! WARNING: Calculation failed for 'dinesh_2024_33%bn + gs_cgrain_c6_2018'. No data found.
+    [WARN] Non-numeric target_crop_num 'C6' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: 50%BN + GS (no matching Dinesh_2024_50%BN + GS_output folder or prefix expansions)
+-! WARNING: Calculation failed for 'dinesh_2024_50%bn + gs_cgrain_c6_2018'. No data found.
+    [WARN] Non-numeric target_crop_num 'C6' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: 70%BN + GS (no matching Dinesh_2024_70%BN + GS_output folder or prefix expansions)
+-! WARNING: Calculation failed for 'dinesh_2024_70%bn + gs_cgrain_c6_2018'. No data found.
+    [WARN] Non-numeric target_crop_num 'C6' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: RDN (no matching Dinesh_2024_RDN_output folder or prefix expansions)
+-! WARNING: Calculation failed for 'dinesh_2024_rdn_cgrain_c6_2019'. No data found.
+    [WARN] Non-numeric target_crop_num 'C6' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: 33%BN + GS (no matching Dinesh_2024_33%BN + GS_output folder or prefix expansions)
+-! WARNING: Calculation failed for 'dinesh_2024_33%bn + gs_cgrain_c6_2019'. No data found.
+    [WARN] Non-numeric target_crop_num 'C6' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: 50%BN + GS (no matching Dinesh_2024_50%BN + GS_output folder or prefix expansions)
+-! WARNING: Calculation failed for 'dinesh_2024_50%bn + gs_cgrain_c6_2019'. No data found.
+    [WARN] Non-numeric target_crop_num 'C6' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: 70%BN + GS (no matching Dinesh_2024_70%BN + GS_output folder or prefix expansions)
+-! WARNING: Calculation failed for 'dinesh_2024_70%bn + gs_cgrain_c6_2019'. No data found.
+    [WARN] Non-numeric target_crop_num 'SW3EG' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: RDN (no matching Dinesh_2024_RDN_output folder or prefix expansions)
+-! WARNING: Calculation failed for 'dinesh_2024_rdn_cgrain_sw3eg_2019'. No data found.
+    [WARN] Non-numeric target_crop_num 'SW3EG' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: 33%BN + GS (no matching Dinesh_2024_33%BN + GS_output folder or prefix expansions)
+-! WARNING: Calculation failed for 'dinesh_2024_33%bn + gs_cgrain_sw3eg_2019'. No data found.
+    [WARN] Non-numeric target_crop_num 'SW3EG' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: 50%BN + GS (no matching Dinesh_2024_50%BN + GS_output folder or prefix expansions)
+-! WARNING: Calculation failed for 'dinesh_2024_50%bn + gs_cgrain_sw3eg_2019'. No data found.
+    [WARN] Non-numeric target_crop_num 'SW3EG' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: 70%BN + GS (no matching Dinesh_2024_70%BN + GS_output folder or prefix expansions)
+-! WARNING: Calculation failed for 'dinesh_2024_70%bn + gs_cgrain_sw3eg_2019'. No data found.
+    [WARN] Non-numeric target_crop_num 'SW3EG' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: RDN (no matching Dinesh_2024_RDN_output folder or prefix expansions)
+-! WARNING: Calculation failed for 'dinesh_2024_rdn_cgrain_sw3eg_2020'. No data found.
+    [WARN] Non-numeric target_crop_num 'SW3EG' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: 33%BN + GS (no matching Dinesh_2024_33%BN + GS_output folder or prefix expansions)
+-! WARNING: Calculation failed for 'dinesh_2024_33%bn + gs_cgrain_sw3eg_2020'. No data found.
+    [WARN] Non-numeric target_crop_num 'SW3EG' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: 50%BN + GS (no matching Dinesh_2024_50%BN + GS_output folder or prefix expansions)
+-! WARNING: Calculation failed for 'dinesh_2024_50%bn + gs_cgrain_sw3eg_2020'. No data found.
+    [WARN] Non-numeric target_crop_num 'SW3EG' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: 70%BN + GS (no matching Dinesh_2024_70%BN + GS_output folder or prefix expansions)
+-! WARNING: Calculation failed for 'dinesh_2024_70%bn + gs_cgrain_sw3eg_2020'. No data found.
+    [WARN] Non-numeric target_crop_num 'MBEAN' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: RDN (no matching Dinesh_2024_RDN_output folder or prefix expansions)
+-! WARNING: Calculation failed for 'dinesh_2024_rdn_cgrain_mbean_2019'. No data found.
+    [WARN] Non-numeric target_crop_num 'MBEAN' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: 33%BN + GS (no matching Dinesh_2024_33%BN + GS_output folder or prefix expansions)
+-! WARNING: Calculation failed for 'dinesh_2024_33%bn + gs_cgrain_mbean_2019'. No data found.
+    [WARN] Non-numeric target_crop_num 'MBEAN' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: 50%BN + GS (no matching Dinesh_2024_50%BN + GS_output folder or prefix expansions)
+-! WARNING: Calculation failed for 'dinesh_2024_50%bn + gs_cgrain_mbean_2019'. No data found.
+    [WARN] Non-numeric target_crop_num 'MBEAN' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: 70%BN + GS (no matching Dinesh_2024_70%BN + GS_output folder or prefix expansions)
+-! WARNING: Calculation failed for 'dinesh_2024_70%bn + gs_cgrain_mbean_2019'. No data found.
+    [WARN] Non-numeric target_crop_num 'MBEAN' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: RDN (no matching Dinesh_2024_RDN_output folder or prefix expansions)
+-! WARNING: Calculation failed for 'dinesh_2024_rdn_cgrain_mbean_2020'. No data found.
+    [WARN] Non-numeric target_crop_num 'MBEAN' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: 33%BN + GS (no matching Dinesh_2024_33%BN + GS_output folder or prefix expansions)
+-! WARNING: Calculation failed for 'dinesh_2024_33%bn + gs_cgrain_mbean_2020'. No data found.
+    [WARN] Non-numeric target_crop_num 'MBEAN' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: 50%BN + GS (no matching Dinesh_2024_50%BN + GS_output folder or prefix expansions)
+-! WARNING: Calculation failed for 'dinesh_2024_50%bn + gs_cgrain_mbean_2020'. No data found.
+    [WARN] Non-numeric target_crop_num 'MBEAN' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: 70%BN + GS (no matching Dinesh_2024_70%BN + GS_output folder or prefix expansions)
+-! WARNING: Calculation failed for 'dinesh_2024_70%bn + gs_cgrain_mbean_2020'. No data found.
+
+PEST++ output file written to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2024/output_biomass.txt'
+Raw simulated data points saved to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2024/raw_simulated_points.csv'
+Averaged comparison data saved to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2024/averaged_biomass_comparison.csv'
+Plot saved to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Dinesh_2024/observed_vs_modeled_biomass.png'
+--- Script finished. ---

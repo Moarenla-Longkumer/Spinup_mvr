@@ -7,7 +7,7 @@ import streamlit as st
 import streamlit.components.v1 as components
 
 APP_DIR = Path(__file__).resolve().parent
-SUMMARY_XLSX = APP_DIR / "multi_site_qa_qc_summary_20260723_030930.xlsx"
+SUMMARY_XLSX = APP_DIR / "multi_site_qa_qc_summary_20260729_190655.xlsx"
 THUMB_WIDTH = 360  # default compact plot width
 GALLERY_COLS = 2
 
