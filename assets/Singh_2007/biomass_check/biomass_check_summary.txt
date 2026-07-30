@@ -1,34 +1,211 @@
 Biomass Check Summary for Site: Singh_2007
 
-RESULT: CANNOT ASSESS - 'averaged_biomass_comparison.csv' was not found.
-This is likely because the 'extract_biomass.py' script failed.
+RESULT: NEEDS INVESTIGATION - Model below observation and/or invalid comparison rows (see Point-wise delta).
+
+--- Point-wise delta (obs vs sim) ---
+Rule: FAIL if simulated < observed (percent_diff < 0); PASS if simulated >= observed. Any positive gap passes (no upper limit).
+Rows in comparison file (n): 18
+Rows passing delta rule (sim >= obs): 0
+Rows with shortfall (sim < obs): 18
+Rows with zero simulated: 0
+Rows with missing simulated: 0
+Rows with invalid/missing observed (cannot compute %): 0
+
+                  Observation  Observed  Simulated          Difference
+ singh_2007_t0_cgrain_sc_2004    715.50   216.0551 -69.80% [SHORTFALL]
+ singh_2007_t1_cgrain_sc_2004   1035.45   227.6971 -78.01% [SHORTFALL]
+ singh_2007_t2_cgrain_sc_2004    957.15   220.8620 -76.93% [SHORTFALL]
+ singh_2007_t3_cgrain_sc_2004    970.65   227.1971 -76.59% [SHORTFALL]
+ singh_2007_t4_cgrain_sc_2004   1016.55   228.5498 -77.52% [SHORTFALL]
+singh_2007_t10_cgrain_sc_2004   1027.35   401.2050 -60.95% [SHORTFALL]
+ singh_2007_t0_cgrain_sc_2005    625.05   124.9121 -80.02% [SHORTFALL]
+ singh_2007_t1_cgrain_sc_2005   1048.95   151.1850 -85.59% [SHORTFALL]
+ singh_2007_t2_cgrain_sc_2005    954.45   127.6773 -86.62% [SHORTFALL]
+ singh_2007_t3_cgrain_sc_2005    950.40   141.8448 -85.08% [SHORTFALL]
+ singh_2007_t4_cgrain_sc_2005   1051.65   152.6742 -85.48% [SHORTFALL]
+singh_2007_t10_cgrain_sc_2005   1055.70   421.6727 -60.06% [SHORTFALL]
+ singh_2007_t0_cgrain_sc_2006    565.65    87.1833 -84.59% [SHORTFALL]
+ singh_2007_t1_cgrain_sc_2006    950.40   123.7183 -86.98% [SHORTFALL]
+ singh_2007_t2_cgrain_sc_2006    922.05    92.1395 -90.01% [SHORTFALL]
+ singh_2007_t3_cgrain_sc_2006    928.80   111.1374 -88.03% [SHORTFALL]
+ singh_2007_t4_cgrain_sc_2006    978.75   125.4467 -87.18% [SHORTFALL]
+singh_2007_t10_cgrain_sc_2006    967.95   374.5787 -61.30% [SHORTFALL]
+
+Status: FLAG - At least one row failed the delta rule.
+Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_crop`, and `target_variable` in `observations/Singh_2007_obs.csv`.
+
+--- Treatment fit (obs vs sim) ---
+R² cutoff (minimum for PASS): 0.50
+Paired points (n): 18
+R²: 0.1621
+RMSE: 743.98 g C / m²
+Status: FLAG - R² < 0.50 (poor obs–sim agreement).
+Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_crop`, and `target_variable` in `observations/Singh_2007_obs.csv`.
 
 
 --- Biomass Extraction Script ---
-Status: FAILED
-Reason: Script exited with error code 1
+Status: Successful Run
 
---- Error Output ---
-Traceback (most recent call last):
-  File "/Users/mac/Library/Python/3.9/lib/python/site-packages/pandas/core/indexes/base.py", line 3812, in get_loc
-    return self._engine.get_loc(casted_key)
-  File "pandas/_libs/index.pyx", line 167, in pandas._libs.index.IndexEngine.get_loc
-  File "pandas/_libs/index.pyx", line 196, in pandas._libs.index.IndexEngine.get_loc
-  File "pandas/_libs/hashtable_class_helper.pxi", line 7088, in pandas._libs.hashtable.PyObjectHashTable.get_item
-  File "pandas/_libs/hashtable_class_helper.pxi", line 7096, in pandas._libs.hashtable.PyObjectHashTable.get_item
-KeyError: 'treatment_sch_file_name'
+--- Output ---
+--- Script started (with upgraded functions). ---
+[DEBUG] Observation Columns Detected: ['site_name', 'treatment_name', 'treatment_name 1', 'observation_name', 'observation_description', 'observation_type', 'target_variable', 'target_crop', 'target_crop_num', 'depth (cm)', 'target_year', 'target_day', 'soc_calc', 'units', 'uncertainty_type', 'uncertainty units', 'uncertainty_value', 'n_obs', 'COMMENT', 'Comment', 'start_target_year', 'start_target_day']
+[DEBUG] Rows remaining after filtering: 33
+    [WARN] Non-numeric target_crop_num 'SC' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: T0
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Singh_2007/Singh_2007_out/Singh_2007_T0_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in T0
+Successfully processed: 'singh_2007_t0_cgrain_sc_2004'
+    [WARN] Non-numeric target_crop_num 'SC' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: T1
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Singh_2007/Singh_2007_out/Singh_2007_T1_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in T1
+Successfully processed: 'singh_2007_t1_cgrain_sc_2004'
+    [WARN] Non-numeric target_crop_num 'SC' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: T2
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Singh_2007/Singh_2007_out/Singh_2007_T2_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in T2
+Successfully processed: 'singh_2007_t2_cgrain_sc_2004'
+    [WARN] Non-numeric target_crop_num 'SC' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: T3
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Singh_2007/Singh_2007_out/Singh_2007_T3_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in T3
+Successfully processed: 'singh_2007_t3_cgrain_sc_2004'
+    [WARN] Non-numeric target_crop_num 'SC' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: T4
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Singh_2007/Singh_2007_out/Singh_2007_T4_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in T4
+Successfully processed: 'singh_2007_t4_cgrain_sc_2004'
+    [WARN] Non-numeric target_crop_num 'SC' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: T5 (no matching Singh_2007_T5_output folder or prefix expansions)
+-! WARNING: Calculation failed for 'singh_2007_t5_cgrain_sc_2004'. No data found.
+    [WARN] Non-numeric target_crop_num 'SC' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: T6 (no matching Singh_2007_T6_output folder or prefix expansions)
+-! WARNING: Calculation failed for 'singh_2007_t6_cgrain_sc_2004'. No data found.
+    [WARN] Non-numeric target_crop_num 'SC' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: T7 (no matching Singh_2007_T7_output folder or prefix expansions)
+-! WARNING: Calculation failed for 'singh_2007_t7_cgrain_sc_2004'. No data found.
+    [WARN] Non-numeric target_crop_num 'SC' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: T8 (no matching Singh_2007_T8_output folder or prefix expansions)
+-! WARNING: Calculation failed for 'singh_2007_t8_cgrain_sc_2004'. No data found.
+    [WARN] Non-numeric target_crop_num 'SC' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: T9 (no matching Singh_2007_T9_output folder or prefix expansions)
+-! WARNING: Calculation failed for 'singh_2007_t9_cgrain_sc_2004'. No data found.
+    [WARN] Non-numeric target_crop_num 'SC' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: T10
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Singh_2007/Singh_2007_out/Singh_2007_T10_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in T10
+Successfully processed: 'singh_2007_t10_cgrain_sc_2004'
+    [WARN] Non-numeric target_crop_num 'SC' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: T0
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Singh_2007/Singh_2007_out/Singh_2007_T0_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in T0
+Successfully processed: 'singh_2007_t0_cgrain_sc_2005'
+    [WARN] Non-numeric target_crop_num 'SC' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: T1
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Singh_2007/Singh_2007_out/Singh_2007_T1_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in T1
+Successfully processed: 'singh_2007_t1_cgrain_sc_2005'
+    [WARN] Non-numeric target_crop_num 'SC' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: T2
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Singh_2007/Singh_2007_out/Singh_2007_T2_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in T2
+Successfully processed: 'singh_2007_t2_cgrain_sc_2005'
+    [WARN] Non-numeric target_crop_num 'SC' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: T3
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Singh_2007/Singh_2007_out/Singh_2007_T3_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in T3
+Successfully processed: 'singh_2007_t3_cgrain_sc_2005'
+    [WARN] Non-numeric target_crop_num 'SC' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: T4
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Singh_2007/Singh_2007_out/Singh_2007_T4_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in T4
+Successfully processed: 'singh_2007_t4_cgrain_sc_2005'
+    [WARN] Non-numeric target_crop_num 'SC' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: T5 (no matching Singh_2007_T5_output folder or prefix expansions)
+-! WARNING: Calculation failed for 'singh_2007_t5_cgrain_sc_2005'. No data found.
+    [WARN] Non-numeric target_crop_num 'SC' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: T6 (no matching Singh_2007_T6_output folder or prefix expansions)
+-! WARNING: Calculation failed for 'singh_2007_t6_cgrain_sc_2005'. No data found.
+    [WARN] Non-numeric target_crop_num 'SC' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: T7 (no matching Singh_2007_T7_output folder or prefix expansions)
+-! WARNING: Calculation failed for 'singh_2007_t7_cgrain_sc_2005'. No data found.
+    [WARN] Non-numeric target_crop_num 'SC' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: T8 (no matching Singh_2007_T8_output folder or prefix expansions)
+-! WARNING: Calculation failed for 'singh_2007_t8_cgrain_sc_2005'. No data found.
+    [WARN] Non-numeric target_crop_num 'SC' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: T9 (no matching Singh_2007_T9_output folder or prefix expansions)
+-! WARNING: Calculation failed for 'singh_2007_t9_cgrain_sc_2005'. No data found.
+    [WARN] Non-numeric target_crop_num 'SC' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: T10
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Singh_2007/Singh_2007_out/Singh_2007_T10_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in T10
+Successfully processed: 'singh_2007_t10_cgrain_sc_2005'
+    [WARN] Non-numeric target_crop_num 'SC' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: T0
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Singh_2007/Singh_2007_out/Singh_2007_T0_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in T0
+Successfully processed: 'singh_2007_t0_cgrain_sc_2006'
+    [WARN] Non-numeric target_crop_num 'SC' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: T1
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Singh_2007/Singh_2007_out/Singh_2007_T1_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in T1
+Successfully processed: 'singh_2007_t1_cgrain_sc_2006'
+    [WARN] Non-numeric target_crop_num 'SC' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: T2
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Singh_2007/Singh_2007_out/Singh_2007_T2_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in T2
+Successfully processed: 'singh_2007_t2_cgrain_sc_2006'
+    [WARN] Non-numeric target_crop_num 'SC' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: T3
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Singh_2007/Singh_2007_out/Singh_2007_T3_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in T3
+Successfully processed: 'singh_2007_t3_cgrain_sc_2006'
+    [WARN] Non-numeric target_crop_num 'SC' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: T4
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Singh_2007/Singh_2007_out/Singh_2007_T4_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in T4
+Successfully processed: 'singh_2007_t4_cgrain_sc_2006'
+    [WARN] Non-numeric target_crop_num 'SC' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: T5 (no matching Singh_2007_T5_output folder or prefix expansions)
+-! WARNING: Calculation failed for 'singh_2007_t5_cgrain_sc_2006'. No data found.
+    [WARN] Non-numeric target_crop_num 'SC' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: T6 (no matching Singh_2007_T6_output folder or prefix expansions)
+-! WARNING: Calculation failed for 'singh_2007_t6_cgrain_sc_2006'. No data found.
+    [WARN] Non-numeric target_crop_num 'SC' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: T7 (no matching Singh_2007_T7_output folder or prefix expansions)
+-! WARNING: Calculation failed for 'singh_2007_t7_cgrain_sc_2006'. No data found.
+    [WARN] Non-numeric target_crop_num 'SC' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: T8 (no matching Singh_2007_T8_output folder or prefix expansions)
+-! WARNING: Calculation failed for 'singh_2007_t8_cgrain_sc_2006'. No data found.
+    [WARN] Non-numeric target_crop_num 'SC' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: T9 (no matching Singh_2007_T9_output folder or prefix expansions)
+-! WARNING: Calculation failed for 'singh_2007_t9_cgrain_sc_2006'. No data found.
+    [WARN] Non-numeric target_crop_num 'SC' ignored (expected an integer crop index).
+    [DEBUG] Checking Treatment Sch: T10
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Singh_2007/Singh_2007_out/Singh_2007_T10_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in T10
+Successfully processed: 'singh_2007_t10_cgrain_sc_2006'
 
-The above exception was the direct cause of the following exception:
-
-Traceback (most recent call last):
-  File "/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Singh_2007/scripts/extract_biomass.py", line 516, in <module>
-    main()
-  File "/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Singh_2007/scripts/extract_biomass.py", line 385, in main
-    for sch_name in [s.strip() for s in row['treatment_sch_file_name'].replace(",", " ").split()]:
-  File "/Users/mac/Library/Python/3.9/lib/python/site-packages/pandas/core/series.py", line 1130, in __getitem__
-    return self._get_value(key)
-  File "/Users/mac/Library/Python/3.9/lib/python/site-packages/pandas/core/series.py", line 1246, in _get_value
-    loc = self.index.get_loc(label)
-  File "/Users/mac/Library/Python/3.9/lib/python/site-packages/pandas/core/indexes/base.py", line 3819, in get_loc
-    raise KeyError(key) from err
-KeyError: 'treatment_sch_file_name'
+PEST++ output file written to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Singh_2007/output_biomass.txt'
+Raw simulated data points saved to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Singh_2007/raw_simulated_points.csv'
+Averaged comparison data saved to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Singh_2007/averaged_biomass_comparison.csv'
+Plot saved to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Singh_2007/observed_vs_modeled_biomass.png'
+--- Script finished. ---

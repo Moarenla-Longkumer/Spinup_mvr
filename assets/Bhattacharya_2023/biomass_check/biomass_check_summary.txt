@@ -1,17 +1,131 @@
 Biomass Check Summary for Site: Bhattacharya_2023
 
-RESULT: CANNOT ASSESS - 'averaged_biomass_comparison.csv' was not found.
-This is likely because the 'extract_biomass.py' script failed.
+RESULT: NEEDS INVESTIGATION - Model below observation and/or invalid comparison rows (see Point-wise delta).
+
+--- Point-wise delta (obs vs sim) ---
+Rule: FAIL if simulated < observed (percent_diff < 0); PASS if simulated >= observed. Any positive gap passes (no upper limit).
+Rows in comparison file (n): 12
+Rows passing delta rule (sim >= obs): 0
+Rows with shortfall (sim < obs): 12
+Rows with zero simulated: 0
+Rows with missing simulated: 0
+Rows with invalid/missing observed (cannot compute %): 0
+
+                              Observation  Observed  Simulated          Difference
+bhattacharya_2023_ct r0_cgrain_sw3eg_2021   164.880   101.1441 -38.66% [SHORTFALL]
+bhattacharya_2023_ct r+_cgrain_sw3eg_2021   205.600    94.6923 -53.94% [SHORTFALL]
+bhattacharya_2023_nt r0_cgrain_sw3eg_2021   170.400    94.2744 -44.67% [SHORTFALL]
+bhattacharya_2023_nt r+_cgrain_sw3eg_2021   210.920    87.0865 -58.71% [SHORTFALL]
+bhattacharya_2023_ct r0_aglivc_sw3eg_2021   563.200   305.1056 -45.83% [SHORTFALL]
+bhattacharya_2023_ct r+_aglivc_sw3eg_2021   592.680   285.6003 -51.81% [SHORTFALL]
+bhattacharya_2023_nt r0_aglivc_sw3eg_2021   596.244   284.3564 -52.31% [SHORTFALL]
+bhattacharya_2023_nt r+_aglivc_sw3eg_2021   623.128   262.6548 -57.85% [SHORTFALL]
+bhattacharya_2023_ct r0_aglivc_sw3eg_2022   561.968   298.1987 -46.94% [SHORTFALL]
+bhattacharya_2023_ct r+_aglivc_sw3eg_2022   645.172   288.9353 -55.22% [SHORTFALL]
+bhattacharya_2023_nt r0_aglivc_sw3eg_2022   576.884   289.2026 -49.87% [SHORTFALL]
+bhattacharya_2023_nt r+_aglivc_sw3eg_2022   662.112   277.1832 -58.14% [SHORTFALL]
+
+Status: FLAG - At least one row failed the delta rule.
+Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_crop`, and `target_variable` in `observations/Bhattacharya_2023_obs.csv`.
+
+--- Treatment fit (obs vs sim) ---
+R² cutoff (minimum for PASS): 0.50
+Paired points (n): 12
+R²: 0.9407
+RMSE: 266.62 g C / m²
+Status: PASS - R² >= 0.50 with n >= 2.
 
 
 --- Biomass Extraction Script ---
-Status: FAILED
-Reason: Script exited with error code 1
+Status: Successful Run
 
---- Error Output ---
-Traceback (most recent call last):
-  File "/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Bhattacharya_2023/scripts/extract_biomass.py", line 516, in <module>
-    main()
-  File "/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Bhattacharya_2023/scripts/extract_biomass.py", line 385, in main
-    for sch_name in [s.strip() for s in row['treatment_sch_file_name'].replace(",", " ").split()]:
-AttributeError: 'float' object has no attribute 'replace'
+--- Output ---
+--- Script started (with upgraded functions). ---
+[DEBUG] Observation Columns Detected: ['site_name', 'treatment_name', 'treatment_name 1', 'treatment_name 2', 'observation_name', 'observation_description', 'observation_type', 'target_variable', 'target_crop', 'target_crop_num', 'depth (cm)', 'target_year', 'target_day', 'soc_calc', 'units', 'uncertainty_type', 'uncertainty units', 'uncertainty_value', 'n_obs', 'COMMENT', 'Comment', 'treatment_sch_file_name', 'depth', 'value', 'start_target_year', 'start_target_day']
+[DEBUG] Rows remaining after filtering: 16
+    [DEBUG] Checking Treatment Sch: CT R0
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Bhattacharya_2023/Bhattacharya_2023_out/Bhattacharya_2023_CT R0_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in CT R0
+Successfully processed: 'bhattacharya_2023_ct r0_cgrain_sw3eg_2021'
+    [DEBUG] Checking Treatment Sch: CT R+
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Bhattacharya_2023/Bhattacharya_2023_out/Bhattacharya_2023_CT R+_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in CT R+
+Successfully processed: 'bhattacharya_2023_ct r+_cgrain_sw3eg_2021'
+    [DEBUG] Checking Treatment Sch: NT R0
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Bhattacharya_2023/Bhattacharya_2023_out/Bhattacharya_2023_NT R0_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in NT R0
+Successfully processed: 'bhattacharya_2023_nt r0_cgrain_sw3eg_2021'
+    [DEBUG] Checking Treatment Sch: NT R+
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Bhattacharya_2023/Bhattacharya_2023_out/Bhattacharya_2023_NT R+_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in NT R+
+Successfully processed: 'bhattacharya_2023_nt r+_cgrain_sw3eg_2021'
+    [DEBUG] Checking Treatment Sch: CT R0
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Bhattacharya_2023/Bhattacharya_2023_out/Bhattacharya_2023_CT R0_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2022
+-! WARNING: Calculation failed for 'bhattacharya_2023_ct r0_cgrain_sw3eg_2022'. No data found.
+    [DEBUG] Checking Treatment Sch: CT R+
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Bhattacharya_2023/Bhattacharya_2023_out/Bhattacharya_2023_CT R+_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2022
+-! WARNING: Calculation failed for 'bhattacharya_2023_ct r+_cgrain_sw3eg_2022'. No data found.
+    [DEBUG] Checking Treatment Sch: NT R0
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Bhattacharya_2023/Bhattacharya_2023_out/Bhattacharya_2023_NT R0_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2022
+-! WARNING: Calculation failed for 'bhattacharya_2023_nt r0_cgrain_sw3eg_2022'. No data found.
+    [DEBUG] Checking Treatment Sch: NT R+
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Bhattacharya_2023/Bhattacharya_2023_out/Bhattacharya_2023_NT R+_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] ! Extraction returned 0 points for cgrain in Year(s) 2022
+-! WARNING: Calculation failed for 'bhattacharya_2023_nt r+_cgrain_sw3eg_2022'. No data found.
+    [DEBUG] Checking Treatment Sch: CT R0
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Bhattacharya_2023/Bhattacharya_2023_out/Bhattacharya_2023_CT R0_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in CT R0
+Successfully processed: 'bhattacharya_2023_ct r0_aglivc_sw3eg_2021'
+    [DEBUG] Checking Treatment Sch: CT R+
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Bhattacharya_2023/Bhattacharya_2023_out/Bhattacharya_2023_CT R+_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in CT R+
+Successfully processed: 'bhattacharya_2023_ct r+_aglivc_sw3eg_2021'
+    [DEBUG] Checking Treatment Sch: NT R0
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Bhattacharya_2023/Bhattacharya_2023_out/Bhattacharya_2023_NT R0_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in NT R0
+Successfully processed: 'bhattacharya_2023_nt r0_aglivc_sw3eg_2021'
+    [DEBUG] Checking Treatment Sch: NT R+
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Bhattacharya_2023/Bhattacharya_2023_out/Bhattacharya_2023_NT R+_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in NT R+
+Successfully processed: 'bhattacharya_2023_nt r+_aglivc_sw3eg_2021'
+    [DEBUG] Checking Treatment Sch: CT R0
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Bhattacharya_2023/Bhattacharya_2023_out/Bhattacharya_2023_CT R0_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in CT R0
+Successfully processed: 'bhattacharya_2023_ct r0_aglivc_sw3eg_2022'
+    [DEBUG] Checking Treatment Sch: CT R+
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Bhattacharya_2023/Bhattacharya_2023_out/Bhattacharya_2023_CT R+_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in CT R+
+Successfully processed: 'bhattacharya_2023_ct r+_aglivc_sw3eg_2022'
+    [DEBUG] Checking Treatment Sch: NT R0
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Bhattacharya_2023/Bhattacharya_2023_out/Bhattacharya_2023_NT R0_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in NT R0
+Successfully processed: 'bhattacharya_2023_nt r0_aglivc_sw3eg_2022'
+    [DEBUG] Checking Treatment Sch: NT R+
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Bhattacharya_2023/Bhattacharya_2023_out/Bhattacharya_2023_NT R+_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in NT R+
+Successfully processed: 'bhattacharya_2023_nt r+_aglivc_sw3eg_2022'
+
+PEST++ output file written to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Bhattacharya_2023/output_biomass.txt'
+Raw simulated data points saved to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Bhattacharya_2023/raw_simulated_points.csv'
+Averaged comparison data saved to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Bhattacharya_2023/averaged_biomass_comparison.csv'
+Plot saved to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Bhattacharya_2023/observed_vs_modeled_biomass.png'
+--- Script finished. ---

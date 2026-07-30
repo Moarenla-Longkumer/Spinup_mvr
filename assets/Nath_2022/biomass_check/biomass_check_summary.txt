@@ -1,7 +1,43 @@
 Biomass Check Summary for Site: Nath_2022
 
-RESULT: CANNOT ASSESS - 'averaged_biomass_comparison.csv' was not found.
-Fix observations / re-run extract_biomass.py.
+RESULT: NEEDS INVESTIGATION - Model below observation and/or invalid comparison rows (see Point-wise delta).
+
+--- Point-wise delta (obs vs sim) ---
+Rule: FAIL if simulated < observed (percent_diff < 0); PASS if simulated >= observed. Any positive gap passes (no upper limit).
+Rows in comparison file (n): 16
+Rows passing delta rule (sim >= obs): 0
+Rows with shortfall (sim < obs): 16
+Rows with zero simulated: 0
+Rows with missing simulated: 0
+Rows with invalid/missing observed (cannot compute %): 0
+
+                                      Observation  Observed  Simulated          Difference
+       nath_2022_ct – r + 100 n_cgrain_sw3eg_2014    194.40   133.0766 -31.54% [SHORTFALL]
+       nath_2022_ct + r + 100 n_cgrain_sw3eg_2014    198.40   133.0767 -32.93% [SHORTFALL]
+       nath_2022_zt – r + 100 n_cgrain_sw3eg_2014    196.00   132.9662 -32.16% [SHORTFALL]
+       nath_2022_zt + r + 100 n_cgrain_sw3eg_2014    215.20   131.0916 -39.08% [SHORTFALL]
+nath_2022_ct – r + 100 n_aglivc-cgrain_sw3eg_2014    539.44   197.1521 -63.45% [SHORTFALL]
+nath_2022_ct + r + 100 n_aglivc-cgrain_sw3eg_2014    556.16   197.1522 -64.55% [SHORTFALL]
+nath_2022_zt – r + 100 n_aglivc-cgrain_sw3eg_2014    547.80   196.9834 -64.04% [SHORTFALL]
+nath_2022_zt + r + 100 n_aglivc-cgrain_sw3eg_2014    597.52   196.1279 -67.18% [SHORTFALL]
+       nath_2022_ct – r + 100 n_cgrain_sw3eg_2015    163.60   147.1150 -10.08% [SHORTFALL]
+       nath_2022_ct + r + 100 n_cgrain_sw3eg_2015    172.00   147.1150 -14.47% [SHORTFALL]
+       nath_2022_zt – r + 100 n_cgrain_sw3eg_2015    165.20   147.0916 -10.96% [SHORTFALL]
+       nath_2022_zt + r + 100 n_cgrain_sw3eg_2015    185.20   147.1030 -20.57% [SHORTFALL]
+nath_2022_ct – r + 100 n_aglivc-cgrain_sw3eg_2015    489.28   179.0095 -63.41% [SHORTFALL]
+nath_2022_ct + r + 100 n_aglivc-cgrain_sw3eg_2015    503.80   179.0094 -64.47% [SHORTFALL]
+nath_2022_zt – r + 100 n_aglivc-cgrain_sw3eg_2015    494.12   178.9803 -63.78% [SHORTFALL]
+nath_2022_zt + r + 100 n_aglivc-cgrain_sw3eg_2015    546.48   178.9945 -67.25% [SHORTFALL]
+
+Status: FLAG - At least one row failed the delta rule.
+Action: Review treatment `.sch` files, `target_year` / `target_day`, `target_crop`, and `target_variable` in `observations/Nath_2022_obs.csv`.
+
+--- Treatment fit (obs vs sim) ---
+R² cutoff (minimum for PASS): 0.50
+Paired points (n): 16
+R²: 0.9001
+RMSE: 248.51 g C / m²
+Status: PASS - R² >= 0.50 with n >= 2.
 
 
 --- Biomass Extraction Script ---
@@ -11,312 +47,89 @@ Status: Successful Run
 --- Script started (with upgraded functions). ---
 [DEBUG] Observation Columns Detected: ['site_name', 'treatment_name', 'treatment_sch_file_name', 'observation_name', 'observation_description', 'observation_type', 'target_variable', 'target_crop', 'target_crop_num', 'depth (cm)', 'target_year', 'target_day', 'soc_calc', 'units', 'uncertainty_type', 'uncertainty units', 'uncertainty_value', 'n_obs', 'COMMENT', 'Comment', 'depth', 'value', 'start_target_year', 'start_target_day']
 [DEBUG] Rows remaining after filtering: 16
-    [DEBUG] Checking Treatment Sch: CT
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_CT_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: –
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_–_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: R
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_R_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: +
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_+_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: 100
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_100_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: N
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_N_output
-    [DEBUG] Sch file exists: False
--! WARNING: Calculation failed for 'nath_2022_ct – r + 100 n_cgrain_sw3eg_2014'. No data found.
-    [DEBUG] Checking Treatment Sch: CT
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_CT_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: +
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_+_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: R
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_R_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: +
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_+_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: 100
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_100_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: N
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_N_output
-    [DEBUG] Sch file exists: False
--! WARNING: Calculation failed for 'nath_2022_ct + r + 100 n_cgrain_sw3eg_2014'. No data found.
-    [DEBUG] Checking Treatment Sch: ZT
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_ZT_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: –
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_–_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: R
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_R_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: +
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_+_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: 100
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_100_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: N
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_N_output
-    [DEBUG] Sch file exists: False
--! WARNING: Calculation failed for 'nath_2022_zt – r + 100 n_cgrain_sw3eg_2014'. No data found.
-    [DEBUG] Checking Treatment Sch: ZT
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_ZT_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: +
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_+_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: R
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_R_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: +
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_+_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: 100
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_100_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: N
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_N_output
-    [DEBUG] Sch file exists: False
--! WARNING: Calculation failed for 'nath_2022_zt + r + 100 n_cgrain_sw3eg_2014'. No data found.
-    [DEBUG] Checking Treatment Sch: CT
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_CT_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: –
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_–_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: R
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_R_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: +
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_+_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: 100
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_100_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: N
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_N_output
-    [DEBUG] Sch file exists: False
--! WARNING: Calculation failed for 'nath_2022_ct – r + 100 n_aglivc-cgrain_sw3eg_2014'. No data found.
-    [DEBUG] Checking Treatment Sch: CT
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_CT_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: +
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_+_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: R
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_R_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: +
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_+_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: 100
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_100_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: N
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_N_output
-    [DEBUG] Sch file exists: False
--! WARNING: Calculation failed for 'nath_2022_ct + r + 100 n_aglivc-cgrain_sw3eg_2014'. No data found.
-    [DEBUG] Checking Treatment Sch: ZT
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_ZT_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: –
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_–_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: R
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_R_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: +
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_+_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: 100
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_100_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: N
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_N_output
-    [DEBUG] Sch file exists: False
--! WARNING: Calculation failed for 'nath_2022_zt – r + 100 n_aglivc-cgrain_sw3eg_2014'. No data found.
-    [DEBUG] Checking Treatment Sch: ZT
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_ZT_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: +
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_+_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: R
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_R_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: +
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_+_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: 100
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_100_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: N
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_N_output
-    [DEBUG] Sch file exists: False
--! WARNING: Calculation failed for 'nath_2022_zt + r + 100 n_aglivc-cgrain_sw3eg_2014'. No data found.
-    [DEBUG] Checking Treatment Sch: CT
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_CT_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: –
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_–_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: R
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_R_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: +
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_+_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: 100
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_100_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: N
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_N_output
-    [DEBUG] Sch file exists: False
--! WARNING: Calculation failed for 'nath_2022_ct – r + 100 n_cgrain_sw3eg_2015'. No data found.
-    [DEBUG] Checking Treatment Sch: CT
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_CT_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: +
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_+_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: R
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_R_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: +
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_+_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: 100
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_100_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: N
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_N_output
-    [DEBUG] Sch file exists: False
--! WARNING: Calculation failed for 'nath_2022_ct + r + 100 n_cgrain_sw3eg_2015'. No data found.
-    [DEBUG] Checking Treatment Sch: ZT
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_ZT_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: –
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_–_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: R
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_R_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: +
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_+_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: 100
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_100_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: N
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_N_output
-    [DEBUG] Sch file exists: False
--! WARNING: Calculation failed for 'nath_2022_zt – r + 100 n_cgrain_sw3eg_2015'. No data found.
-    [DEBUG] Checking Treatment Sch: ZT
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_ZT_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: +
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_+_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: R
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_R_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: +
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_+_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: 100
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_100_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: N
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_N_output
-    [DEBUG] Sch file exists: False
--! WARNING: Calculation failed for 'nath_2022_zt + r + 100 n_cgrain_sw3eg_2015'. No data found.
-    [DEBUG] Checking Treatment Sch: CT
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_CT_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: –
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_–_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: R
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_R_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: +
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_+_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: 100
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_100_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: N
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_N_output
-    [DEBUG] Sch file exists: False
--! WARNING: Calculation failed for 'nath_2022_ct – r + 100 n_aglivc-cgrain_sw3eg_2015'. No data found.
-    [DEBUG] Checking Treatment Sch: CT
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_CT_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: +
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_+_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: R
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_R_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: +
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_+_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: 100
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_100_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: N
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_N_output
-    [DEBUG] Sch file exists: False
--! WARNING: Calculation failed for 'nath_2022_ct + r + 100 n_aglivc-cgrain_sw3eg_2015'. No data found.
-    [DEBUG] Checking Treatment Sch: ZT
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_ZT_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: –
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_–_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: R
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_R_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: +
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_+_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: 100
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_100_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: N
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_N_output
-    [DEBUG] Sch file exists: False
--! WARNING: Calculation failed for 'nath_2022_zt – r + 100 n_aglivc-cgrain_sw3eg_2015'. No data found.
-    [DEBUG] Checking Treatment Sch: ZT
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_ZT_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: +
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_+_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: R
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_R_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: +
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_+_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: 100
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_100_output
-    [DEBUG] Sch file exists: False
-    [DEBUG] Checking Treatment Sch: N
-    [DEBUG] Folder exists: False | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_N_output
-    [DEBUG] Sch file exists: False
--! WARNING: Calculation failed for 'nath_2022_zt + r + 100 n_aglivc-cgrain_sw3eg_2015'. No data found.
+    [DEBUG] Checking Treatment Sch: CT – R + 100 N
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_CT – R + 100 N_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in CT – R + 100 N
+Successfully processed: 'nath_2022_ct – r + 100 n_cgrain_sw3eg_2014'
+    [DEBUG] Checking Treatment Sch: CT + R + 100 N
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_CT + R + 100 N_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in CT + R + 100 N
+Successfully processed: 'nath_2022_ct + r + 100 n_cgrain_sw3eg_2014'
+    [DEBUG] Checking Treatment Sch: ZT – R + 100 N
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_ZT – R + 100 N_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in ZT – R + 100 N
+Successfully processed: 'nath_2022_zt – r + 100 n_cgrain_sw3eg_2014'
+    [DEBUG] Checking Treatment Sch: ZT + R + 100 N
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_ZT + R + 100 N_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in ZT + R + 100 N
+Successfully processed: 'nath_2022_zt + r + 100 n_cgrain_sw3eg_2014'
+    [DEBUG] Checking Treatment Sch: CT – R + 100 N
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_CT – R + 100 N_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in CT – R + 100 N
+Successfully processed: 'nath_2022_ct – r + 100 n_aglivc-cgrain_sw3eg_2014'
+    [DEBUG] Checking Treatment Sch: CT + R + 100 N
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_CT + R + 100 N_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in CT + R + 100 N
+Successfully processed: 'nath_2022_ct + r + 100 n_aglivc-cgrain_sw3eg_2014'
+    [DEBUG] Checking Treatment Sch: ZT – R + 100 N
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_ZT – R + 100 N_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in ZT – R + 100 N
+Successfully processed: 'nath_2022_zt – r + 100 n_aglivc-cgrain_sw3eg_2014'
+    [DEBUG] Checking Treatment Sch: ZT + R + 100 N
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_ZT + R + 100 N_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in ZT + R + 100 N
+Successfully processed: 'nath_2022_zt + r + 100 n_aglivc-cgrain_sw3eg_2014'
+    [DEBUG] Checking Treatment Sch: CT – R + 100 N
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_CT – R + 100 N_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in CT – R + 100 N
+Successfully processed: 'nath_2022_ct – r + 100 n_cgrain_sw3eg_2015'
+    [DEBUG] Checking Treatment Sch: CT + R + 100 N
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_CT + R + 100 N_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in CT + R + 100 N
+Successfully processed: 'nath_2022_ct + r + 100 n_cgrain_sw3eg_2015'
+    [DEBUG] Checking Treatment Sch: ZT – R + 100 N
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_ZT – R + 100 N_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in ZT – R + 100 N
+Successfully processed: 'nath_2022_zt – r + 100 n_cgrain_sw3eg_2015'
+    [DEBUG] Checking Treatment Sch: ZT + R + 100 N
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_ZT + R + 100 N_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in ZT + R + 100 N
+Successfully processed: 'nath_2022_zt + r + 100 n_cgrain_sw3eg_2015'
+    [DEBUG] Checking Treatment Sch: CT – R + 100 N
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_CT – R + 100 N_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in CT – R + 100 N
+Successfully processed: 'nath_2022_ct – r + 100 n_aglivc-cgrain_sw3eg_2015'
+    [DEBUG] Checking Treatment Sch: CT + R + 100 N
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_CT + R + 100 N_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in CT + R + 100 N
+Successfully processed: 'nath_2022_ct + r + 100 n_aglivc-cgrain_sw3eg_2015'
+    [DEBUG] Checking Treatment Sch: ZT – R + 100 N
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_ZT – R + 100 N_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in ZT – R + 100 N
+Successfully processed: 'nath_2022_zt – r + 100 n_aglivc-cgrain_sw3eg_2015'
+    [DEBUG] Checking Treatment Sch: ZT + R + 100 N
+    [DEBUG] Folder exists: True | Path: /Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/Nath_2022_out/Nath_2022_ZT + R + 100 N_output
+    [DEBUG] Sch file exists: True
+    [DEBUG] Found 1 data points in ZT + R + 100 N
+Successfully processed: 'nath_2022_zt + r + 100 n_aglivc-cgrain_sw3eg_2015'
 
 PEST++ output file written to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/output_biomass.txt'
-
-No data available to plot or save.
+Raw simulated data points saved to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/raw_simulated_points.csv'
+Averaged comparison data saved to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/averaged_biomass_comparison.csv'
+Plot saved to '/Users/mac/Documents/Spinup_testing/daycent_sites2/sites/Nath_2022/observed_vs_modeled_biomass.png'
 --- Script finished. ---
